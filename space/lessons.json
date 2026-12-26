@@ -21,7 +21,8 @@
         "上",
         "にいます"
       ],
-      "compare": "1"
+      "compare": "1",
+      "free": true
     },
     {
       "image": "space_02_shita.webp",
@@ -38,7 +39,8 @@
         "下",
         "にいます"
       ],
-      "compare": "1"
+      "compare": "1",
+      "free": true
     },
     {
       "image": "space_03_naka.webp",
@@ -55,7 +57,8 @@
         "中",
         "にいます"
       ],
-      "compare": "3"
+      "compare": "3",
+      "free": false
     },
     {
       "image": "space_04_soto.webp",
@@ -72,7 +75,8 @@
         "外",
         "にいます"
       ],
-      "compare": "3"
+      "compare": "3",
+      "free": false
     },
     {
       "image": "space_05_mae.webp",
@@ -89,7 +93,8 @@
         "前",
         "にいます"
       ],
-      "compare": "5"
+      "compare": "5",
+      "free": false
     },
     {
       "image": "space_06_ushiro.webp",
@@ -106,7 +111,8 @@
         "後ろ",
         "にいます"
       ],
-      "compare": "5"
+      "compare": "5",
+      "free": false
     },
     {
       "image": "space_07_hidari.webp",
@@ -125,7 +131,8 @@
       ],
       "unit": "travel",
       "wordId": "左",
-      "compare": "7"
+      "compare": "7",
+      "free": false
     },
     {
       "image": "space_08_migi.webp",
@@ -144,7 +151,8 @@
       ],
       "unit": "travel",
       "wordId": "右",
-      "compare": "7"
+      "compare": "7",
+      "free": false
     },
     {
       "image": "space_09_tonari.webp",
@@ -161,7 +169,8 @@
         "隣",
         "にいます"
       ],
-      "compare": "9"
+      "compare": "9",
+      "free": false
     },
     {
       "image": "space_10_aida.webp",
@@ -178,7 +187,8 @@
         "間",
         "にいます"
       ],
-      "compare": "9"
+      "compare": "9",
+      "free": false
     },
     {
       "image": "space_11_chikaku.webp",
@@ -195,7 +205,8 @@
         "近く",
         "にいます"
       ],
-      "compare": "11"
+      "compare": "11",
+      "free": false
     },
     {
       "image": "space_12_tooku.webp",
@@ -212,7 +223,8 @@
         "遠く",
         "離れています"
       ],
-      "compare": "11"
+      "compare": "11",
+      "free": false
     }
   ]
 }

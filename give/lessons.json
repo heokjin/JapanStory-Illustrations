@@ -26,7 +26,8 @@
       "compare": "1",
       "alsoAccept": [
         "私は本を友達に借りる"
-      ]
+      ],
+      "free": false
     },
     {
       "image": "give_02_kasu.webp",
@@ -48,7 +49,8 @@
       "compare": "1",
       "alsoAccept": [
         "私は本を友達に貸す"
-      ]
+      ],
+      "free": false
     },
     {
       "image": "give_03_ageru.webp",
@@ -70,7 +72,8 @@
       "compare": "3",
       "alsoAccept": [
         "私はプレゼントを友達にあげる"
-      ]
+      ],
+      "free": true
     },
     {
       "image": "give_04_morau.webp",
@@ -92,7 +95,8 @@
       "compare": "3",
       "alsoAccept": [
         "私はプレゼントを友達にもらう"
-      ]
+      ],
+      "free": true
     },
     {
       "image": "give_05_kureru.webp",
@@ -114,7 +118,8 @@
       "compare": "3",
       "alsoAccept": [
         "友達がプレゼントを私にくれる"
-      ]
+      ],
+      "free": true
     },
     {
       "image": "give_06_kaesu.webp",
@@ -135,7 +140,8 @@
       "wordId": "返す",
       "alsoAccept": [
         "私は借りた本を友達に返す"
-      ]
+      ],
+      "free": false
     },
     {
       "image": "give_07_watasu.webp",
@@ -157,7 +163,8 @@
       "compare": "7",
       "alsoAccept": [
         "私は鍵を友達に渡す"
-      ]
+      ],
+      "free": false
     },
     {
       "image": "give_08_uketoru.webp",
@@ -179,7 +186,8 @@
       "compare": "7",
       "alsoAccept": [
         "私は鍵を友達から受け取る"
-      ]
+      ],
+      "free": false
     },
     {
       "image": "give_09_azukeru.webp",
@@ -201,7 +209,8 @@
       "compare": "9",
       "alsoAccept": [
         "私は荷物を友達に預ける"
-      ]
+      ],
+      "free": false
     },
     {
       "image": "give_10_azukaru.webp",
@@ -219,7 +228,8 @@
       ],
       "unit": "exchange",
       "wordId": "預かる",
-      "compare": "9"
+      "compare": "9",
+      "free": false
     },
     {
       "image": "give_11_okuru.webp",
@@ -241,7 +251,8 @@
       "compare": "11",
       "alsoAccept": [
         "私は小包を友達に送る"
-      ]
+      ],
+      "free": false
     },
     {
       "image": "give_12_todokeru.webp",
@@ -263,7 +274,8 @@
       "compare": "11",
       "alsoAccept": [
         "私は荷物を友達の家に届ける"
-      ]
+      ],
+      "free": false
     }
   ]
 }

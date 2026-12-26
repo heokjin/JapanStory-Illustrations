@@ -20,7 +20,8 @@
         "しとしと",
         "降っています"
       ],
-      "compare": "1"
+      "compare": "1",
+      "free": true
     },
     {
       "image": "sound_02_zaazaa.webp",
@@ -36,7 +37,8 @@
         "ざあざあ",
         "降っています"
       ],
-      "compare": "1"
+      "compare": "1",
+      "free": true
     },
     {
       "image": "sound_03_soyosoyo.webp",
@@ -52,7 +54,8 @@
         "そよそよ",
         "吹いています"
       ],
-      "compare": "3"
+      "compare": "3",
+      "free": true
     },
     {
       "image": "sound_04_byuubyuu.webp",
@@ -68,7 +71,8 @@
         "びゅうびゅう",
         "吹いています"
       ],
-      "compare": "3"
+      "compare": "3",
+      "free": true
     },
     {
       "image": "sound_05_kirakira.webp",
@@ -84,7 +88,8 @@
         "きらきら",
         "光っています"
       ],
-      "compare": "5"
+      "compare": "5",
+      "free": false
     },
     {
       "image": "sound_06_pikapika.webp",
@@ -100,7 +105,8 @@
         "ぴかぴか",
         "です"
       ],
-      "compare": "5"
+      "compare": "5",
+      "free": false
     },
     {
       "image": "sound_07_fuwafuwa.webp",
@@ -116,7 +122,8 @@
         "ふわふわ",
         "です"
       ],
-      "compare": "7"
+      "compare": "7",
+      "free": false
     },
     {
       "image": "sound_08_gowagowa.webp",
@@ -132,7 +139,8 @@
         "ごわごわ",
         "します"
       ],
-      "compare": "7"
+      "compare": "7",
+      "free": false
     },
     {
       "image": "sound_09_sarasara.webp",
@@ -148,7 +156,8 @@
         "さらさら",
         "と指の間から落ちます"
       ],
-      "compare": "9"
+      "compare": "9",
+      "free": false
     },
     {
       "image": "sound_10_betabeta.webp",
@@ -165,7 +174,8 @@
         "べたべた",
         "です"
       ],
-      "compare": "9"
+      "compare": "9",
+      "free": false
     },
     {
       "image": "sound_11_suyasuya.webp",
@@ -181,7 +191,8 @@
         "すやすや",
         "眠っています"
       ],
-      "compare": "11"
+      "compare": "11",
+      "free": false
     },
     {
       "image": "sound_12_utouto.webp",
@@ -197,7 +208,8 @@
         "うとうと",
         "しています"
       ],
-      "compare": "11"
+      "compare": "11",
+      "free": false
     },
     {
       "image": "sound_13_wakuwaku.webp",
@@ -214,7 +226,8 @@
         "わくわく",
         "しています"
       ],
-      "compare": "13"
+      "compare": "13",
+      "free": false
     },
     {
       "image": "sound_14_dokidoki.webp",
@@ -230,7 +243,8 @@
         "どきどき",
         "しています"
       ],
-      "compare": "13"
+      "compare": "13",
+      "free": false
     },
     {
       "image": "sound_15_nikoniko.webp",
@@ -246,7 +260,8 @@
         "にこにこ",
         "しています"
       ],
-      "compare": "15"
+      "compare": "15",
+      "free": false
     },
     {
       "image": "sound_16_geragera.webp",
@@ -262,7 +277,8 @@
         "げらげら",
         "笑っています"
       ],
-      "compare": "15"
+      "compare": "15",
+      "free": false
     },
     {
       "image": "sound_17_mogumogu.webp",
@@ -278,7 +294,8 @@
         "もぐもぐ",
         "食べています"
       ],
-      "compare": "17"
+      "compare": "17",
+      "free": false
     },
     {
       "image": "sound_18_paripari.webp",
@@ -294,7 +311,8 @@
         "ぱりぱり",
         "食べています"
       ],
-      "compare": "17"
+      "compare": "17",
+      "free": false
     },
     {
       "image": "sound_19_konkon.webp",
@@ -310,7 +328,8 @@
         "こんこん",
         "とたたきます"
       ],
-      "compare": "19"
+      "compare": "19",
+      "free": false
     },
     {
       "image": "sound_20_dondon.webp",
@@ -326,7 +345,8 @@
         "どんどん",
         "たたきます"
       ],
-      "compare": "19"
+      "compare": "19",
+      "free": false
     }
   ]
 }

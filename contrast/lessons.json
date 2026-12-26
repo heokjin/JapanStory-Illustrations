@@ -21,7 +21,8 @@
       ],
       "unit": "describing",
       "wordId": "大きい",
-      "compare": "1"
+      "compare": "1",
+      "free": true
     },
     {
       "image": "contrast_02_chiisai.webp",
@@ -38,7 +39,8 @@
       ],
       "unit": "describing",
       "wordId": "小さい",
-      "compare": "1"
+      "compare": "1",
+      "free": true
     },
     {
       "image": "contrast_03_nagai.webp",
@@ -55,7 +57,8 @@
       ],
       "unit": "describing",
       "wordId": "長い",
-      "compare": "3"
+      "compare": "3",
+      "free": true
     },
     {
       "image": "contrast_04_mijikai.webp",
@@ -72,7 +75,8 @@
       ],
       "unit": "describing",
       "wordId": "短い",
-      "compare": "3"
+      "compare": "3",
+      "free": true
     },
     {
       "image": "contrast_05_hiroi.webp",
@@ -89,7 +93,8 @@
       ],
       "unit": "describing",
       "wordId": "広い",
-      "compare": "5"
+      "compare": "5",
+      "free": false
     },
     {
       "image": "contrast_06_semai.webp",
@@ -106,7 +111,8 @@
       ],
       "unit": "describing",
       "wordId": "狭い",
-      "compare": "5"
+      "compare": "5",
+      "free": false
     },
     {
       "image": "contrast_07_atarashii.webp",
@@ -123,7 +129,8 @@
       ],
       "unit": "describing",
       "wordId": "新しい",
-      "compare": "7"
+      "compare": "7",
+      "free": false
     },
     {
       "image": "contrast_08_furui.webp",
@@ -140,7 +147,8 @@
       ],
       "unit": "describing",
       "wordId": "古い",
-      "compare": "7"
+      "compare": "7",
+      "free": false
     },
     {
       "image": "contrast_09_omoi.webp",
@@ -157,7 +165,8 @@
       ],
       "unit": "describing",
       "wordId": "重い",
-      "compare": "9"
+      "compare": "9",
+      "free": false
     },
     {
       "image": "contrast_10_karui.webp",
@@ -174,7 +183,8 @@
       ],
       "unit": "describing",
       "wordId": "軽い",
-      "compare": "9"
+      "compare": "9",
+      "free": false
     },
     {
       "image": "contrast_11_atsui.webp",
@@ -191,7 +201,8 @@
       ],
       "unit": "describing",
       "wordId": "厚い",
-      "compare": "11"
+      "compare": "11",
+      "free": false
     },
     {
       "image": "contrast_12_usui.webp",
@@ -208,7 +219,8 @@
       ],
       "unit": "describing",
       "wordId": "薄い",
-      "compare": "11"
+      "compare": "11",
+      "free": false
     },
     {
       "image": "contrast_13_futoi.webp",
@@ -225,7 +237,8 @@
       ],
       "unit": "describing",
       "wordId": "太い",
-      "compare": "13"
+      "compare": "13",
+      "free": false
     },
     {
       "image": "contrast_14_hosoi.webp",
@@ -242,7 +255,8 @@
       ],
       "unit": "describing",
       "wordId": "細い",
-      "compare": "13"
+      "compare": "13",
+      "free": false
     },
     {
       "image": "contrast_15_marui.webp",
@@ -259,7 +273,8 @@
       ],
       "unit": "describing",
       "wordId": "丸い",
-      "compare": "15"
+      "compare": "15",
+      "free": false
     },
     {
       "image": "contrast_16_shikakui.webp",
@@ -276,7 +291,8 @@
       ],
       "unit": "describing",
       "wordId": "四角い",
-      "compare": "15"
+      "compare": "15",
+      "free": false
     }
   ]
 }
