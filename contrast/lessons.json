@@ -20,7 +20,8 @@
         "かばん"
       ],
       "unit": "describing",
-      "wordId": "大きい"
+      "wordId": "大きい",
+      "compare": "1"
     },
     {
       "image": "contrast_02_chiisai.webp",
@@ -36,7 +37,8 @@
         "かばん"
       ],
       "unit": "describing",
-      "wordId": "小さい"
+      "wordId": "小さい",
+      "compare": "1"
     },
     {
       "image": "contrast_03_nagai.webp",
@@ -52,7 +54,8 @@
         "鉛筆"
       ],
       "unit": "describing",
-      "wordId": "長い"
+      "wordId": "長い",
+      "compare": "3"
     },
     {
       "image": "contrast_04_mijikai.webp",
@@ -68,7 +71,8 @@
         "鉛筆"
       ],
       "unit": "describing",
-      "wordId": "短い"
+      "wordId": "短い",
+      "compare": "3"
     },
     {
       "image": "contrast_05_hiroi.webp",
@@ -84,7 +88,8 @@
         "部屋"
       ],
       "unit": "describing",
-      "wordId": "広い"
+      "wordId": "広い",
+      "compare": "5"
     },
     {
       "image": "contrast_06_semai.webp",
@@ -100,7 +105,8 @@
         "部屋"
       ],
       "unit": "describing",
-      "wordId": "狭い"
+      "wordId": "狭い",
+      "compare": "5"
     },
     {
       "image": "contrast_07_atarashii.webp",
@@ -116,7 +122,8 @@
         "靴"
       ],
       "unit": "describing",
-      "wordId": "新しい"
+      "wordId": "新しい",
+      "compare": "7"
     },
     {
       "image": "contrast_08_furui.webp",
@@ -132,7 +139,8 @@
         "靴"
       ],
       "unit": "describing",
-      "wordId": "古い"
+      "wordId": "古い",
+      "compare": "7"
     },
     {
       "image": "contrast_09_omoi.webp",
@@ -148,7 +156,8 @@
         "荷物"
       ],
       "unit": "describing",
-      "wordId": "重い"
+      "wordId": "重い",
+      "compare": "9"
     },
     {
       "image": "contrast_10_karui.webp",
@@ -164,7 +173,8 @@
         "荷物"
       ],
       "unit": "describing",
-      "wordId": "軽い"
+      "wordId": "軽い",
+      "compare": "9"
     },
     {
       "image": "contrast_11_atsui.webp",
@@ -180,7 +190,8 @@
         "本"
       ],
       "unit": "describing",
-      "wordId": "厚い"
+      "wordId": "厚い",
+      "compare": "11"
     },
     {
       "image": "contrast_12_usui.webp",
@@ -196,7 +207,8 @@
         "本"
       ],
       "unit": "describing",
-      "wordId": "薄い"
+      "wordId": "薄い",
+      "compare": "11"
     },
     {
       "image": "contrast_13_futoi.webp",
@@ -212,7 +224,8 @@
         "ロープ"
       ],
       "unit": "describing",
-      "wordId": "太い"
+      "wordId": "太い",
+      "compare": "13"
     },
     {
       "image": "contrast_14_hosoi.webp",
@@ -228,7 +241,8 @@
         "ロープ"
       ],
       "unit": "describing",
-      "wordId": "細い"
+      "wordId": "細い",
+      "compare": "13"
     },
     {
       "image": "contrast_15_marui.webp",
@@ -244,7 +258,8 @@
         "皿"
       ],
       "unit": "describing",
-      "wordId": "丸い"
+      "wordId": "丸い",
+      "compare": "15"
     },
     {
       "image": "contrast_16_shikakui.webp",
@@ -260,7 +275,8 @@
         "皿"
       ],
       "unit": "describing",
-      "wordId": "四角い"
+      "wordId": "四角い",
+      "compare": "15"
     }
   ]
 }

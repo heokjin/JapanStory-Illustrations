@@ -20,7 +20,8 @@
         "開く"
       ],
       "unit": "changes",
-      "wordId": "開く"
+      "wordId": "開く",
+      "compare": "1"
     },
     {
       "image": "change_02_akeru.webp",
@@ -36,7 +37,8 @@
         "開ける"
       ],
       "unit": "changes",
-      "wordId": "開ける"
+      "wordId": "開ける",
+      "compare": "1"
     },
     {
       "image": "change_03_shimaru.webp",
@@ -52,7 +54,8 @@
         "閉まる"
       ],
       "unit": "changes",
-      "wordId": "閉まる"
+      "wordId": "閉まる",
+      "compare": "3"
     },
     {
       "image": "change_04_shimeru.webp",
@@ -68,7 +71,8 @@
         "閉める"
       ],
       "unit": "changes",
-      "wordId": "閉める"
+      "wordId": "閉める",
+      "compare": "3"
     },
     {
       "image": "change_05_hajimaru.webp",
@@ -84,7 +88,8 @@
         "始まる"
       ],
       "unit": "changes",
-      "wordId": "始まる"
+      "wordId": "始まる",
+      "compare": "5"
     },
     {
       "image": "change_06_hajimeru.webp",
@@ -100,7 +105,8 @@
         "始める"
       ],
       "unit": "changes",
-      "wordId": "始める"
+      "wordId": "始める",
+      "compare": "5"
     },
     {
       "image": "change_07_owaru.webp",
@@ -116,7 +122,8 @@
         "終わる"
       ],
       "unit": "changes",
-      "wordId": "終わる"
+      "wordId": "終わる",
+      "compare": "7"
     },
     {
       "image": "change_08_oeru.webp",
@@ -132,7 +139,8 @@
         "終える"
       ],
       "unit": "changes",
-      "wordId": "終える"
+      "wordId": "終える",
+      "compare": "7"
     },
     {
       "image": "change_09_tsuku.webp",
@@ -148,7 +156,8 @@
         "点く"
       ],
       "unit": "changes",
-      "wordId": "点く"
+      "wordId": "点く",
+      "compare": "9"
     },
     {
       "image": "change_10_tsukeru.webp",
@@ -164,7 +173,8 @@
         "点ける"
       ],
       "unit": "changes",
-      "wordId": "点ける"
+      "wordId": "点ける",
+      "compare": "9"
     },
     {
       "image": "change_11_kieru.webp",
@@ -180,7 +190,8 @@
         "消える"
       ],
       "unit": "changes",
-      "wordId": "消える"
+      "wordId": "消える",
+      "compare": "11"
     },
     {
       "image": "change_12_kesu.webp",
@@ -196,7 +207,8 @@
         "消す"
       ],
       "unit": "changes",
-      "wordId": "消す"
+      "wordId": "消す",
+      "compare": "11"
     },
     {
       "image": "change_13_kawaru.webp",
@@ -212,7 +224,8 @@
         "変わる"
       ],
       "unit": "changes",
-      "wordId": "変わる"
+      "wordId": "変わる",
+      "compare": "13"
     },
     {
       "image": "change_14_kaeru.webp",
@@ -228,7 +241,8 @@
         "変える"
       ],
       "unit": "changes",
-      "wordId": "変える"
+      "wordId": "変える",
+      "compare": "13"
     },
     {
       "image": "change_15_waku.webp",
@@ -244,7 +258,8 @@
         "沸く"
       ],
       "unit": "changes",
-      "wordId": "沸く"
+      "wordId": "沸く",
+      "compare": "15"
     },
     {
       "image": "change_16_wakasu.webp",
@@ -260,7 +275,8 @@
         "沸かす"
       ],
       "unit": "changes",
-      "wordId": "沸かす"
+      "wordId": "沸かす",
+      "compare": "15"
     },
     {
       "image": "change_17_kowareru.webp",
@@ -276,7 +292,8 @@
         "壊れる"
       ],
       "unit": "changes",
-      "wordId": "壊れる"
+      "wordId": "壊れる",
+      "compare": "17"
     },
     {
       "image": "change_18_kowasu.webp",
@@ -292,7 +309,8 @@
         "壊す"
       ],
       "unit": "changes",
-      "wordId": "壊す"
+      "wordId": "壊す",
+      "compare": "17"
     },
     {
       "image": "change_19_ochiru.webp",
@@ -308,7 +326,8 @@
         "落ちる"
       ],
       "unit": "changes",
-      "wordId": "落ちる"
+      "wordId": "落ちる",
+      "compare": "19"
     },
     {
       "image": "change_20_otosu.webp",
@@ -324,7 +343,8 @@
         "落とす"
       ],
       "unit": "changes",
-      "wordId": "落とす"
+      "wordId": "落とす",
+      "compare": "19"
     }
   ]
 }

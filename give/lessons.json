@@ -22,7 +22,11 @@
         "借りる"
       ],
       "unit": "exchange",
-      "wordId": "借りる"
+      "wordId": "借りる",
+      "compare": "1",
+      "alsoAccept": [
+        "私は本を友達に借りる"
+      ]
     },
     {
       "image": "give_02_kasu.webp",
@@ -40,7 +44,11 @@
         "貸す"
       ],
       "unit": "exchange",
-      "wordId": "貸す"
+      "wordId": "貸す",
+      "compare": "1",
+      "alsoAccept": [
+        "私は本を友達に貸す"
+      ]
     },
     {
       "image": "give_03_ageru.webp",
@@ -58,7 +66,11 @@
         "あげる"
       ],
       "unit": "exchange",
-      "wordId": "あげる"
+      "wordId": "あげる",
+      "compare": "3",
+      "alsoAccept": [
+        "私はプレゼントを友達にあげる"
+      ]
     },
     {
       "image": "give_04_morau.webp",
@@ -76,7 +88,11 @@
         "もらう"
       ],
       "unit": "exchange",
-      "wordId": "もらう"
+      "wordId": "もらう",
+      "compare": "3",
+      "alsoAccept": [
+        "私はプレゼントを友達にもらう"
+      ]
     },
     {
       "image": "give_05_kureru.webp",
@@ -94,7 +110,11 @@
         "くれる"
       ],
       "unit": "exchange",
-      "wordId": "くれる"
+      "wordId": "くれる",
+      "compare": "3",
+      "alsoAccept": [
+        "友達がプレゼントを私にくれる"
+      ]
     },
     {
       "image": "give_06_kaesu.webp",
@@ -112,7 +132,10 @@
         "返す"
       ],
       "unit": "exchange",
-      "wordId": "返す"
+      "wordId": "返す",
+      "alsoAccept": [
+        "私は借りた本を友達に返す"
+      ]
     },
     {
       "image": "give_07_watasu.webp",
@@ -130,7 +153,11 @@
         "渡す"
       ],
       "unit": "exchange",
-      "wordId": "渡す"
+      "wordId": "渡す",
+      "compare": "7",
+      "alsoAccept": [
+        "私は鍵を友達に渡す"
+      ]
     },
     {
       "image": "give_08_uketoru.webp",
@@ -148,7 +175,11 @@
         "受け取る"
       ],
       "unit": "exchange",
-      "wordId": "受け取る"
+      "wordId": "受け取る",
+      "compare": "7",
+      "alsoAccept": [
+        "私は鍵を友達から受け取る"
+      ]
     },
     {
       "image": "give_09_azukeru.webp",
@@ -166,7 +197,11 @@
         "預ける"
       ],
       "unit": "exchange",
-      "wordId": "預ける"
+      "wordId": "預ける",
+      "compare": "9",
+      "alsoAccept": [
+        "私は荷物を友達に預ける"
+      ]
     },
     {
       "image": "give_10_azukaru.webp",
@@ -183,7 +218,8 @@
         "預かる"
       ],
       "unit": "exchange",
-      "wordId": "預かる"
+      "wordId": "預かる",
+      "compare": "9"
     },
     {
       "image": "give_11_okuru.webp",
@@ -201,7 +237,11 @@
         "送る"
       ],
       "unit": "exchange",
-      "wordId": "送る"
+      "wordId": "送る",
+      "compare": "11",
+      "alsoAccept": [
+        "私は小包を友達に送る"
+      ]
     },
     {
       "image": "give_12_todokeru.webp",
@@ -219,7 +259,11 @@
         "届ける"
       ],
       "unit": "exchange",
-      "wordId": "届ける"
+      "wordId": "届ける",
+      "compare": "11",
+      "alsoAccept": [
+        "私は荷物を友達の家に届ける"
+      ]
     }
   ]
 }

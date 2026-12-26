@@ -20,7 +20,8 @@
         "箱の",
         "上",
         "にいます"
-      ]
+      ],
+      "compare": "1"
     },
     {
       "image": "space_02_shita.webp",
@@ -36,7 +37,8 @@
         "箱の",
         "下",
         "にいます"
-      ]
+      ],
+      "compare": "1"
     },
     {
       "image": "space_03_naka.webp",
@@ -52,7 +54,8 @@
         "箱の",
         "中",
         "にいます"
-      ]
+      ],
+      "compare": "3"
     },
     {
       "image": "space_04_soto.webp",
@@ -68,7 +71,8 @@
         "箱の",
         "外",
         "にいます"
-      ]
+      ],
+      "compare": "3"
     },
     {
       "image": "space_05_mae.webp",
@@ -84,7 +88,8 @@
         "箱の",
         "前",
         "にいます"
-      ]
+      ],
+      "compare": "5"
     },
     {
       "image": "space_06_ushiro.webp",
@@ -100,7 +105,8 @@
         "箱の",
         "後ろ",
         "にいます"
-      ]
+      ],
+      "compare": "5"
     },
     {
       "image": "space_07_hidari.webp",
@@ -118,7 +124,8 @@
         "にいます"
       ],
       "unit": "travel",
-      "wordId": "左"
+      "wordId": "左",
+      "compare": "7"
     },
     {
       "image": "space_08_migi.webp",
@@ -136,7 +143,8 @@
         "にいます"
       ],
       "unit": "travel",
-      "wordId": "右"
+      "wordId": "右",
+      "compare": "7"
     },
     {
       "image": "space_09_tonari.webp",
@@ -152,7 +160,8 @@
         "犬の",
         "隣",
         "にいます"
-      ]
+      ],
+      "compare": "9"
     },
     {
       "image": "space_10_aida.webp",
@@ -168,7 +177,8 @@
         "二つの箱の",
         "間",
         "にいます"
-      ]
+      ],
+      "compare": "9"
     },
     {
       "image": "space_11_chikaku.webp",
@@ -184,7 +194,8 @@
         "箱の",
         "近く",
         "にいます"
-      ]
+      ],
+      "compare": "11"
     },
     {
       "image": "space_12_tooku.webp",
@@ -200,7 +211,8 @@
         "箱から",
         "遠く",
         "離れています"
-      ]
+      ],
+      "compare": "11"
     }
   ]
 }

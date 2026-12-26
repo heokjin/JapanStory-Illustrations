@@ -19,7 +19,8 @@
         "雨が",
         "しとしと",
         "降っています"
-      ]
+      ],
+      "compare": "1"
     },
     {
       "image": "sound_02_zaazaa.webp",
@@ -34,7 +35,8 @@
         "雨が",
         "ざあざあ",
         "降っています"
-      ]
+      ],
+      "compare": "1"
     },
     {
       "image": "sound_03_soyosoyo.webp",
@@ -49,7 +51,8 @@
         "風が",
         "そよそよ",
         "吹いています"
-      ]
+      ],
+      "compare": "3"
     },
     {
       "image": "sound_04_byuubyuu.webp",
@@ -64,7 +67,8 @@
         "風が",
         "びゅうびゅう",
         "吹いています"
-      ]
+      ],
+      "compare": "3"
     },
     {
       "image": "sound_05_kirakira.webp",
@@ -79,7 +83,8 @@
         "水面が",
         "きらきら",
         "光っています"
-      ]
+      ],
+      "compare": "5"
     },
     {
       "image": "sound_06_pikapika.webp",
@@ -94,7 +99,8 @@
         "床が",
         "ぴかぴか",
         "です"
-      ]
+      ],
+      "compare": "5"
     },
     {
       "image": "sound_07_fuwafuwa.webp",
@@ -109,7 +115,8 @@
         "タオルが",
         "ふわふわ",
         "です"
-      ]
+      ],
+      "compare": "7"
     },
     {
       "image": "sound_08_gowagowa.webp",
@@ -124,7 +131,8 @@
         "タオルが",
         "ごわごわ",
         "します"
-      ]
+      ],
+      "compare": "7"
     },
     {
       "image": "sound_09_sarasara.webp",
@@ -139,7 +147,8 @@
         "砂が",
         "さらさら",
         "と指の間から落ちます"
-      ]
+      ],
+      "compare": "9"
     },
     {
       "image": "sound_10_betabeta.webp",
@@ -155,7 +164,8 @@
         "はちみつで",
         "べたべた",
         "です"
-      ]
+      ],
+      "compare": "9"
     },
     {
       "image": "sound_11_suyasuya.webp",
@@ -170,7 +180,8 @@
         "猫が",
         "すやすや",
         "眠っています"
-      ]
+      ],
+      "compare": "11"
     },
     {
       "image": "sound_12_utouto.webp",
@@ -185,7 +196,8 @@
         "電車で",
         "うとうと",
         "しています"
-      ]
+      ],
+      "compare": "11"
     },
     {
       "image": "sound_13_wakuwaku.webp",
@@ -201,7 +213,8 @@
         "楽しみで",
         "わくわく",
         "しています"
-      ]
+      ],
+      "compare": "13"
     },
     {
       "image": "sound_14_dokidoki.webp",
@@ -216,7 +229,8 @@
         "発表の前で",
         "どきどき",
         "しています"
-      ]
+      ],
+      "compare": "13"
     },
     {
       "image": "sound_15_nikoniko.webp",
@@ -231,7 +245,8 @@
         "友達が",
         "にこにこ",
         "しています"
-      ]
+      ],
+      "compare": "15"
     },
     {
       "image": "sound_16_geragera.webp",
@@ -246,7 +261,8 @@
         "友達が",
         "げらげら",
         "笑っています"
-      ]
+      ],
+      "compare": "15"
     },
     {
       "image": "sound_17_mogumogu.webp",
@@ -261,7 +277,8 @@
         "パンを",
         "もぐもぐ",
         "食べています"
-      ]
+      ],
+      "compare": "17"
     },
     {
       "image": "sound_18_paripari.webp",
@@ -276,7 +293,8 @@
         "せんべいを",
         "ぱりぱり",
         "食べています"
-      ]
+      ],
+      "compare": "17"
     },
     {
       "image": "sound_19_konkon.webp",
@@ -291,7 +309,8 @@
         "ドアを",
         "こんこん",
         "とたたきます"
-      ]
+      ],
+      "compare": "19"
     },
     {
       "image": "sound_20_dondon.webp",
@@ -306,7 +325,8 @@
         "ドアを",
         "どんどん",
         "たたきます"
-      ]
+      ],
+      "compare": "19"
     }
   ]
 }
