@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "order": 3,
+  "title": {
+    "ko": "주고받기와 행동의 방향",
+    "en": "Giving and receiving"
+  },
+  "items": [
+    {
+      "image": "give_01_kariru.webp",
+      "word": "借りる",
+      "reading": "かりる",
+      "meaning": {
+        "ko": "나는 친구에게 책을 빌린다",
+        "en": "I borrow a book from a friend"
+      },
+      "sentence": "私は友達に本を借りる。",
+      "parts": [
+        "私は",
+        "友達に",
+        "本を",
+        "借りる"
+      ],
+      "unit": "exchange",
+      "wordId": "借りる"
+    },
+    {
+      "image": "give_02_kasu.webp",
+      "word": "貸す",
+      "reading": "かす",
+      "meaning": {
+        "ko": "나는 친구에게 책을 빌려준다",
+        "en": "I lend a book to a friend"
+      },
+      "sentence": "私は友達に本を貸す。",
+      "parts": [
+        "私は",
+        "友達に",
+        "本を",
+        "貸す"
+      ],
+      "unit": "exchange",
+      "wordId": "貸す"
+    },
+    {
+      "image": "give_03_ageru.webp",
+      "word": "あげる",
+      "reading": "あげる",
+      "meaning": {
+        "ko": "나는 친구에게 선물을 준다",
+        "en": "I give a friend a present"
+      },
+      "sentence": "私は友達にプレゼントをあげる。",
+      "parts": [
+        "私は",
+        "友達に",
+        "プレゼントを",
+        "あげる"
+      ],
+      "unit": "exchange",
+      "wordId": "あげる"
+    },
+    {
+      "image": "give_04_morau.webp",
+      "word": "もらう",
+      "reading": "もらう",
+      "meaning": {
+        "ko": "나는 친구에게 선물을 받는다",
+        "en": "I receive a present from a friend"
+      },
+      "sentence": "私は友達にプレゼントをもらう。",
+      "parts": [
+        "私は",
+        "友達に",
+        "プレゼントを",
+        "もらう"
+      ],
+      "unit": "exchange",
+      "wordId": "もらう"
+    },
+    {
+      "image": "give_05_kureru.webp",
+      "word": "くれる",
+      "reading": "くれる",
+      "meaning": {
+        "ko": "친구가 나에게 선물을 준다",
+        "en": "A friend gives me a present"
+      },
+      "sentence": "友達が私にプレゼントをくれる。",
+      "parts": [
+        "友達が",
+        "私に",
+        "プレゼントを",
+        "くれる"
+      ],
+      "unit": "exchange",
+      "wordId": "くれる"
+    },
+    {
+      "image": "give_06_kaesu.webp",
+      "word": "返す",
+      "reading": "かえす",
+      "meaning": {
+        "ko": "나는 친구에게 빌린 책을 돌려준다",
+        "en": "I return the book I borrowed from a friend"
+      },
+      "sentence": "私は友達に借りた本を返す。",
+      "parts": [
+        "私は",
+        "友達に",
+        "借りた本を",
+        "返す"
+      ],
+      "unit": "exchange",
+      "wordId": "返す"
+    },
+    {
+      "image": "give_07_watasu.webp",
+      "word": "渡す",
+      "reading": "わたす",
+      "meaning": {
+        "ko": "나는 친구에게 열쇠를 건넨다",
+        "en": "I hand a key to a friend"
+      },
+      "sentence": "私は友達に鍵を渡す。",
+      "parts": [
+        "私は",
+        "友達に",
+        "鍵を",
+        "渡す"
+      ],
+      "unit": "exchange",
+      "wordId": "渡す"
+    },
+    {
+      "image": "give_08_uketoru.webp",
+      "word": "受け取る",
+      "reading": "うけとる",
+      "meaning": {
+        "ko": "나는 친구에게서 열쇠를 건네받는다",
+        "en": "I receive a key from a friend"
+      },
+      "sentence": "私は友達から鍵を受け取る。",
+      "parts": [
+        "私は",
+        "友達から",
+        "鍵を",
+        "受け取る"
+      ],
+      "unit": "exchange",
+      "wordId": "受け取る"
+    },
+    {
+      "image": "give_09_azukeru.webp",
+      "word": "預ける",
+      "reading": "あずける",
+      "meaning": {
+        "ko": "나는 친구에게 짐을 맡긴다",
+        "en": "I leave my bag with a friend"
+      },
+      "sentence": "私は友達に荷物を預ける。",
+      "parts": [
+        "私は",
+        "友達に",
+        "荷物を",
+        "預ける"
+      ],
+      "unit": "exchange",
+      "wordId": "預ける"
+    },
+    {
+      "image": "give_10_azukaru.webp",
+      "word": "預かる",
+      "reading": "あずかる",
+      "meaning": {
+        "ko": "나는 친구의 짐을 맡아 둔다",
+        "en": "I look after a friend's bag"
+      },
+      "sentence": "私は友達の荷物を預かる。",
+      "parts": [
+        "私は",
+        "友達の荷物を",
+        "預かる"
+      ],
+      "unit": "exchange",
+      "wordId": "預かる"
+    },
+    {
+      "image": "give_11_okuru.webp",
+      "word": "送る",
+      "reading": "おくる",
+      "meaning": {
+        "ko": "나는 친구에게 소포를 보낸다",
+        "en": "I send a parcel to a friend"
+      },
+      "sentence": "私は友達に小包を送る。",
+      "parts": [
+        "私は",
+        "友達に",
+        "小包を",
+        "送る"
+      ],
+      "unit": "exchange",
+      "wordId": "送る"
+    },
+    {
+      "image": "give_12_todokeru.webp",
+      "word": "届ける",
+      "reading": "とどける",
+      "meaning": {
+        "ko": "나는 친구 집에 짐을 가져다준다",
+        "en": "I deliver a package to a friend's house"
+      },
+      "sentence": "私は友達の家に荷物を届ける。",
+      "parts": [
+        "私は",
+        "友達の家に",
+        "荷物を",
+        "届ける"
+      ],
+      "unit": "exchange",
+      "wordId": "届ける"
+    }
+  ]
+}

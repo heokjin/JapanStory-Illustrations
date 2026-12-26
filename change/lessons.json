@@ -1,0 +1,330 @@
+{
+  "schema": 1,
+  "order": 4,
+  "title": {
+    "ko": "자동사와 타동사",
+    "en": "Things that happen and actions"
+  },
+  "items": [
+    {
+      "image": "change_01_aku.webp",
+      "word": "開く",
+      "reading": "あく",
+      "meaning": {
+        "ko": "문이 열리다",
+        "en": "The door opens"
+      },
+      "sentence": "ドアが開く。",
+      "parts": [
+        "ドアが",
+        "開く"
+      ],
+      "unit": "changes",
+      "wordId": "開く"
+    },
+    {
+      "image": "change_02_akeru.webp",
+      "word": "開ける",
+      "reading": "あける",
+      "meaning": {
+        "ko": "문을 열다",
+        "en": "Open the door"
+      },
+      "sentence": "ドアを開ける。",
+      "parts": [
+        "ドアを",
+        "開ける"
+      ],
+      "unit": "changes",
+      "wordId": "開ける"
+    },
+    {
+      "image": "change_03_shimaru.webp",
+      "word": "閉まる",
+      "reading": "しまる",
+      "meaning": {
+        "ko": "문이 닫히다",
+        "en": "The door closes"
+      },
+      "sentence": "ドアが閉まる。",
+      "parts": [
+        "ドアが",
+        "閉まる"
+      ],
+      "unit": "changes",
+      "wordId": "閉まる"
+    },
+    {
+      "image": "change_04_shimeru.webp",
+      "word": "閉める",
+      "reading": "しめる",
+      "meaning": {
+        "ko": "문을 닫다",
+        "en": "Close the door"
+      },
+      "sentence": "ドアを閉める。",
+      "parts": [
+        "ドアを",
+        "閉める"
+      ],
+      "unit": "changes",
+      "wordId": "閉める"
+    },
+    {
+      "image": "change_05_hajimaru.webp",
+      "word": "始まる",
+      "reading": "はじまる",
+      "meaning": {
+        "ko": "연극이 시작되다",
+        "en": "The play begins"
+      },
+      "sentence": "劇が始まる。",
+      "parts": [
+        "劇が",
+        "始まる"
+      ],
+      "unit": "changes",
+      "wordId": "始まる"
+    },
+    {
+      "image": "change_06_hajimeru.webp",
+      "word": "始める",
+      "reading": "はじめる",
+      "meaning": {
+        "ko": "연극을 시작하다",
+        "en": "Start the play"
+      },
+      "sentence": "劇を始める。",
+      "parts": [
+        "劇を",
+        "始める"
+      ],
+      "unit": "changes",
+      "wordId": "始める"
+    },
+    {
+      "image": "change_07_owaru.webp",
+      "word": "終わる",
+      "reading": "おわる",
+      "meaning": {
+        "ko": "연극이 끝나다",
+        "en": "The play ends"
+      },
+      "sentence": "劇が終わる。",
+      "parts": [
+        "劇が",
+        "終わる"
+      ],
+      "unit": "changes",
+      "wordId": "終わる"
+    },
+    {
+      "image": "change_08_oeru.webp",
+      "word": "終える",
+      "reading": "おえる",
+      "meaning": {
+        "ko": "연기를 마치다",
+        "en": "Finish the performance"
+      },
+      "sentence": "演技を終える。",
+      "parts": [
+        "演技を",
+        "終える"
+      ],
+      "unit": "changes",
+      "wordId": "終える"
+    },
+    {
+      "image": "change_09_tsuku.webp",
+      "word": "点く",
+      "reading": "つく",
+      "meaning": {
+        "ko": "불이 켜지다",
+        "en": "The light comes on"
+      },
+      "sentence": "電気が点く。",
+      "parts": [
+        "電気が",
+        "点く"
+      ],
+      "unit": "changes",
+      "wordId": "点く"
+    },
+    {
+      "image": "change_10_tsukeru.webp",
+      "word": "点ける",
+      "reading": "つける",
+      "meaning": {
+        "ko": "불을 켜다",
+        "en": "Turn on the light"
+      },
+      "sentence": "電気を点ける。",
+      "parts": [
+        "電気を",
+        "点ける"
+      ],
+      "unit": "changes",
+      "wordId": "点ける"
+    },
+    {
+      "image": "change_11_kieru.webp",
+      "word": "消える",
+      "reading": "きえる",
+      "meaning": {
+        "ko": "불이 꺼지다",
+        "en": "The light goes out"
+      },
+      "sentence": "電気が消える。",
+      "parts": [
+        "電気が",
+        "消える"
+      ],
+      "unit": "changes",
+      "wordId": "消える"
+    },
+    {
+      "image": "change_12_kesu.webp",
+      "word": "消す",
+      "reading": "けす",
+      "meaning": {
+        "ko": "불을 끄다",
+        "en": "Turn off the light"
+      },
+      "sentence": "電気を消す。",
+      "parts": [
+        "電気を",
+        "消す"
+      ],
+      "unit": "changes",
+      "wordId": "消す"
+    },
+    {
+      "image": "change_13_kawaru.webp",
+      "word": "変わる",
+      "reading": "かわる",
+      "meaning": {
+        "ko": "조명 색이 바뀌다",
+        "en": "The light changes color"
+      },
+      "sentence": "照明の色が変わる。",
+      "parts": [
+        "照明の色が",
+        "変わる"
+      ],
+      "unit": "changes",
+      "wordId": "変わる"
+    },
+    {
+      "image": "change_14_kaeru.webp",
+      "word": "変える",
+      "reading": "かえる",
+      "meaning": {
+        "ko": "조명 색을 바꾸다",
+        "en": "Change the color of the light"
+      },
+      "sentence": "照明の色を変える。",
+      "parts": [
+        "照明の色を",
+        "変える"
+      ],
+      "unit": "changes",
+      "wordId": "変える"
+    },
+    {
+      "image": "change_15_waku.webp",
+      "word": "沸く",
+      "reading": "わく",
+      "meaning": {
+        "ko": "물이 끓다",
+        "en": "The water boils"
+      },
+      "sentence": "お湯が沸く。",
+      "parts": [
+        "お湯が",
+        "沸く"
+      ],
+      "unit": "changes",
+      "wordId": "沸く"
+    },
+    {
+      "image": "change_16_wakasu.webp",
+      "word": "沸かす",
+      "reading": "わかす",
+      "meaning": {
+        "ko": "물을 끓이다",
+        "en": "Boil water"
+      },
+      "sentence": "お湯を沸かす。",
+      "parts": [
+        "お湯を",
+        "沸かす"
+      ],
+      "unit": "changes",
+      "wordId": "沸かす"
+    },
+    {
+      "image": "change_17_kowareru.webp",
+      "word": "壊れる",
+      "reading": "こわれる",
+      "meaning": {
+        "ko": "장난감이 망가지다",
+        "en": "The toy breaks"
+      },
+      "sentence": "おもちゃが壊れる。",
+      "parts": [
+        "おもちゃが",
+        "壊れる"
+      ],
+      "unit": "changes",
+      "wordId": "壊れる"
+    },
+    {
+      "image": "change_18_kowasu.webp",
+      "word": "壊す",
+      "reading": "こわす",
+      "meaning": {
+        "ko": "장난감을 망가뜨리다",
+        "en": "Break the toy"
+      },
+      "sentence": "おもちゃを壊す。",
+      "parts": [
+        "おもちゃを",
+        "壊す"
+      ],
+      "unit": "changes",
+      "wordId": "壊す"
+    },
+    {
+      "image": "change_19_ochiru.webp",
+      "word": "落ちる",
+      "reading": "おちる",
+      "meaning": {
+        "ko": "사과가 떨어지다",
+        "en": "An apple falls"
+      },
+      "sentence": "りんごが落ちる。",
+      "parts": [
+        "りんごが",
+        "落ちる"
+      ],
+      "unit": "changes",
+      "wordId": "落ちる"
+    },
+    {
+      "image": "change_20_otosu.webp",
+      "word": "落とす",
+      "reading": "おとす",
+      "meaning": {
+        "ko": "사과를 떨어뜨리다",
+        "en": "Drop an apple"
+      },
+      "sentence": "りんごを落とす。",
+      "parts": [
+        "りんごを",
+        "落とす"
+      ],
+      "unit": "changes",
+      "wordId": "落とす"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "order": 7,
+  "title": {
+    "ko": "의성어와 의태어",
+    "en": "Sounds and sensations"
+  },
+  "items": [
+    {
+      "image": "sound_01_shitoshito.webp",
+      "word": "しとしと",
+      "reading": "しとしと",
+      "meaning": {
+        "ko": "비가 부슬부슬 내리다",
+        "en": "Rain falls softly and steadily"
+      },
+      "sentence": "雨がしとしと降っています。",
+      "parts": [
+        "雨が",
+        "しとしと",
+        "降っています"
+      ]
+    },
+    {
+      "image": "sound_02_zaazaa.webp",
+      "word": "ざあざあ",
+      "reading": "ざあざあ",
+      "meaning": {
+        "ko": "비가 세차게 쏟아지다",
+        "en": "Rain pours down"
+      },
+      "sentence": "雨がざあざあ降っています。",
+      "parts": [
+        "雨が",
+        "ざあざあ",
+        "降っています"
+      ]
+    },
+    {
+      "image": "sound_03_soyosoyo.webp",
+      "word": "そよそよ",
+      "reading": "そよそよ",
+      "meaning": {
+        "ko": "바람이 산들산들 불다",
+        "en": "A breeze blows gently"
+      },
+      "sentence": "風がそよそよ吹いています。",
+      "parts": [
+        "風が",
+        "そよそよ",
+        "吹いています"
+      ]
+    },
+    {
+      "image": "sound_04_byuubyuu.webp",
+      "word": "びゅうびゅう",
+      "reading": "びゅうびゅう",
+      "meaning": {
+        "ko": "바람이 휭휭 세차게 불다",
+        "en": "The wind howls"
+      },
+      "sentence": "風がびゅうびゅう吹いています。",
+      "parts": [
+        "風が",
+        "びゅうびゅう",
+        "吹いています"
+      ]
+    },
+    {
+      "image": "sound_05_kirakira.webp",
+      "word": "きらきら",
+      "reading": "きらきら",
+      "meaning": {
+        "ko": "수면이 반짝반짝 빛나다",
+        "en": "The water sparkles"
+      },
+      "sentence": "水面がきらきら光っています。",
+      "parts": [
+        "水面が",
+        "きらきら",
+        "光っています"
+      ]
+    },
+    {
+      "image": "sound_06_pikapika.webp",
+      "word": "ぴかぴか",
+      "reading": "ぴかぴか",
+      "meaning": {
+        "ko": "바닥이 윤이 나다",
+        "en": "The floor is shiny"
+      },
+      "sentence": "床がぴかぴかです。",
+      "parts": [
+        "床が",
+        "ぴかぴか",
+        "です"
+      ]
+    },
+    {
+      "image": "sound_07_fuwafuwa.webp",
+      "word": "ふわふわ",
+      "reading": "ふわふわ",
+      "meaning": {
+        "ko": "수건이 폭신폭신하다",
+        "en": "The towel is fluffy"
+      },
+      "sentence": "タオルがふわふわです。",
+      "parts": [
+        "タオルが",
+        "ふわふわ",
+        "です"
+      ]
+    },
+    {
+      "image": "sound_08_gowagowa.webp",
+      "word": "ごわごわ",
+      "reading": "ごわごわ",
+      "meaning": {
+        "ko": "수건이 뻣뻣하고 거칠다",
+        "en": "The towel feels rough and stiff"
+      },
+      "sentence": "タオルがごわごわします。",
+      "parts": [
+        "タオルが",
+        "ごわごわ",
+        "します"
+      ]
+    },
+    {
+      "image": "sound_09_sarasara.webp",
+      "word": "さらさら",
+      "reading": "さらさら",
+      "meaning": {
+        "ko": "마른 모래가 손가락 사이로 사르르 흐르다",
+        "en": "Sand flows smoothly through my fingers"
+      },
+      "sentence": "砂がさらさらと指の間から落ちます。",
+      "parts": [
+        "砂が",
+        "さらさら",
+        "と指の間から落ちます"
+      ]
+    },
+    {
+      "image": "sound_10_betabeta.webp",
+      "word": "べたべた",
+      "reading": "べたべた",
+      "meaning": {
+        "ko": "손이 꿀로 끈적끈적하다",
+        "en": "My hands are sticky with honey"
+      },
+      "sentence": "手がはちみつでべたべたです。",
+      "parts": [
+        "手が",
+        "はちみつで",
+        "べたべた",
+        "です"
+      ]
+    },
+    {
+      "image": "sound_11_suyasuya.webp",
+      "word": "すやすや",
+      "reading": "すやすや",
+      "meaning": {
+        "ko": "고양이가 새근새근 자다",
+        "en": "The cat sleeps peacefully"
+      },
+      "sentence": "猫がすやすや眠っています。",
+      "parts": [
+        "猫が",
+        "すやすや",
+        "眠っています"
+      ]
+    },
+    {
+      "image": "sound_12_utouto.webp",
+      "word": "うとうと",
+      "reading": "うとうと",
+      "meaning": {
+        "ko": "전철에서 꾸벅꾸벅 졸다",
+        "en": "I nod off on the train"
+      },
+      "sentence": "電車でうとうとしています。",
+      "parts": [
+        "電車で",
+        "うとうと",
+        "しています"
+      ]
+    },
+    {
+      "image": "sound_13_wakuwaku.webp",
+      "word": "わくわく",
+      "reading": "わくわく",
+      "meaning": {
+        "ko": "여행이 기대되어 설레다",
+        "en": "I am excited about the trip"
+      },
+      "sentence": "旅行が楽しみでわくわくしています。",
+      "parts": [
+        "旅行が",
+        "楽しみで",
+        "わくわく",
+        "しています"
+      ]
+    },
+    {
+      "image": "sound_14_dokidoki.webp",
+      "word": "どきどき",
+      "reading": "どきどき",
+      "meaning": {
+        "ko": "발표 전에 긴장해 가슴이 두근거리다",
+        "en": "My heart pounds before my presentation"
+      },
+      "sentence": "発表の前でどきどきしています。",
+      "parts": [
+        "発表の前で",
+        "どきどき",
+        "しています"
+      ]
+    },
+    {
+      "image": "sound_15_nikoniko.webp",
+      "word": "にこにこ",
+      "reading": "にこにこ",
+      "meaning": {
+        "ko": "친구가 생글생글 웃다",
+        "en": "My friend smiles happily"
+      },
+      "sentence": "友達がにこにこしています。",
+      "parts": [
+        "友達が",
+        "にこにこ",
+        "しています"
+      ]
+    },
+    {
+      "image": "sound_16_geragera.webp",
+      "word": "げらげら",
+      "reading": "げらげら",
+      "meaning": {
+        "ko": "친구가 껄껄 웃다",
+        "en": "My friend laughs loudly"
+      },
+      "sentence": "友達がげらげら笑っています。",
+      "parts": [
+        "友達が",
+        "げらげら",
+        "笑っています"
+      ]
+    },
+    {
+      "image": "sound_17_mogumogu.webp",
+      "word": "もぐもぐ",
+      "reading": "もぐもぐ",
+      "meaning": {
+        "ko": "빵을 오물오물 먹다",
+        "en": "Chew bread with small bites"
+      },
+      "sentence": "パンをもぐもぐ食べています。",
+      "parts": [
+        "パンを",
+        "もぐもぐ",
+        "食べています"
+      ]
+    },
+    {
+      "image": "sound_18_paripari.webp",
+      "word": "ぱりぱり",
+      "reading": "ぱりぱり",
+      "meaning": {
+        "ko": "전병을 바삭바삭 먹다",
+        "en": "Crunch on a rice cracker"
+      },
+      "sentence": "せんべいをぱりぱり食べています。",
+      "parts": [
+        "せんべいを",
+        "ぱりぱり",
+        "食べています"
+      ]
+    },
+    {
+      "image": "sound_19_konkon.webp",
+      "word": "こんこん",
+      "reading": "こんこん",
+      "meaning": {
+        "ko": "문을 똑똑 두드리다",
+        "en": "Tap lightly on the door"
+      },
+      "sentence": "ドアをこんこんとたたきます。",
+      "parts": [
+        "ドアを",
+        "こんこん",
+        "とたたきます"
+      ]
+    },
+    {
+      "image": "sound_20_dondon.webp",
+      "word": "どんどん",
+      "reading": "どんどん",
+      "meaning": {
+        "ko": "문을 쾅쾅 두드리다",
+        "en": "Bang on the door"
+      },
+      "sentence": "ドアをどんどんたたきます。",
+      "parts": [
+        "ドアを",
+        "どんどん",
+        "たたきます"
+      ]
+    }
+  ]
+}

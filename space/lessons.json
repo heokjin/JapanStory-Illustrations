@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "order": 6,
+  "title": {
+    "ko": "위치와 공간",
+    "en": "Position and space"
+  },
+  "items": [
+    {
+      "image": "space_01_ue.webp",
+      "word": "上",
+      "reading": "うえ",
+      "meaning": {
+        "ko": "상자 위",
+        "en": "On the box"
+      },
+      "sentence": "猫は箱の上にいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "上",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_02_shita.webp",
+      "word": "下",
+      "reading": "した",
+      "meaning": {
+        "ko": "상자 아래",
+        "en": "Under the box"
+      },
+      "sentence": "猫は箱の下にいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "下",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_03_naka.webp",
+      "word": "中",
+      "reading": "なか",
+      "meaning": {
+        "ko": "상자 안",
+        "en": "Inside the box"
+      },
+      "sentence": "猫は箱の中にいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "中",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_04_soto.webp",
+      "word": "外",
+      "reading": "そと",
+      "meaning": {
+        "ko": "상자 밖",
+        "en": "Outside the box"
+      },
+      "sentence": "猫は箱の外にいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "外",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_05_mae.webp",
+      "word": "前",
+      "reading": "まえ",
+      "meaning": {
+        "ko": "상자 앞",
+        "en": "In front of the box"
+      },
+      "sentence": "猫は箱の前にいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "前",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_06_ushiro.webp",
+      "word": "後ろ",
+      "reading": "うしろ",
+      "meaning": {
+        "ko": "상자 뒤",
+        "en": "Behind the box"
+      },
+      "sentence": "猫は箱の後ろにいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "後ろ",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_07_hidari.webp",
+      "word": "左",
+      "reading": "ひだり",
+      "meaning": {
+        "ko": "상자 왼쪽",
+        "en": "To the left of the box"
+      },
+      "sentence": "猫は箱の左にいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "左",
+        "にいます"
+      ],
+      "unit": "travel",
+      "wordId": "左"
+    },
+    {
+      "image": "space_08_migi.webp",
+      "word": "右",
+      "reading": "みぎ",
+      "meaning": {
+        "ko": "상자 오른쪽",
+        "en": "To the right of the box"
+      },
+      "sentence": "猫は箱の右にいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "右",
+        "にいます"
+      ],
+      "unit": "travel",
+      "wordId": "右"
+    },
+    {
+      "image": "space_09_tonari.webp",
+      "word": "隣",
+      "reading": "となり",
+      "meaning": {
+        "ko": "개 바로 옆",
+        "en": "Right next to the dog"
+      },
+      "sentence": "猫は犬の隣にいます。",
+      "parts": [
+        "猫は",
+        "犬の",
+        "隣",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_10_aida.webp",
+      "word": "間",
+      "reading": "あいだ",
+      "meaning": {
+        "ko": "두 상자 사이",
+        "en": "Between two boxes"
+      },
+      "sentence": "猫は二つの箱の間にいます。",
+      "parts": [
+        "猫は",
+        "二つの箱の",
+        "間",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_11_chikaku.webp",
+      "word": "近く",
+      "reading": "ちかく",
+      "meaning": {
+        "ko": "상자 가까이",
+        "en": "Near the box"
+      },
+      "sentence": "猫は箱の近くにいます。",
+      "parts": [
+        "猫は",
+        "箱の",
+        "近く",
+        "にいます"
+      ]
+    },
+    {
+      "image": "space_12_tooku.webp",
+      "word": "遠く",
+      "reading": "とおく",
+      "meaning": {
+        "ko": "상자에서 멀리",
+        "en": "Far from the box"
+      },
+      "sentence": "猫は箱から遠く離れています。",
+      "parts": [
+        "猫は",
+        "箱から",
+        "遠く",
+        "離れています"
+      ]
+    }
+  ]
+}

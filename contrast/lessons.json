@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "order": 5,
+  "title": {
+    "ko": "형용사와 반대말",
+    "en": "Opposites"
+  },
+  "items": [
+    {
+      "image": "contrast_01_ookii.webp",
+      "word": "大きい",
+      "reading": "おおきい",
+      "meaning": {
+        "ko": "큰 가방",
+        "en": "A large bag"
+      },
+      "sentence": "大きいかばん。",
+      "parts": [
+        "大きい",
+        "かばん"
+      ],
+      "unit": "describing",
+      "wordId": "大きい"
+    },
+    {
+      "image": "contrast_02_chiisai.webp",
+      "word": "小さい",
+      "reading": "ちいさい",
+      "meaning": {
+        "ko": "작은 가방",
+        "en": "A small bag"
+      },
+      "sentence": "小さいかばん。",
+      "parts": [
+        "小さい",
+        "かばん"
+      ],
+      "unit": "describing",
+      "wordId": "小さい"
+    },
+    {
+      "image": "contrast_03_nagai.webp",
+      "word": "長い",
+      "reading": "ながい",
+      "meaning": {
+        "ko": "긴 연필",
+        "en": "A long pencil"
+      },
+      "sentence": "長い鉛筆。",
+      "parts": [
+        "長い",
+        "鉛筆"
+      ],
+      "unit": "describing",
+      "wordId": "長い"
+    },
+    {
+      "image": "contrast_04_mijikai.webp",
+      "word": "短い",
+      "reading": "みじかい",
+      "meaning": {
+        "ko": "짧은 연필",
+        "en": "A short pencil"
+      },
+      "sentence": "短い鉛筆。",
+      "parts": [
+        "短い",
+        "鉛筆"
+      ],
+      "unit": "describing",
+      "wordId": "短い"
+    },
+    {
+      "image": "contrast_05_hiroi.webp",
+      "word": "広い",
+      "reading": "ひろい",
+      "meaning": {
+        "ko": "넓은 방",
+        "en": "A spacious room"
+      },
+      "sentence": "広い部屋。",
+      "parts": [
+        "広い",
+        "部屋"
+      ],
+      "unit": "describing",
+      "wordId": "広い"
+    },
+    {
+      "image": "contrast_06_semai.webp",
+      "word": "狭い",
+      "reading": "せまい",
+      "meaning": {
+        "ko": "좁은 방",
+        "en": "A cramped room"
+      },
+      "sentence": "狭い部屋。",
+      "parts": [
+        "狭い",
+        "部屋"
+      ],
+      "unit": "describing",
+      "wordId": "狭い"
+    },
+    {
+      "image": "contrast_07_atarashii.webp",
+      "word": "新しい",
+      "reading": "あたらしい",
+      "meaning": {
+        "ko": "새 신발",
+        "en": "New shoes"
+      },
+      "sentence": "新しい靴。",
+      "parts": [
+        "新しい",
+        "靴"
+      ],
+      "unit": "describing",
+      "wordId": "新しい"
+    },
+    {
+      "image": "contrast_08_furui.webp",
+      "word": "古い",
+      "reading": "ふるい",
+      "meaning": {
+        "ko": "낡은 신발",
+        "en": "Old shoes"
+      },
+      "sentence": "古い靴。",
+      "parts": [
+        "古い",
+        "靴"
+      ],
+      "unit": "describing",
+      "wordId": "古い"
+    },
+    {
+      "image": "contrast_09_omoi.webp",
+      "word": "重い",
+      "reading": "おもい",
+      "meaning": {
+        "ko": "무거운 짐",
+        "en": "Heavy luggage"
+      },
+      "sentence": "重い荷物。",
+      "parts": [
+        "重い",
+        "荷物"
+      ],
+      "unit": "describing",
+      "wordId": "重い"
+    },
+    {
+      "image": "contrast_10_karui.webp",
+      "word": "軽い",
+      "reading": "かるい",
+      "meaning": {
+        "ko": "가벼운 짐",
+        "en": "Light luggage"
+      },
+      "sentence": "軽い荷物。",
+      "parts": [
+        "軽い",
+        "荷物"
+      ],
+      "unit": "describing",
+      "wordId": "軽い"
+    },
+    {
+      "image": "contrast_11_atsui.webp",
+      "word": "厚い",
+      "reading": "あつい",
+      "meaning": {
+        "ko": "두꺼운 책",
+        "en": "A thick book"
+      },
+      "sentence": "厚い本。",
+      "parts": [
+        "厚い",
+        "本"
+      ],
+      "unit": "describing",
+      "wordId": "厚い"
+    },
+    {
+      "image": "contrast_12_usui.webp",
+      "word": "薄い",
+      "reading": "うすい",
+      "meaning": {
+        "ko": "얇은 책",
+        "en": "A thin book"
+      },
+      "sentence": "薄い本。",
+      "parts": [
+        "薄い",
+        "本"
+      ],
+      "unit": "describing",
+      "wordId": "薄い"
+    },
+    {
+      "image": "contrast_13_futoi.webp",
+      "word": "太い",
+      "reading": "ふとい",
+      "meaning": {
+        "ko": "굵은 밧줄",
+        "en": "A thick rope"
+      },
+      "sentence": "太いロープ。",
+      "parts": [
+        "太い",
+        "ロープ"
+      ],
+      "unit": "describing",
+      "wordId": "太い"
+    },
+    {
+      "image": "contrast_14_hosoi.webp",
+      "word": "細い",
+      "reading": "ほそい",
+      "meaning": {
+        "ko": "가는 밧줄",
+        "en": "A thin rope"
+      },
+      "sentence": "細いロープ。",
+      "parts": [
+        "細い",
+        "ロープ"
+      ],
+      "unit": "describing",
+      "wordId": "細い"
+    },
+    {
+      "image": "contrast_15_marui.webp",
+      "word": "丸い",
+      "reading": "まるい",
+      "meaning": {
+        "ko": "둥근 접시",
+        "en": "A round plate"
+      },
+      "sentence": "丸い皿。",
+      "parts": [
+        "丸い",
+        "皿"
+      ],
+      "unit": "describing",
+      "wordId": "丸い"
+    },
+    {
+      "image": "contrast_16_shikakui.webp",
+      "word": "四角い",
+      "reading": "しかくい",
+      "meaning": {
+        "ko": "네모난 접시",
+        "en": "A square plate"
+      },
+      "sentence": "四角い皿。",
+      "parts": [
+        "四角い",
+        "皿"
+      ],
+      "unit": "describing",
+      "wordId": "四角い"
+    }
+  ]
+}
