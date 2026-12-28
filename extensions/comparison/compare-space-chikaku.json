@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-space-chikaku",
+  "title": {
+    "en": "Near the box / Far from the box",
+    "ko": "상자 가까이 / 상자에서 멀리",
+    "ar": "بالقرب من الصندوق / بعيدا عن الصندوق",
+    "zh": "在盒子附近 / 远离盒子",
+    "cs": "V blízkosti krabice / Daleko od krabičky",
+    "nl": "Bij de doos / Ver van de doos",
+    "fi": "Lähellä laatikkoa / Kaukana laatikosta",
+    "fr": "Près de la boîte / Loin de la boîte",
+    "he": "ליד הקופסה. / רחוק מהקופסה",
+    "hi": "डिब्बे के पास / डिब्बे से दूर",
+    "hu": "A doboz közelében / Távol a doboztól",
+    "id": "Dekat kotak / Jauh dari kotak",
+    "it": "Vicino alla scatola / Lontano dalla scatola",
+    "ja": "猫は箱の近くにいます / 猫は箱から遠く離れています",
+    "nb": "I nærheten av boksen / Langt fra esken",
+    "pl": "W pobliżu pudełka / Daleko od pudełka",
+    "pt": "Perto da caixa / Longe da caixa",
+    "ro": "Aproape de cutie / Departe de cutie",
+    "ru": "Рядом с коробкой / Далеко от коробки",
+    "sk": "V blízkosti krabice / Ďaleko od krabičky",
+    "es": "Cerca de la caja / Lejos de la caja",
+    "th": "ใกล้กับกล่อง / ห่างจากกล่อง",
+    "tr": "Kutunun yanında. / Kutudan uzak.",
+    "uk": "Біля коробки / Далеко від коробки",
+    "vi": "Gần cái hộp / Xa khỏi cái hộp"
+  },
+  "pictureRefs": [
+    "space/space_11_chikaku.webp",
+    "space/space_12_tooku.webp"
+  ],
+  "topicId": "space",
+  "compare": "11",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "space/space_11_chikaku.webp",
+      "highlight": [
+        "近く"
+      ]
+    },
+    {
+      "pictureId": "space/space_12_tooku.webp",
+      "highlight": [
+        "遠く"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-space-chikaku-practice",
+    "options": [
+      "space/space_11_chikaku.webp",
+      "space/space_12_tooku.webp"
+    ],
+    "answerId": "space/space_11_chikaku.webp"
+  }
+}

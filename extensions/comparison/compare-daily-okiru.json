@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-daily-okiru",
+  "title": {
+    "en": "Wake up in the morning / Go to bed at night",
+    "ko": "아침에 일어나다 / 밤에 자다",
+    "ar": "استيقظ في الصباح / اذهب للنوم في الليل",
+    "zh": "早上醒来 / 晚上去睡觉",
+    "cs": "Probuď se ráno / Jdi v noci spát",
+    "nl": "Wakker worden in de ochtend / Ga 's nachts naar bed",
+    "fi": "Herää aamulla / Mennä nukkumaan yöllä",
+    "fr": "Réveillez-vous le matin / Aller au lit la nuit",
+    "he": "להתעורר בבוקר / ללכת לישון בלילה",
+    "hi": "सुबह में उठो / रात को सो जाओ",
+    "hu": "Ébredj fel reggel / Menj aludni éjszaka",
+    "id": "Bangun di pagi hari / Pergi tidur di malam hari",
+    "it": "Svegliarsi al mattino / Vai a letto di notte",
+    "ja": "朝起きる / 夜寝る",
+    "nb": "Våkn opp om morgenen / Gå til sengs om natten",
+    "pl": "Obudź się rano / Idź spać w nocy",
+    "pt": "Acorde de manhã / Ir para a cama à noite",
+    "ro": "Trezește-te dimineața / Du-te la culcare noaptea",
+    "ru": "Проснуться утром / Иди спать ночью",
+    "sk": "Zobuď sa ráno / Choď v noci spať",
+    "es": "Despertar por la mañana / Ir a la cama por la noche",
+    "th": "ตื่นขึ้นมาในตอนเช้า / เข้านอนตอนกลางคืน",
+    "tr": "Sabah uyan. / Geceleri yat.",
+    "uk": "Прокидайся вранці. / Вночі лягай спати.",
+    "vi": "Tỉnh dậy vào buổi sáng / Đi ngủ vào ban đêm"
+  },
+  "pictureRefs": [
+    "daily/daily_01_okiru.webp",
+    "daily/daily_02_neru.webp"
+  ],
+  "topicId": "daily",
+  "compare": "1",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "daily/daily_01_okiru.webp",
+      "highlight": [
+        "起きる"
+      ]
+    },
+    {
+      "pictureId": "daily/daily_02_neru.webp",
+      "highlight": [
+        "寝る"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-daily-okiru-practice",
+    "options": [
+      "daily/daily_01_okiru.webp",
+      "daily/daily_02_neru.webp"
+    ],
+    "answerId": "daily/daily_01_okiru.webp"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "compare-change-aku",
+  "title": {
+    "en": "The door opens / Open the door",
+    "ko": "문이 열리다 / 문을 열다",
+    "ar": "الباب يفتح / افتح الباب",
+    "zh": "门打开了 / 打开门",
+    "cs": "Dveře se otevírají / Otevři dveře",
+    "nl": "De deur gaat open / Open de deur",
+    "fi": "Ovi avautuu / Avaa ovi",
+    "fr": "La porte s'ouvre / Ouvrez la porte",
+    "he": "הדלת נפתחת / פתח את הדלת.",
+    "hi": "दरवाज़ा खुलता है / दरवाजा खोलें",
+    "hu": "Kinyílik az ajtó / Nyisd ki az ajtót",
+    "id": "Pintu terbuka / Buka pintunya",
+    "it": "La porta si apre / Apri la porta",
+    "ja": "ドアが開く / ドアを開ける",
+    "nb": "Døren åpnes / Åpne døren",
+    "pl": "Drzwi się otwierają / Otwórz drzwi",
+    "pt": "A porta se abre / Abra a porta",
+    "ro": "Ușa se deschide / Deschide ușa",
+    "ru": "Дверь открывается / Открой дверь.",
+    "sk": "Dvere sa otvárajú / Otvorte dvere",
+    "es": "La puerta se abre / Abre la puerta",
+    "th": "ประตูเปิด / เปิดประตู",
+    "tr": "Kapı açılıyor. / Aç kapıyı.",
+    "uk": "Двері відкриваються. / Відкрийте двері.",
+    "vi": "Cửa mở ra / Mở cửa ra."
+  },
+  "pictureRefs": [
+    "change/change_01_aku.webp",
+    "change/change_02_akeru.webp"
+  ],
+  "topicId": "change",
+  "compare": "1",
+  "mode": "sentence",
+  "explanation": {
+    "en": "With が, focus on the thing or event that changes. With を, describe an action affecting it. A person in the picture alone does not determine the verb.",
+    "ko": "が는 변화하는 대상이나 사건에, を는 그 대상에 작용하는 행동에 초점을 둡니다. 사람의 등장만으로 동사를 판단할 수 없습니다.",
+    "ar": "مع が ركّز على الشيء أو الحدث المتغير، ومع を على الفعل المؤثر فيه. وجود شخص وحده لا يحدد الفعل.",
+    "zh": "が突出发生变化的事物或事件，を突出作用于对象的动作。仅凭人物出现无法判断动词。",
+    "cs": "S が sledujte měnící se věc či děj, s を činnost, která ji ovlivňuje. Samotná přítomnost osoby sloveso neurčuje.",
+    "nl": "Met が staat de verandering centraal, met を de handeling die iets verandert. Alleen een persoon in beeld bepaalt het werkwoord niet.",
+    "fi": "が painottaa muuttuvaa asiaa tai tapahtumaa, を siihen kohdistuvaa tekoa. Pelkkä ihminen kuvassa ei ratkaise verbiä.",
+    "fr": "Avec が, on décrit ce qui change ; avec を, l’action qui agit sur cet objet. La présence d’une personne ne suffit pas à choisir le verbe.",
+    "he": "עם が מתמקדים בדבר המשתנה, ועם を בפעולה המשפיעה עליו. נוכחות אדם לבדה אינה קובעת את הפועל.",
+    "hi": "が के साथ बदलती वस्तु या घटना पर ध्यान दें, を के साथ उस पर होने वाली क्रिया पर। केवल व्यक्ति दिखने से क्रिया तय नहीं होती।",
+    "hu": "A が a változó dologra, a を az arra irányuló cselekvésre utal. Egy személy jelenléte önmagában nem dönti el az igét.",
+    "id": "が menyoroti benda atau peristiwa yang berubah, を tindakan terhadapnya. Kehadiran orang saja tidak menentukan verba.",
+    "it": "Con が si mette a fuoco ciò che cambia, con を l’azione che lo modifica. La presenza di una persona da sola non determina il verbo.",
+    "ja": "がは変化する物や出来事に、をはそれに働きかける動作に注目します。人物の有無だけでは動詞は決まりません。",
+    "nb": "Med が står det som endres i fokus, med を handlingen som påvirker det. En person i bildet alene avgjør ikke verbet.",
+    "pl": "が wskazuje to, co się zmienia, a を czynność oddziałującą na obiekt. Sama obecność osoby nie rozstrzyga wyboru czasownika.",
+    "pt": "が destaca o que muda e を a ação sobre esse objeto. A presença de uma pessoa por si só não determina o verbo.",
+    "ro": "が pune accentul pe ceea ce se schimbă, iar を pe acțiunea asupra acelui lucru. Prezența unei persoane nu stabilește singură verbul.",
+    "ru": "が выделяет то, что меняется, а を — действие над объектом. Одно присутствие человека не определяет глагол.",
+    "sk": "が zdôrazňuje meniacu sa vec alebo dej, を činnosť, ktorá na ňu pôsobí. Samotná osoba neurčuje sloveso.",
+    "es": "が destaca lo que cambia y を la acción sobre ese objeto. La presencia de una persona por sí sola no determina el verbo.",
+    "th": "が เน้นสิ่งหรือเหตุการณ์ที่เปลี่ยนแปลง ส่วน を เน้นการกระทำต่อสิ่งนั้น การมีคนในภาพอย่างเดียวไม่พอที่จะเลือกคำกริยา",
+    "tr": "が değişen şeyi, を ona yönelik eylemi vurgular. Resimde kişinin bulunması tek başına fiili belirlemez.",
+    "uk": "が виділяє те, що змінюється, а を — дію над об’єктом. Сама присутність людини не визначає дієслово.",
+    "vi": "が nhấn mạnh sự vật thay đổi, を nhấn mạnh hành động tác động lên nó. Chỉ có người trong hình chưa đủ để xác định động từ."
+  },
+  "scenes": [
+    {
+      "pictureId": "change/change_01_aku.webp",
+      "highlight": [
+        "が",
+        "開く"
+      ]
+    },
+    {
+      "pictureId": "change/change_02_akeru.webp",
+      "highlight": [
+        "を",
+        "開ける"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-change-aku-practice",
+    "options": [
+      "change/change_01_aku.webp",
+      "change/change_02_akeru.webp"
+    ],
+    "answerId": "change/change_01_aku.webp"
+  }
+}

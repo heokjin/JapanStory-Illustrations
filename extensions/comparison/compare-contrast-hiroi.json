@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-contrast-hiroi",
+  "title": {
+    "en": "A spacious room / A cramped room",
+    "ko": "넓은 방 / 좁은 방",
+    "ar": "غرفة كبيرة / غرفة ضيقة",
+    "zh": "宽敞的客房 / 一个狭小的房间",
+    "cs": "Prostorný pokoj / Stěsnaný pokoj",
+    "nl": "Een ruime kamer / Een krappe kamer",
+    "fi": "Tilava huone / Ahdas huone",
+    "fr": "Une pièce spacieuse / Une pièce exiguë",
+    "he": "חדר מרווח / חדר צפוף",
+    "hi": "एक विशाल कमरा / एक तंग कमरा",
+    "hu": "Egy tágas szoba / Egy szűk szoba",
+    "id": "Ruangan yang luas / Ruangan yang sempit",
+    "it": "Una stanza spaziosa / Una stanza angusta",
+    "ja": "広い部屋 / 狭い部屋",
+    "nb": "Et romslig rom / Et trangt rom",
+    "pl": "Przestronny pokój / Ciasny pokój",
+    "pt": "Um quarto espaçoso / Um quarto apertado",
+    "ro": "O cameră spațioasă / O cameră înghesuită",
+    "ru": "Просторная комната / Тесная комната",
+    "sk": "Priestranná izba / Stiesnená izba",
+    "es": "Una habitación espaciosa / Una habitación estrecha",
+    "th": "ห้องกว้างขวาง / ห้องแคบ",
+    "tr": "Geniş bir oda. / Çok dar bir oda.",
+    "uk": "Просторна кімната. / Тісна кімната",
+    "vi": "Một phòng rộng rãi. / Một căn phòng chật hẹp"
+  },
+  "pictureRefs": [
+    "contrast/contrast_05_hiroi.webp",
+    "contrast/contrast_06_semai.webp"
+  ],
+  "topicId": "contrast",
+  "compare": "5",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "contrast/contrast_05_hiroi.webp",
+      "highlight": [
+        "広い"
+      ]
+    },
+    {
+      "pictureId": "contrast/contrast_06_semai.webp",
+      "highlight": [
+        "狭い"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-contrast-hiroi-practice",
+    "options": [
+      "contrast/contrast_05_hiroi.webp",
+      "contrast/contrast_06_semai.webp"
+    ],
+    "answerId": "contrast/contrast_05_hiroi.webp"
+  }
+}

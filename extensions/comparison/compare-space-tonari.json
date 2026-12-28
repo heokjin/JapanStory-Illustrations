@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-space-tonari",
+  "title": {
+    "en": "Right next to the dog / Between two boxes",
+    "ko": "개 바로 옆 / 두 상자 사이",
+    "ar": "بجانب الكلب / بين صندوقين",
+    "zh": "紧挨着狗 / 两个盒子之间",
+    "cs": "Hned vedle psa. / Mezi dvěma krabicemi",
+    "nl": "Direct naast de hond. / Tussen twee dozen",
+    "fi": "Heti koiran vieressä. / Kahden laatikon välissä",
+    "fr": "Immédiatement à côté du chien. / Entre deux boîtes",
+    "he": "מיד ליד הכלב. / בין שתי קופסאות",
+    "hi": "कुत्ते के तुरंत बगल में. / दो डिब्बों के बीच",
+    "hu": "Közvetlenül a kutya mellett. / Két doboz között",
+    "id": "Tepat di sebelah anjing. / Diantara dua kotak",
+    "it": "Immediatamente accanto al cane. / Tra due scatole",
+    "ja": "猫は犬の隣にいます / 猫は二つの箱の間にいます",
+    "nb": "Umiddelbart ved siden av hunden. / Mellom to bokser",
+    "pl": "Bezpośrednio obok psa. / Pomiędzy dwoma pudełkami",
+    "pt": "Imediatamente ao lado do cão. / Entre duas caixas",
+    "ro": "Imediat lângă câine. / Între două cutii",
+    "ru": "Рядом с собакой. / Между двумя коробками",
+    "sk": "Hneď vedľa psa. / Medzi dvoma krabicami",
+    "es": "Inmediatamente al lado del perro. / Entre dos cajas",
+    "th": "ข้างๆหมา / ระหว่างกล่องสองกล่อง",
+    "tr": "Köpeğin hemen yanında. / İki kutu arasında",
+    "uk": "Одразу біля собаки / Між двома коробками",
+    "vi": "Ngay bên cạnh con chó. / Giữa hai hộp"
+  },
+  "pictureRefs": [
+    "space/space_09_tonari.webp",
+    "space/space_10_aida.webp"
+  ],
+  "topicId": "space",
+  "compare": "9",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "space/space_09_tonari.webp",
+      "highlight": [
+        "隣"
+      ]
+    },
+    {
+      "pictureId": "space/space_10_aida.webp",
+      "highlight": [
+        "間"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-space-tonari-practice",
+    "options": [
+      "space/space_09_tonari.webp",
+      "space/space_10_aida.webp"
+    ],
+    "answerId": "space/space_09_tonari.webp"
+  }
+}

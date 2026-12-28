@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-contrast-omoi",
+  "title": {
+    "en": "Heavy luggage / Light luggage",
+    "ko": "무거운 짐 / 가벼운 짐",
+    "ar": "الأمتعة الثقيلة / الأمتعة الخفيفة",
+    "zh": "重的行李 / 轻的行李",
+    "cs": "Těžká zavazadla / Lehká zavazadla",
+    "nl": "Zware bagage / Lichte bagage",
+    "fi": "Raskaat matkatavarat / Kevyet matkatavarat",
+    "fr": "Les bagages lourds / Bagages légers",
+    "he": "מזוודות כבדות. / מזוודות קלות",
+    "hi": "भारी सामान / हल्का सामान",
+    "hu": "Nehéz poggyász / Könnyű poggyász",
+    "id": "Bagasi berat / Bagasi ringan",
+    "it": "Bagagli pesanti / Bagaglio leggero",
+    "ja": "重い荷物 / 軽い荷物",
+    "nb": "Tung bagasje / Lett bagasje",
+    "pl": "Ciężki bagaż / Lekki bagaż",
+    "pt": "Bagagem pesada / Bagagem leve",
+    "ro": "Bagaje grele / Bagaje ușoare",
+    "ru": "Тяжелый багаж / Легкий багаж",
+    "sk": "Ťažká batožina / Ľahká batožina",
+    "es": "Equipaje pesado / Equipaje ligero",
+    "th": "กระเป๋าหนัก / กระเป๋าเดินทางเบา",
+    "tr": "Ağır bagaj. / Hafif bagaj.",
+    "uk": "Важкий багаж / Легкий багаж",
+    "vi": "Hành lý nặng / Hành lý nhẹ"
+  },
+  "pictureRefs": [
+    "contrast/contrast_09_omoi.webp",
+    "contrast/contrast_10_karui.webp"
+  ],
+  "topicId": "contrast",
+  "compare": "9",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "contrast/contrast_09_omoi.webp",
+      "highlight": [
+        "重い"
+      ]
+    },
+    {
+      "pictureId": "contrast/contrast_10_karui.webp",
+      "highlight": [
+        "軽い"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-contrast-omoi-practice",
+    "options": [
+      "contrast/contrast_09_omoi.webp",
+      "contrast/contrast_10_karui.webp"
+    ],
+    "answerId": "contrast/contrast_09_omoi.webp"
+  }
+}

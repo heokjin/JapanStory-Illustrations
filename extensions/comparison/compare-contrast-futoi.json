@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-contrast-futoi",
+  "title": {
+    "en": "A thick rope / A thin rope",
+    "ko": "굵은 밧줄 / 가는 밧줄",
+    "ar": "حبل سميك / حبل رقيق",
+    "zh": "粗绳子 / 一根细绳",
+    "cs": "Lano s velkým průměrem. / Lano s malým průměrem.",
+    "nl": "Een dik touw / Een dun touw",
+    "fi": "Paksu köysi / Ohut köysi",
+    "fr": "Une corde épaisse / Une corde fine",
+    "he": "חבל בקוטר גדול. / חבל בקוטר קטן.",
+    "hi": "एक मोटी रस्सी / एक पतली रस्सी",
+    "hu": "Vastag kötél / Vékony kötél",
+    "id": "Tali tebal / Tali tipis",
+    "it": "Una corda spessa / Una corda sottile",
+    "ja": "太いロープ / 細いロープ",
+    "nb": "Et tykt tau / Et tynt tau",
+    "pl": "Lina o dużej średnicy. / Lina o małej średnicy.",
+    "pt": "Uma corda grossa / Uma corda fina",
+    "ro": "O frânghie cu un diametru mare. / O frânghie cu un diametru mic.",
+    "ru": "Толстая верёвка / Тонкая верёвка",
+    "sk": "Hrubé lano / Tenké lano",
+    "es": "Una cuerda gruesa / Una cuerda fina",
+    "th": "เชือกเส้นใหญ่ / เชือกเส้นเล็ก",
+    "tr": "Kalın bir ip / İnce bir ip",
+    "uk": "Товста мотузка / Тонка мотузка",
+    "vi": "Sợi dây thừng to / Sợi dây thừng nhỏ"
+  },
+  "pictureRefs": [
+    "contrast/contrast_13_futoi.webp",
+    "contrast/contrast_14_hosoi.webp"
+  ],
+  "topicId": "contrast",
+  "compare": "13",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "contrast/contrast_13_futoi.webp",
+      "highlight": [
+        "太い"
+      ]
+    },
+    {
+      "pictureId": "contrast/contrast_14_hosoi.webp",
+      "highlight": [
+        "細い"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-contrast-futoi-practice",
+    "options": [
+      "contrast/contrast_13_futoi.webp",
+      "contrast/contrast_14_hosoi.webp"
+    ],
+    "answerId": "contrast/contrast_13_futoi.webp"
+  }
+}

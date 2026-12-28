@@ -1,0 +1,431 @@
+{
+  "schema": 1,
+  "contentId": "japan-story-pictures",
+  "minReader": 1,
+  "bundled": {
+    "move": "bundled/move.json",
+    "daily": "bundled/daily.json"
+  },
+  "extensions": [
+    {
+      "id": "move-entry-hint",
+      "type": "review",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/review/move-entry-hint.json"
+    },
+    {
+      "id": "give-borrow-hint",
+      "type": "review",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/review/give-borrow-hint.json"
+    },
+    {
+      "id": "compare-daily-okiru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-daily-okiru.json"
+    },
+    {
+      "id": "compare-daily-kiru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-daily-kiru.json"
+    },
+    {
+      "id": "compare-daily-kaburu",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-daily-kaburu.json"
+    },
+    {
+      "id": "compare-daily-hosu",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-daily-hosu.json"
+    },
+    {
+      "id": "compare-move-hairu",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-move-hairu.json"
+    },
+    {
+      "id": "compare-move-noru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-move-noru.json"
+    },
+    {
+      "id": "compare-move-aruku",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-move-aruku.json"
+    },
+    {
+      "id": "compare-move-iku",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-move-iku.json"
+    },
+    {
+      "id": "compare-move-mukau",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-move-mukau.json"
+    },
+    {
+      "id": "compare-change-aku",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-aku.json"
+    },
+    {
+      "id": "compare-change-shimaru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-shimaru.json"
+    },
+    {
+      "id": "compare-change-hajimaru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-hajimaru.json"
+    },
+    {
+      "id": "compare-change-owaru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-owaru.json"
+    },
+    {
+      "id": "compare-change-tsuku",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-tsuku.json"
+    },
+    {
+      "id": "compare-change-kieru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-kieru.json"
+    },
+    {
+      "id": "compare-change-kawaru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-kawaru.json"
+    },
+    {
+      "id": "compare-change-waku",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-waku.json"
+    },
+    {
+      "id": "compare-change-kowareru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-kowareru.json"
+    },
+    {
+      "id": "compare-change-ochiru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-change-ochiru.json"
+    },
+    {
+      "id": "compare-contrast-ookii",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-contrast-ookii.json"
+    },
+    {
+      "id": "compare-contrast-nagai",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-contrast-nagai.json"
+    },
+    {
+      "id": "compare-contrast-hiroi",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-contrast-hiroi.json"
+    },
+    {
+      "id": "compare-contrast-atarashii",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-contrast-atarashii.json"
+    },
+    {
+      "id": "compare-contrast-omoi",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-contrast-omoi.json"
+    },
+    {
+      "id": "compare-contrast-atsui",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-contrast-atsui.json"
+    },
+    {
+      "id": "compare-contrast-futoi",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-contrast-futoi.json"
+    },
+    {
+      "id": "compare-contrast-marui",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-contrast-marui.json"
+    },
+    {
+      "id": "compare-give-kariru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-give-kariru.json"
+    },
+    {
+      "id": "compare-give-ageru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-give-ageru.json"
+    },
+    {
+      "id": "compare-give-watasu",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-give-watasu.json"
+    },
+    {
+      "id": "compare-give-azukeru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-give-azukeru.json"
+    },
+    {
+      "id": "compare-give-okuru",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-give-okuru.json"
+    },
+    {
+      "id": "compare-sound-shitoshito",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-shitoshito.json"
+    },
+    {
+      "id": "compare-sound-soyosoyo",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-soyosoyo.json"
+    },
+    {
+      "id": "compare-sound-kirakira",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-kirakira.json"
+    },
+    {
+      "id": "compare-sound-fuwafuwa",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-fuwafuwa.json"
+    },
+    {
+      "id": "compare-sound-sarasara",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-sarasara.json"
+    },
+    {
+      "id": "compare-sound-suyasuya",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-suyasuya.json"
+    },
+    {
+      "id": "compare-sound-wakuwaku",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-wakuwaku.json"
+    },
+    {
+      "id": "compare-sound-nikoniko",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-nikoniko.json"
+    },
+    {
+      "id": "compare-sound-mogumogu",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-mogumogu.json"
+    },
+    {
+      "id": "compare-sound-konkon",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-sound-konkon.json"
+    },
+    {
+      "id": "compare-space-ue",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-space-ue.json"
+    },
+    {
+      "id": "compare-space-naka",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-space-naka.json"
+    },
+    {
+      "id": "compare-space-mae",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-space-mae.json"
+    },
+    {
+      "id": "compare-space-hidari",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-space-hidari.json"
+    },
+    {
+      "id": "compare-space-tonari",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-space-tonari.json"
+    },
+    {
+      "id": "compare-space-chikaku",
+      "type": "comparison",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/comparison/compare-space-chikaku.json"
+    },
+    {
+      "id": "grammar-move",
+      "type": "grammar",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/grammar/grammar-move.json"
+    },
+    {
+      "id": "grammar-daily",
+      "type": "grammar",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/grammar/grammar-daily.json"
+    },
+    {
+      "id": "grammar-give",
+      "type": "grammar",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/grammar/grammar-give.json"
+    },
+    {
+      "id": "grammar-change",
+      "type": "grammar",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/grammar/grammar-change.json"
+    },
+    {
+      "id": "grammar-contrast",
+      "type": "grammar",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/grammar/grammar-contrast.json"
+    },
+    {
+      "id": "grammar-space",
+      "type": "grammar",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/grammar/grammar-space.json"
+    },
+    {
+      "id": "grammar-sound",
+      "type": "grammar",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/grammar/grammar-sound.json"
+    },
+    {
+      "id": "story-morning",
+      "type": "stories",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/stories/story-morning.json"
+    },
+    {
+      "id": "story-train",
+      "type": "stories",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/stories/story-train.json"
+    },
+    {
+      "id": "story-friend",
+      "type": "stories",
+      "schema": 1,
+      "minReader": 1,
+      "path": "extensions/stories/story-friend.json"
+    }
+  ]
+}

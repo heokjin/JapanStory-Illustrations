@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-sound-suyasuya",
+  "title": {
+    "en": "The cat sleeps peacefully / I nod off on the train",
+    "ko": "고양이가 새근새근 자다 / 전철에서 꾸벅꾸벅 졸다",
+    "ar": "القطة تنام بسلام / أغفو في القطار",
+    "zh": "猫睡得安静 / 我在电车上打瞌睡",
+    "cs": "Kočka spí klidně / Dřímám ve vlaku.",
+    "nl": "De kat slaapt rustig / Ik dommel in de trein in",
+    "fi": "Kissa nukkuu rauhallisesti / Torkahdan junassa",
+    "fr": "Le chat dort paisiblement / Je somnole dans le train",
+    "he": "החתול ישן בשקט / אני מנמנם ברכבת",
+    "hi": "बिल्ली शांति से सो रही है / ट्रेन में मुझे झपकी आती है",
+    "hu": "A macska békésen alszik / Elbóbiskolok a vonaton",
+    "id": "Kucing tidur dengan damai / Aku terkantuk-kantuk di kereta",
+    "it": "Il gatto dorme tranquillamente / Mi addormento sul treno.",
+    "ja": "猫がすやすや眠っています / 電車でうとうとしています",
+    "nb": "Katten sover fredelig / Jeg døser på toget",
+    "pl": "Kot śpi spokojnie / Drzemię w pociągu",
+    "pt": "O gato dorme pacificamente / Dormito no comboio",
+    "ro": "Pisica doarme liniștit / Ațipesc în tren",
+    "ru": "Кошка спит спокойно / Я дремлю в поезде",
+    "sk": "Mačka spí pokojne / Podriemkavam vo vlaku",
+    "es": "El gato duerme tranquilamente / Cabeceo de sueño en el tren",
+    "th": "แมวนอนหลับสงบ / ฉันงีบหลับบนรถไฟ",
+    "tr": "Kedi huzur içinde uyuyor / Trende uyukluyorum",
+    "uk": "Кіт спокійно спить. / Я дрімаю в поїзді",
+    "vi": "Mèo ngủ yên tĩnh. / Tôi ngủ gà ngủ gật trên tàu"
+  },
+  "pictureRefs": [
+    "sound/sound_11_suyasuya.webp",
+    "sound/sound_12_utouto.webp"
+  ],
+  "topicId": "sound",
+  "compare": "11",
+  "mode": "explain",
+  "explanation": {
+    "en": "These expressions can overlap in real situations. Compare the example contexts; a still image alone cannot establish a unique answer.",
+    "ko": "실제 상황에서 두 표현의 의미가 겹칠 수 있습니다. 예문 속 맥락을 비교하세요. 정지 그림만으로 유일한 답을 정할 수 없습니다.",
+    "ar": "قد تتداخل هذه التعبيرات في الواقع. قارن سياقات الأمثلة؛ الصورة الثابتة وحدها لا تحدد إجابة وحيدة.",
+    "zh": "这些表达在实际情境中可能重叠。比较例句语境，静态图片无法确定唯一答案。",
+    "cs": "Tyto výrazy se mohou překrývat. Porovnejte kontext příkladů; samotný obrázek neurčuje jedinou odpověď.",
+    "nl": "Deze uitdrukkingen kunnen overlappen. Vergelijk de context van de voorbeelden; een stilstaand beeld geeft geen uniek antwoord.",
+    "fi": "Ilmaukset voivat mennä päällekkäin. Vertaa esimerkkien tilanteita; yksittäinen kuva ei ratkaise ainoaa vastausta.",
+    "fr": "Ces expressions peuvent se recouper. Comparez les contextes des exemples ; une image fixe ne suffit pas à établir une réponse unique.",
+    "he": "הביטויים עשויים לחפוף. השוו את ההקשרים בדוגמאות; תמונה בודדת אינה קובעת תשובה יחידה.",
+    "hi": "इन अभिव्यक्तियों के अर्थ मिल सकते हैं। उदाहरणों के संदर्भ देखें; स्थिर चित्र से एकमात्र उत्तर तय नहीं होता।",
+    "hu": "A kifejezések átfedhetik egymást. Hasonlítsd össze a példák helyzeteit; egy állókép nem ad egyetlen biztos választ.",
+    "id": "Ungkapan ini dapat bertumpang tindih. Bandingkan konteks contoh; gambar diam tidak menentukan satu jawaban.",
+    "it": "Queste espressioni possono sovrapporsi. Confronta i contesti degli esempi; un’immagine fissa non determina una risposta unica.",
+    "ja": "実際の場面では表現が重なることがあります。例文の文脈を比べましょう。静止画だけでは答えを一つに決められません。",
+    "nb": "Uttrykkene kan overlappe. Sammenlign konteksten i eksemplene; et stillbilde gir ikke ett entydig svar.",
+    "pl": "Te wyrażenia mogą się nakładać. Porównaj konteksty przykładów; sam obraz nie wyznacza jednej odpowiedzi.",
+    "pt": "As expressões podem sobrepor-se. Compare os contextos dos exemplos; uma imagem estática não determina uma resposta única.",
+    "ro": "Expresiile se pot suprapune. Compară contextele exemplelor; o imagine statică nu stabilește un singur răspuns.",
+    "ru": "Эти выражения могут пересекаться по смыслу. Сравните контексты примеров; статичная картинка не даёт единственного ответа.",
+    "sk": "Výrazy sa môžu prekrývať. Porovnajte kontext príkladov; samotný obrázok neurčuje jedinú odpoveď.",
+    "es": "Estas expresiones pueden solaparse. Compara los contextos de los ejemplos; una imagen fija no permite determinar una única respuesta.",
+    "th": "สำนวนเหล่านี้อาจมีความหมายทับซ้อนกัน เปรียบเทียบบริบทตัวอย่าง ภาพนิ่งเพียงอย่างเดียวระบุคำตอบเดียวไม่ได้",
+    "tr": "Bu ifadeler örtüşebilir. Örneklerin bağlamlarını karşılaştır; durağan resim tek bir yanıtı belirlemez.",
+    "uk": "Ці вирази можуть перетинатися за значенням. Порівняйте контексти прикладів; статичне зображення не дає єдиної відповіді.",
+    "vi": "Các cách diễn đạt này có thể chồng lấn. So sánh ngữ cảnh ví dụ; ảnh tĩnh không xác định được một đáp án duy nhất."
+  },
+  "scenes": [
+    {
+      "pictureId": "sound/sound_11_suyasuya.webp",
+      "highlight": [
+        "すやすや"
+      ]
+    },
+    {
+      "pictureId": "sound/sound_12_utouto.webp",
+      "highlight": [
+        "うとうと"
+      ]
+    }
+  ]
+}

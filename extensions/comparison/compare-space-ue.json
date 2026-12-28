@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-space-ue",
+  "title": {
+    "en": "On the box / Under the box",
+    "ko": "상자 위 / 상자 아래",
+    "ar": "على الصندوق / تحت الصندوق",
+    "zh": "在盒子上 / 在盒子下",
+    "cs": "Na krabici / Pod krabicí",
+    "nl": "Op de doos / Onder de doos",
+    "fi": "Laatikon päällä / Laatikon alla",
+    "fr": "Sur la boîte / Sous la boîte",
+    "he": "על הקופסה / מתחת לקופסה",
+    "hi": "डिब्बे के ऊपर / डिब्बे के नीचे",
+    "hu": "A dobozon / A doboz alatt",
+    "id": "Di atas kotak / Di bawah kotak",
+    "it": "Sulla scatola / Sotto la scatola",
+    "ja": "猫は箱の上にいます / 猫は箱の下にいます",
+    "nb": "På esken / Under boksen",
+    "pl": "Na pudełku / Pod pudełkiem",
+    "pt": "Sobre a caixa / Sob a caixa",
+    "ro": "Pe cutie / Sub cutie",
+    "ru": "На коробке / Под коробкой",
+    "sk": "Na krabici / Pod krabicou",
+    "es": "Encima de la caja / Debajo de la caja",
+    "th": "บนกล่อง / ใต้กล่อง",
+    "tr": "Kutunun üzerinde. / Kutunun altında.",
+    "uk": "На коробці / Під коробкою",
+    "vi": "Trên hộp. / Dưới cái hộp"
+  },
+  "pictureRefs": [
+    "space/space_01_ue.webp",
+    "space/space_02_shita.webp"
+  ],
+  "topicId": "space",
+  "compare": "1",
+  "mode": "explain",
+  "explanation": {
+    "en": "上 means above or on top; 下 means below. The second cat is below the box, but the box rests on a table. Compare relative height without assuming direct contact.",
+    "ko": "上는 위나 위쪽, 下는 아래를 뜻합니다. 두 번째 그림의 고양이는 상자보다 아래에 있지만 상자는 탁자 위에 있습니다. 직접 닿아 있는지와 상대 높이를 구분하세요.",
+    "ar": "上 يعني فوق و下 يعني تحت. القطة الثانية أسفل الصندوق، لكن الصندوق على طاولة. قارن الارتفاع النسبي دون افتراض التلامس.",
+    "zh": "上表示上面或上方，下表示下方。第二幅图的猫在箱子下方，但箱子放在桌上。比较相对高度与直接接触的区别。",
+    "cs": "上 je nahoře nebo nad, 下 je dole nebo pod. Druhá kočka je níže než krabice, která stojí na stole. Porovnejte výšku bez předpokladu dotyku.",
+    "nl": "上 betekent boven of op, 下 betekent onder. De tweede kat zit lager dan de doos, die op een tafel staat. Vergelijk de relatieve hoogte zonder direct contact te veronderstellen.",
+    "fi": "上 tarkoittaa päällä tai yläpuolella, 下 alla. Toinen kissa on laatikkoa alempana, mutta laatikko on pöydällä. Vertaa suhteellista korkeutta olettamatta kosketusta.",
+    "fr": "上 signifie dessus ou au-dessus, 下 en dessous. Le second chat est sous la boîte, mais celle-ci repose sur une table. Comparez la hauteur relative sans supposer un contact.",
+    "he": "上 פירושו מעל או על, 下 פירושו מתחת. החתול השני נמוך מהקופסה, אך הקופסה על שולחן. השוו גובה יחסי בלי להניח מגע ישיר.",
+    "hi": "上 का अर्थ ऊपर और 下 का अर्थ नीचे है। दूसरी बिल्ली डिब्बे से नीचे है, लेकिन डिब्बा मेज़ पर है। सीधे संपर्क की कल्पना किए बिना सापेक्ष ऊँचाई देखें।",
+    "hu": "上 jelentése fent vagy fölött, 下 jelentése lent vagy alatt. A második macska a doboznál lejjebb van, de a doboz asztalon áll. A viszonylagos magasságot hasonlítsd össze.",
+    "id": "上 berarti di atas, 下 berarti di bawah. Kucing kedua lebih rendah dari kotak, tetapi kotak berada di atas meja. Bandingkan ketinggian relatif tanpa menganggap keduanya bersentuhan.",
+    "it": "上 significa sopra, 下 significa sotto. Il secondo gatto è più in basso della scatola, che poggia su un tavolo. Confronta l’altezza relativa senza presumere contatto.",
+    "ja": "上は上や上方、下は下方を表します。二枚目の猫は箱より下にいますが、箱は台の上です。直接接しているかどうかと相対的な高さを区別しましょう。",
+    "nb": "上 betyr oppå eller over, 下 betyr under. Den andre katten er lavere enn esken, som står på et bord. Sammenlign relativ høyde uten å anta direkte kontakt.",
+    "pl": "上 oznacza na lub nad, 下 pod. Drugi kot jest niżej niż pudełko, które stoi na stole. Porównaj względną wysokość bez zakładania bezpośredniego kontaktu.",
+    "pt": "上 significa em cima ou acima, 下 significa abaixo. O segundo gato está abaixo da caixa, que está sobre uma mesa. Compare a altura relativa sem supor contacto direto.",
+    "ro": "上 înseamnă deasupra sau pe, 下 dedesubt. A doua pisică este mai jos decât cutia, care stă pe o masă. Compară înălțimea relativă fără a presupune contact direct.",
+    "ru": "上 — сверху или на, 下 — снизу или под. Второй кот находится ниже коробки, которая стоит на столе. Сравните относительную высоту без предположения о контакте.",
+    "sk": "上 znamená hore alebo nad, 下 dole alebo pod. Druhá mačka je nižšie než škatuľa na stole. Porovnajte relatívnu výšku bez predpokladu dotyku.",
+    "es": "上 significa encima o arriba, 下 debajo. El segundo gato está debajo de la caja, que está sobre una mesa. Compara la altura relativa sin suponer contacto directo.",
+    "th": "上 หมายถึงด้านบน ส่วน 下 หมายถึงด้านล่าง แมวตัวที่สองอยู่ต่ำกว่ากล่อง แต่กล่องวางบนโต๊ะ เปรียบเทียบระดับความสูงโดยไม่ต้องสมมติว่าสัมผัสกัน",
+    "tr": "上 üstünde veya yukarıda, 下 altında demektir. İkinci kedi kutudan aşağıdadır, kutu ise masanın üzerindedir. Doğrudan temas varsaymadan göreli yüksekliği karşılaştır.",
+    "uk": "上 означає зверху або над, 下 — знизу або під. Другий кіт нижче коробки, яка стоїть на столі. Порівняйте відносну висоту без припущення про контакт.",
+    "vi": "上 nghĩa là ở trên, 下 nghĩa là phía dưới. Con mèo thứ hai thấp hơn chiếc hộp đặt trên bàn. So sánh độ cao tương đối mà không giả định có tiếp xúc trực tiếp."
+  },
+  "scenes": [
+    {
+      "pictureId": "space/space_01_ue.webp",
+      "highlight": [
+        "上"
+      ]
+    },
+    {
+      "pictureId": "space/space_02_shita.webp",
+      "highlight": [
+        "下"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "compare-give-watasu",
+  "title": {
+    "en": "I hand a key to a friend / I receive a key from a friend",
+    "ko": "나는 친구에게 열쇠를 건넨다 / 나는 친구에게서 열쇠를 건네받는다",
+    "ar": "أسلم المفتاح لصديق / أتسلم مفتاحًا من صديق",
+    "zh": "我把钥匙交给一个朋友 / 我从朋友手中接过钥匙",
+    "cs": "Podávám klíč kamarádovi / Dostávám klíč od přítele",
+    "nl": "Ik geef een sleutel aan een vriend / Ik ontvang een sleutel van een vriend",
+    "fi": "Annan avaimen ystävälleni / Saan avaimen ystävältäni",
+    "fr": "Je donne une clé à un ami / Je reçois une clé d'un ami",
+    "he": "אני נותן מפתח לחבר / אני מקבל מפתח מחבר.",
+    "hi": "मैं दोस्त को चाबी थमाता हूँ / मैं दोस्त से चाबी लेता हूँ",
+    "hu": "Átadok egy kulcsot egy barátomnak / Kaptam egy kulcsot egy barátomtól",
+    "id": "Aku menyerahkan kunci kepada seorang teman / Aku menerima kunci dari seorang teman",
+    "it": "Io consegno una chiave ad un amico / Ricevo una chiave da un amico",
+    "ja": "私は友達に鍵を渡す / 私は友達から鍵を受け取る",
+    "nb": "Jeg gir en nøkkel til en venn / Jeg mottar en nøkkel fra en venn",
+    "pl": "Wręczam klucz przyjacielowi / Otrzymuję klucz od znajomego",
+    "pt": "Eu entrego uma chave a um amigo / Eu recebo uma chave de um amigo",
+    "ro": "Îi dau o cheie unui prieten / Primesc o cheie de la un prieten",
+    "ru": "Я передаю ключ другу / Я получаю ключ от друга",
+    "sk": "Podám kľúč priateľovi / Dostal som kľúč od priateľa",
+    "es": "Entrego una llave a un amigo / Recibo una llave de un amigo",
+    "th": "ฉันมอบกุญแจให้เพื่อน / ฉันได้รับกุญแจจากเพื่อน",
+    "tr": "Anahtarı bir arkadaşıma verdim. / Arkadaşımdan bir anahtar aldım.",
+    "uk": "Я даю ключ другу. / Я отримав ключ від друга",
+    "vi": "Tôi đưa chìa khóa cho một người bạn / Tôi nhận được chìa khóa từ một người bạn."
+  },
+  "pictureRefs": [
+    "give/give_07_watasu.webp",
+    "give/give_08_uketoru.webp"
+  ],
+  "topicId": "give",
+  "compare": "7",
+  "mode": "sentence",
+  "explanation": {
+    "en": "Identify the speaker, the grammatical subject and the direction of transfer. The same exchange can be described from different viewpoints.",
+    "ko": "화자, 문장의 주어, 전달 방향을 확인하세요. 같은 전달도 관점에 따라 다르게 표현할 수 있습니다.",
+    "ar": "حدد المتكلم والفاعل واتجاه النقل. يمكن وصف التبادل نفسه من وجهات نظر مختلفة.",
+    "zh": "确认说话者、主语和传递方向。同一次交接可以从不同视角描述。",
+    "cs": "Určete mluvčího, podmět a směr předání. Stejnou výměnu lze popsat z různých pohledů.",
+    "nl": "Bepaal de spreker, het onderwerp en de richting van overdracht. Dezelfde overdracht kan vanuit verschillende perspectieven worden beschreven.",
+    "fi": "Tunnista puhuja, subjekti ja siirron suunta. Samaa vaihtoa voi kuvata eri näkökulmista.",
+    "fr": "Identifiez le locuteur, le sujet et le sens du transfert. Un même échange peut être décrit de plusieurs points de vue.",
+    "he": "זהו את הדובר, נושא המשפט וכיוון ההעברה. אפשר לתאר אותה העברה מנקודות מבט שונות.",
+    "hi": "वक्ता, कर्ता और देने-लेने की दिशा पहचानें। एक ही लेन-देन को अलग दृष्टिकोणों से बताया जा सकता है।",
+    "hu": "Azonosítsd a beszélőt, az alanyt és az átadás irányát. Ugyanaz az átadás több nézőpontból leírható.",
+    "id": "Kenali penutur, subjek dan arah perpindahan. Pertukaran yang sama dapat dijelaskan dari sudut pandang berbeda.",
+    "it": "Individua chi parla, il soggetto e la direzione del trasferimento. Lo stesso scambio può essere descritto da prospettive diverse.",
+    "ja": "話し手、主語、受け渡しの方向を確認しましょう。同じ受け渡しでも視点によって表現が変わります。",
+    "nb": "Finn taleren, subjektet og retningen på overføringen. Samme utveksling kan beskrives fra ulike synsvinkler.",
+    "pl": "Ustal mówiącego, podmiot i kierunek przekazania. To samo przekazanie można opisać z różnych perspektyw.",
+    "pt": "Identifique o falante, o sujeito e a direção da transferência. A mesma troca pode ser descrita de perspetivas diferentes.",
+    "ro": "Identifică vorbitorul, subiectul și direcția transferului. Același schimb poate fi descris din perspective diferite.",
+    "ru": "Определите говорящего, подлежащее и направление передачи. Один обмен можно описать с разных точек зрения.",
+    "sk": "Určte hovoriaceho, podmet a smer odovzdania. Rovnakú výmenu možno opísať z rôznych pohľadov.",
+    "es": "Identifica al hablante, el sujeto y la dirección de la transferencia. Un mismo intercambio puede describirse desde distintas perspectivas.",
+    "th": "ระบุผู้พูด ประธาน และทิศทางการส่งมอบ การส่งมอบครั้งเดียวกันอธิบายได้จากหลายมุมมอง",
+    "tr": "Konuşanı, özneyi ve aktarım yönünü belirle. Aynı alışveriş farklı bakış açılarıyla anlatılabilir.",
+    "uk": "Визначте мовця, підмет і напрямок передачі. Один обмін можна описати з різних поглядів.",
+    "vi": "Xác định người nói, chủ ngữ và hướng chuyển giao. Cùng một sự trao đổi có thể được diễn đạt từ nhiều góc nhìn."
+  },
+  "scenes": [
+    {
+      "pictureId": "give/give_07_watasu.webp",
+      "highlight": [
+        "私は",
+        "渡す"
+      ]
+    },
+    {
+      "pictureId": "give/give_08_uketoru.webp",
+      "highlight": [
+        "私は",
+        "受け取る"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-give-watasu-practice",
+    "options": [
+      "give/give_07_watasu.webp",
+      "give/give_08_uketoru.webp"
+    ],
+    "answerId": "give/give_07_watasu.webp"
+  }
+}

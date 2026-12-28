@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-daily-kiru",
+  "title": {
+    "en": "Put on a jacket / Slice a carrot",
+    "ko": "겉옷을 입다 / 당근을 썰다",
+    "ar": "ارتدي سترة / أقطع جزرة إلى شرائح",
+    "zh": "穿上外套 / 切胡萝卜",
+    "cs": "Oblékni si bundu / Nakrájejte mrkev",
+    "nl": "Doe een jas aan / Snijd een wortel",
+    "fi": "Laita takki päälle / Viipaloi porkkana",
+    "fr": "Mettre une veste / Trancher une carotte",
+    "he": "ללבוש מעיל / חתכו גזר.",
+    "hi": "एक जैकेट पहन लो / गाजर के टुकड़े काटना",
+    "hu": "Vedd fel a kabátot / Szeleteljünk egy sárgarépát",
+    "id": "Pakai jaket. / Mengiris wortel",
+    "it": "Indossa una giacca / Tagliare una carota",
+    "ja": "上着を着る / にんじんを切る",
+    "nb": "Ta på deg en jakke / Skjær en gulrot",
+    "pl": "Załóż kurtkę / Pokrój marchewkę",
+    "pt": "Coloque um casaco / Fatie uma cenoura",
+    "ro": "Pune-ți o jachetă / Se taie un morcov",
+    "ru": "Надень куртку / Нарезать морковь",
+    "sk": "Dajte si bundu / Nakrájajte mrkvu",
+    "es": "Póngase una chaqueta / Cortar una zanahoria",
+    "th": "สวมเสื้อแจ็กเก็ต / หั่นแครอท",
+    "tr": "Bir ceket giy. / Havuç dilimle.",
+    "uk": "Одягнути куртку / Розрізати моркву",
+    "vi": "Mặc áo khoác vào. / Thái cà rốt"
+  },
+  "pictureRefs": [
+    "daily/daily_03_kiru.webp",
+    "daily/daily_11_kiru_cut.webp"
+  ],
+  "topicId": "daily",
+  "compare": "3",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "daily/daily_03_kiru.webp",
+      "highlight": [
+        "着る"
+      ]
+    },
+    {
+      "pictureId": "daily/daily_11_kiru_cut.webp",
+      "highlight": [
+        "切る"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-daily-kiru-practice",
+    "options": [
+      "daily/daily_03_kiru.webp",
+      "daily/daily_11_kiru_cut.webp"
+    ],
+    "answerId": "daily/daily_03_kiru.webp"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-move-noru",
+  "title": {
+    "en": "Board a train / Get off a train",
+    "ko": "전철에 타다 / 전철에서 내리다",
+    "ar": "ركوب قطار / أخرج من القطار",
+    "zh": "登上火车 / 下车",
+    "cs": "Nastupte do vlaku / Vystup z vlaku",
+    "nl": "Instappen in een trein / Uit een trein stappen",
+    "fi": "Junaan nouseminen / Jää pois junasta",
+    "fr": "Monter à bord d'un train / Descendre d'un train",
+    "he": "עלייה לרכבת / צא מהרכבת.",
+    "hi": "ट्रेन में सवार हों / ट्रेन से उतरो",
+    "hu": "Szállj fel egy vonatra / Szállj le a vonatról",
+    "id": "Naik kereta / Turun dari kereta",
+    "it": "Salire su un treno / Scendere da un treno",
+    "ja": "電車に乗る / 電車を降りる",
+    "nb": "Ombordstigning på et tog / Gå av et tog",
+    "pl": "Wsiąść do pociągu / Wysiąść z pociągu",
+    "pt": "Entrar num comboio / Sair de um comboio",
+    "ro": "Urcă-te într-un tren / Coborâţi dintr-un tren",
+    "ru": "Садитесь в поезд / Выйти из поезда",
+    "sk": "Nastúpte do vlaku / Vystúpte z vlaku",
+    "es": "Subir a un tren / Bajar de un tren",
+    "th": "ขึ้นรถไฟ / ลงจากรถไฟ",
+    "tr": "Trene bin. / Trenden in.",
+    "uk": "Сісти в поїзд / Виходьте з поїзда.",
+    "vi": "Lên tàu đi. / Xuống tàu"
+  },
+  "pictureRefs": [
+    "move/move_03_noru.webp",
+    "move/move_04_oriru.webp"
+  ],
+  "topicId": "move",
+  "compare": "3",
+  "mode": "explain",
+  "explanation": {
+    "en": "Compare the direction of movement and the starting point or destination in the sentence. A still image may not show which way the person is moving.",
+    "ko": "문장에서 이동 방향과 출발점 또는 도착점을 비교하세요. 정지 그림에서는 사람이 어느 방향으로 움직이는지 확정하기 어렵습니다.",
+    "ar": "قارن اتجاه الحركة ونقطة الانطلاق أو الوجهة في الجملة. قد لا تكشف الصورة الثابتة اتجاه حركة الشخص.",
+    "zh": "比较句子中的移动方向、出发点或目的地。静态图片可能无法确定人物移动的方向。",
+    "cs": "Porovnejte směr pohybu a výchozí bod nebo cíl ve větě. Statický obrázek nemusí ukazovat směr pohybu.",
+    "nl": "Vergelijk de bewegingsrichting en het vertrekpunt of de bestemming in de zin. Een stilstaand beeld toont de richting niet altijd.",
+    "fi": "Vertaa lauseen liikesuuntaa ja lähtöpistettä tai määränpäätä. Pysäytyskuva ei aina näytä liikkeen suuntaa.",
+    "fr": "Comparez le sens du déplacement et le point de départ ou la destination dans la phrase. Une image fixe ne montre pas toujours le sens du mouvement.",
+    "he": "השוו את כיוון התנועה ואת נקודת המוצא או היעד במשפט. תמונה קפואה לא תמיד מגלה את כיוון התנועה.",
+    "hi": "वाक्य में गति की दिशा और प्रस्थान बिंदु या गंतव्य की तुलना करें। स्थिर चित्र से व्यक्ति की दिशा हमेशा स्पष्ट नहीं होती।",
+    "hu": "Hasonlítsd össze a mozgás irányát és a mondatban szereplő kiindulópontot vagy célt. Egy állókép nem mindig mutatja az irányt.",
+    "id": "Bandingkan arah gerak dan titik awal atau tujuan dalam kalimat. Gambar diam mungkin tidak menunjukkan arah gerak orang itu.",
+    "it": "Confronta la direzione del movimento e il punto di partenza o la destinazione nella frase. Un’immagine fissa potrebbe non mostrare la direzione.",
+    "ja": "文中の移動方向と出発点・目的地を比べましょう。静止画だけでは人物がどちらへ動くか判断できないことがあります。",
+    "nb": "Sammenlign bevegelsesretningen og startpunktet eller målet i setningen. Et stillbilde viser ikke alltid bevegelsesretningen.",
+    "pl": "Porównaj kierunek ruchu oraz punkt wyjścia lub cel w zdaniu. Nieruchomy obraz nie zawsze pokazuje kierunek ruchu.",
+    "pt": "Compare a direção do movimento e o ponto de partida ou destino na frase. Uma imagem estática pode não mostrar o sentido do movimento.",
+    "ro": "Compară direcția mișcării și punctul de plecare sau destinația din propoziție. O imagine statică nu arată întotdeauna direcția.",
+    "ru": "Сравните направление движения и исходную точку или цель в предложении. На неподвижной картинке направление движения не всегда ясно.",
+    "sk": "Porovnajte smer pohybu a východiskový bod alebo cieľ vo vete. Statický obrázok nemusí ukazovať smer pohybu.",
+    "es": "Compara la dirección del movimiento y el punto de partida o destino en la frase. Una imagen fija no siempre muestra el sentido del movimiento.",
+    "th": "เปรียบเทียบทิศทางการเคลื่อนที่กับจุดเริ่มต้นหรือปลายทางในประโยค ภาพนิ่งอาจบอกทิศทางการเคลื่อนที่ไม่ได้",
+    "tr": "Cümlede hareket yönünü ve başlangıç noktasını veya varış yerini karşılaştır. Durağan resim hareket yönünü her zaman göstermez.",
+    "uk": "Порівняйте напрямок руху та початкову точку або мету в реченні. Статичне зображення не завжди показує напрямок руху.",
+    "vi": "So sánh hướng di chuyển và điểm xuất phát hoặc đích đến trong câu. Ảnh tĩnh có thể không cho biết người đang đi theo hướng nào."
+  },
+  "scenes": [
+    {
+      "pictureId": "move/move_03_noru.webp",
+      "highlight": [
+        "乗る"
+      ]
+    },
+    {
+      "pictureId": "move/move_04_oriru.webp",
+      "highlight": [
+        "降りる"
+      ]
+    }
+  ]
+}

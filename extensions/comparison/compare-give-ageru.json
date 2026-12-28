@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "compare-give-ageru",
+  "title": {
+    "en": "I give a friend a present / I receive a present from a friend / A friend gives me a present",
+    "ko": "나는 친구에게 선물을 준다 / 나는 친구에게 선물을 받는다 / 친구가 나에게 선물을 준다",
+    "ar": "أعطي صديقًا هدية / أتلقى هدية من صديق / يعطيني صديق هدية",
+    "zh": "我送给朋友一份礼物 / 我从朋友那里收到一份礼物 / 朋友送给我一份礼物",
+    "cs": "Dám kamarádovi dárek / Dostávám dárek od přítele / Přítel mi dává dárek",
+    "nl": "Ik geef een vriend een cadeau / Ik ontvang een cadeau van een vriend / Een vriend geeft me een cadeau",
+    "fi": "Annan ystävälleni lahjan / Saan lahjan ystävältäni / Ystävä antaa minulle lahjan",
+    "fr": "Je donne un cadeau à un ami / Je reçois un cadeau d'un ami / Un ami me fait un cadeau",
+    "he": "אני נותן לחבר מתנה. / אני מקבל מתנה מחבר. / חבר נותן לי מתנה.",
+    "hi": "मैं एक दोस्त को एक उपहार देता हूँ / मैं दोस्त से उपहार पाता हूँ / एक दोस्त मुझे एक उपहार देता है",
+    "hu": "Ajándékot adok egy barátomnak / Ajándékot kapok egy barátomtól / Egy barátom ajándékot ad nekem",
+    "id": "Aku memberi teman hadiah / Aku menerima hadiah dari seorang teman / Seorang teman memberiku hadiah",
+    "it": "Faccio un regalo ad un amico / Ricevo un regalo da un amico / Un amico mi fa un regalo",
+    "ja": "私は友達にプレゼントをあげる / 私は友達にプレゼントをもらう / 友達が私にプレゼントをくれる",
+    "nb": "Jeg gir en venn en gave / Jeg mottar en gave fra en venn / En venn gir meg en gave",
+    "pl": "Daję przyjacielowi prezent / Otrzymuję prezent od znajomego / Przyjaciel daje mi prezent",
+    "pt": "Eu dou um presente a um amigo / Eu recebo um presente de um amigo / Um amigo me dá um presente",
+    "ro": "Îi dau unui prieten un cadou / Primesc un cadou de la un prieten / Un prieten îmi dă un cadou",
+    "ru": "Я дарю другу подарок / Я получаю подарок от друга / Друг дает мне подарок",
+    "sk": "Dávam priateľovi darček / Dostávam darček od priateľa / Priateľ mi dáva darček",
+    "es": "Le doy un regalo a un amigo / Recibo un regalo de un amigo / Un amigo me da un regalo",
+    "th": "ฉันให้ของขวัญเพื่อน / ฉันได้รับของขวัญจากเพื่อน / เพื่อนให้ของขวัญฉัน",
+    "tr": "Arkadaşıma bir hediye veriyorum / Arkadaşımdan bir hediye alıyorum / Bir arkadaşım bana hediye veriyor",
+    "uk": "Я дарую подарунок другу. / Я отримую подарунок від друга / Друг дарує мені подарунок",
+    "vi": "Tôi tặng quà cho một người bạn. / Tôi nhận được một món quà từ một người bạn / Một người bạn tặng tôi một món quà."
+  },
+  "pictureRefs": [
+    "give/give_03_ageru.webp",
+    "give/give_04_morau.webp",
+    "give/give_05_kureru.webp"
+  ],
+  "topicId": "give",
+  "compare": "3",
+  "mode": "sentence",
+  "explanation": {
+    "en": "あげる: I give to a friend. もらう: I receive from a friend. くれる: the friend gives to me. The last two can describe the same gift; the subject changes.",
+    "ko": "あげる는 내가 친구에게 주는 표현, もらう는 내가 친구에게 받는 표현, くれる는 친구가 나에게 주는 표현입니다. 뒤 두 표현은 같은 선물 전달을 주어만 바꿔 설명할 수 있습니다.",
+    "ar": "あげる: أعطي صديقي. もらう: أتلقى من صديقي. くれる: صديقي يعطيني. الأخيران قد يصفان الهدية نفسها مع تغيير الفاعل.",
+    "zh": "あげる：我送给朋友。もらう：我从朋友那里收到。くれる：朋友送给我。后两者可描述同一份礼物，主语不同。",
+    "cs": "あげる: dávám příteli. もらう: dostávám od přítele. くれる: přítel dává mně. Poslední dvě věty mohou popisovat stejný dar s jiným podmětem.",
+    "nl": "あげる: ik geef aan een vriend. もらう: ik krijg van een vriend. くれる: de vriend geeft aan mij. De laatste twee kunnen hetzelfde geschenk beschrijven met een ander onderwerp.",
+    "fi": "あげる: annan ystävälle. もらう: saan ystävältä. くれる: ystävä antaa minulle. Kaksi viimeistä voivat kuvata samaa lahjaa eri subjektilla.",
+    "fr": "あげる : je donne à un ami. もらう : je reçois d’un ami. くれる : un ami me donne. Les deux derniers peuvent décrire le même cadeau avec un sujet différent.",
+    "he": "あげる: אני נותן לחבר. もらう: אני מקבל מחבר. くれる: החבר נותן לי. שני האחרונים יכולים לתאר אותה מתנה כשהנושא משתנה.",
+    "hi": "あげる: मैं मित्र को देता हूँ। もらう: मैं मित्र से लेता हूँ। くれる: मित्र मुझे देता है। अंतिम दो एक ही उपहार को अलग कर्ता से बता सकते हैं।",
+    "hu": "あげる: adok a barátomnak. もらう: kapok a barátomtól. くれる: a barátom ad nekem. Az utolsó kettő ugyanazt az ajándékot írhatja le eltérő alannyal.",
+    "id": "あげる: saya memberi kepada teman. もらう: saya menerima dari teman. くれる: teman memberi kepada saya. Dua yang terakhir bisa menggambarkan hadiah yang sama dengan subjek berbeda.",
+    "it": "あげる: do a un amico. もらう: ricevo da un amico. くれる: l’amico dà a me. Gli ultimi due possono descrivere lo stesso regalo cambiando soggetto.",
+    "ja": "あげるは私が友達に渡す、もらうは私が友達から受け取る、くれるは友達が私に渡す表現です。後の二つは同じ贈り物を主語を変えて表せます。",
+    "nb": "あげる: jeg gir til en venn. もらう: jeg får av en venn. くれる: vennen gir til meg. De to siste kan beskrive samme gave med ulikt subjekt.",
+    "pl": "あげる: daję przyjacielowi. もらう: dostaję od przyjaciela. くれる: przyjaciel daje mi. Dwa ostatnie mogą opisywać ten sam prezent z innym podmiotem.",
+    "pt": "あげる: dou a um amigo. もらう: recebo de um amigo. くれる: o amigo dá-me. Os dois últimos podem descrever a mesma prenda mudando o sujeito.",
+    "ro": "あげる: îi dau unui prieten. もらう: primesc de la un prieten. くれる: prietenul îmi dă. Ultimele două pot descrie același cadou cu subiect diferit.",
+    "ru": "あげる: я даю другу. もらう: я получаю от друга. くれる: друг даёт мне. Два последних могут описывать один подарок с разным подлежащим.",
+    "sk": "あげる: dávam priateľovi. もらう: dostávam od priateľa. くれる: priateľ dáva mne. Posledné dve môžu opisovať rovnaký dar s iným podmetom.",
+    "es": "あげる: doy a un amigo. もらう: recibo de un amigo. くれる: el amigo me da. Las dos últimas pueden describir el mismo regalo cambiando el sujeto.",
+    "th": "あげる คือฉันให้เพื่อน もらう คือฉันได้รับจากเพื่อน くれる คือเพื่อนให้ฉัน สองคำหลังอธิบายการให้ของขวัญครั้งเดียวกันได้โดยเปลี่ยนประธาน",
+    "tr": "あげる: arkadaşıma veririm. もらう: arkadaşımdan alırım. くれる: arkadaşım bana verir. Son ikisi aynı hediyeyi farklı öznelerle anlatabilir.",
+    "uk": "あげる: я даю другові. もらう: я отримую від друга. くれる: друг дає мені. Останні два можуть описувати той самий подарунок з іншим підметом.",
+    "vi": "あげる: tôi tặng bạn. もらう: tôi nhận từ bạn. くれる: bạn tặng tôi. Hai cách cuối có thể diễn tả cùng một món quà với chủ ngữ khác nhau."
+  },
+  "scenes": [
+    {
+      "pictureId": "give/give_03_ageru.webp",
+      "highlight": [
+        "私は",
+        "あげる"
+      ]
+    },
+    {
+      "pictureId": "give/give_04_morau.webp",
+      "highlight": [
+        "私は",
+        "もらう"
+      ]
+    },
+    {
+      "pictureId": "give/give_05_kureru.webp",
+      "highlight": [
+        "友達が",
+        "くれる"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-give-ageru-practice",
+    "options": [
+      "give/give_03_ageru.webp",
+      "give/give_04_morau.webp",
+      "give/give_05_kureru.webp"
+    ],
+    "answerId": "give/give_04_morau.webp"
+  }
+}

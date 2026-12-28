@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-sound-mogumogu",
+  "title": {
+    "en": "Chew bread with small bites / Crunch on a rice cracker",
+    "ko": "빵을 오물오물 먹다 / 전병을 바삭바삭 먹다",
+    "ar": "امضغ الخبز بقطع صغيرة / أقضم بسكويت الأرز المقرمش",
+    "zh": "小口嚼着面包 / 咔嚓咔嚓地嚼米饼",
+    "cs": "Žvýkejte malé kousky chleba. / Jezte rýžové sušenky s křupavým zvukem.",
+    "nl": "Kauw kleine hapjes brood. / Eet een rijstcracker met een knapperig geluid.",
+    "fi": "Pureskella pieniä puremia leipää. / Syö riisikeksejä rapealla äänellä.",
+    "fr": "Mâchez de petites bouchées de pain. / Croquer une galette de riz croustillante",
+    "he": "ללעוס נגיסות קטנות של לחם / לכרסם קרקר אורז בקול פריך",
+    "hi": "रोटी के छोटे छोटे टुकड़े चबाएं। / चावल के क्रैकर को एक क्रंचिंग ध्वनि के साथ खाएं।",
+    "hu": "Rágjon kis falatokat a kenyérből. / Egyél egy rizs keksz ropogós hangon.",
+    "id": "Mengunyah roti sedikit demi sedikit / Mengunyah kerupuk beras yang renyah",
+    "it": "Masticare piccoli bocconi di pane. / Mangia un cracker di riso con un suono croccante.",
+    "ja": "パンをもぐもぐ食べています / せんべいをぱりぱり食べています",
+    "nb": "Tygg små biter av brød. / Spis en riskjeks så det knaser",
+    "pl": "Żuć małe kawałki chleba. / Zjedz krakersy ryżowe z chrupiącym dźwiękiem.",
+    "pt": "Mastigue pequenas mordidas de pão. / Trincar uma bolacha de arroz crocante",
+    "ro": "Mestecati mușcături mici de pâine. / Ronțăi un biscuit crocant de orez",
+    "ru": "Жевать небольшие кусочки хлеба. / Хрустеть рисовым крекером",
+    "sk": "Žuť malé kúsky chleba. / Jedzte ryžové krekry s chrumkavým zvukom.",
+    "es": "Mastica pequeños bocados de pan. / Masticar una galleta de arroz crujiente",
+    "th": "เคี้ยวขนมปังเล็กๆ / เคี้ยวข้าวเกรียบกรอบดังกรุบ ๆ",
+    "tr": "Ekmeği küçük parçalar halinde çiğne. / Pirinç krakerini çıtır çıtır yemek",
+    "uk": "Жувати маленькі шматочки хліба. / З'їсти рисовий крекер з хрустким звуком.",
+    "vi": "Nhai từng miếng bánh mì. / Nhai bánh gạo giòn rụm"
+  },
+  "pictureRefs": [
+    "sound/sound_17_mogumogu.webp",
+    "sound/sound_18_paripari.webp"
+  ],
+  "topicId": "sound",
+  "compare": "17",
+  "mode": "explain",
+  "explanation": {
+    "en": "These expressions can overlap in real situations. Compare the example contexts; a still image alone cannot establish a unique answer.",
+    "ko": "실제 상황에서 두 표현의 의미가 겹칠 수 있습니다. 예문 속 맥락을 비교하세요. 정지 그림만으로 유일한 답을 정할 수 없습니다.",
+    "ar": "قد تتداخل هذه التعبيرات في الواقع. قارن سياقات الأمثلة؛ الصورة الثابتة وحدها لا تحدد إجابة وحيدة.",
+    "zh": "这些表达在实际情境中可能重叠。比较例句语境，静态图片无法确定唯一答案。",
+    "cs": "Tyto výrazy se mohou překrývat. Porovnejte kontext příkladů; samotný obrázek neurčuje jedinou odpověď.",
+    "nl": "Deze uitdrukkingen kunnen overlappen. Vergelijk de context van de voorbeelden; een stilstaand beeld geeft geen uniek antwoord.",
+    "fi": "Ilmaukset voivat mennä päällekkäin. Vertaa esimerkkien tilanteita; yksittäinen kuva ei ratkaise ainoaa vastausta.",
+    "fr": "Ces expressions peuvent se recouper. Comparez les contextes des exemples ; une image fixe ne suffit pas à établir une réponse unique.",
+    "he": "הביטויים עשויים לחפוף. השוו את ההקשרים בדוגמאות; תמונה בודדת אינה קובעת תשובה יחידה.",
+    "hi": "इन अभिव्यक्तियों के अर्थ मिल सकते हैं। उदाहरणों के संदर्भ देखें; स्थिर चित्र से एकमात्र उत्तर तय नहीं होता।",
+    "hu": "A kifejezések átfedhetik egymást. Hasonlítsd össze a példák helyzeteit; egy állókép nem ad egyetlen biztos választ.",
+    "id": "Ungkapan ini dapat bertumpang tindih. Bandingkan konteks contoh; gambar diam tidak menentukan satu jawaban.",
+    "it": "Queste espressioni possono sovrapporsi. Confronta i contesti degli esempi; un’immagine fissa non determina una risposta unica.",
+    "ja": "実際の場面では表現が重なることがあります。例文の文脈を比べましょう。静止画だけでは答えを一つに決められません。",
+    "nb": "Uttrykkene kan overlappe. Sammenlign konteksten i eksemplene; et stillbilde gir ikke ett entydig svar.",
+    "pl": "Te wyrażenia mogą się nakładać. Porównaj konteksty przykładów; sam obraz nie wyznacza jednej odpowiedzi.",
+    "pt": "As expressões podem sobrepor-se. Compare os contextos dos exemplos; uma imagem estática não determina uma resposta única.",
+    "ro": "Expresiile se pot suprapune. Compară contextele exemplelor; o imagine statică nu stabilește un singur răspuns.",
+    "ru": "Эти выражения могут пересекаться по смыслу. Сравните контексты примеров; статичная картинка не даёт единственного ответа.",
+    "sk": "Výrazy sa môžu prekrývať. Porovnajte kontext príkladov; samotný obrázok neurčuje jedinú odpoveď.",
+    "es": "Estas expresiones pueden solaparse. Compara los contextos de los ejemplos; una imagen fija no permite determinar una única respuesta.",
+    "th": "สำนวนเหล่านี้อาจมีความหมายทับซ้อนกัน เปรียบเทียบบริบทตัวอย่าง ภาพนิ่งเพียงอย่างเดียวระบุคำตอบเดียวไม่ได้",
+    "tr": "Bu ifadeler örtüşebilir. Örneklerin bağlamlarını karşılaştır; durağan resim tek bir yanıtı belirlemez.",
+    "uk": "Ці вирази можуть перетинатися за значенням. Порівняйте контексти прикладів; статичне зображення не дає єдиної відповіді.",
+    "vi": "Các cách diễn đạt này có thể chồng lấn. So sánh ngữ cảnh ví dụ; ảnh tĩnh không xác định được một đáp án duy nhất."
+  },
+  "scenes": [
+    {
+      "pictureId": "sound/sound_17_mogumogu.webp",
+      "highlight": [
+        "もぐもぐ"
+      ]
+    },
+    {
+      "pictureId": "sound/sound_18_paripari.webp",
+      "highlight": [
+        "ぱりぱり"
+      ]
+    }
+  ]
+}

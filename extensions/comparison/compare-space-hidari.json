@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-space-hidari",
+  "title": {
+    "en": "To the left of the box / To the right of the box",
+    "ko": "상자 왼쪽 / 상자 오른쪽",
+    "ar": "إلى يسار الصندوق / إلى يمين الصندوق",
+    "zh": "到箱子的左边 / 在盒子右边",
+    "cs": "Vlevo od krabice / Vpravo od krabice",
+    "nl": "Links van de doos / Rechts van de doos",
+    "fi": "Laatikon vasemmalla puolella / Laatikon oikealla puolella",
+    "fr": "À gauche de la boîte / À droite de la boîte",
+    "he": "משמאל לקופסה / מימין לקופסה",
+    "hi": "डिब्बे के बाईं ओर / डिब्बे के दाईं ओर",
+    "hu": "A doboz bal oldalán / A doboz jobb oldalán",
+    "id": "Di sebelah kiri kotak / Di sebelah kanan kotak",
+    "it": "A sinistra della scatola / A destra della scatola",
+    "ja": "猫は箱の左にいます / 猫は箱の右にいます",
+    "nb": "Til venstre for boksen / Til høyre for boksen",
+    "pl": "Po lewej stronie pudełka / Po prawej stronie pudełka",
+    "pt": "À esquerda da caixa / À direita da caixa",
+    "ro": "În stânga cutiei / În dreapta cutiei",
+    "ru": "Слева от коробки / Справа от коробки",
+    "sk": "Naľavo od krabice / Napravo od krabice",
+    "es": "A la izquierda de la caja / A la derecha de la caja",
+    "th": "ด้านซ้ายของกล่อง / ด้านขวาของกล่อง",
+    "tr": "Kutunun solunda. / Kutunun sağında",
+    "uk": "Ліворуч від коробки / Праворуч від коробки",
+    "vi": "Về phía trái của hộp / Về bên phải của hộp"
+  },
+  "pictureRefs": [
+    "space/space_07_hidari.webp",
+    "space/space_08_migi.webp"
+  ],
+  "topicId": "space",
+  "compare": "7",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "space/space_07_hidari.webp",
+      "highlight": [
+        "左"
+      ]
+    },
+    {
+      "pictureId": "space/space_08_migi.webp",
+      "highlight": [
+        "右"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-space-hidari-practice",
+    "options": [
+      "space/space_07_hidari.webp",
+      "space/space_08_migi.webp"
+    ],
+    "answerId": "space/space_07_hidari.webp"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-sound-nikoniko",
+  "title": {
+    "en": "My friend smiles happily / My friend laughs loudly",
+    "ko": "친구가 생글생글 웃다 / 친구가 껄껄 웃다",
+    "ar": "صديقي يبتسم بسعادة / صديقي يضحك بصوت عال",
+    "zh": "我的朋友开心地微笑着 / 我的朋友大笑",
+    "cs": "Můj přítel se šťastně usmívá / Můj přítel se hlasitě směje",
+    "nl": "Mijn vriend glimlacht gelukkig / Mijn vriend lacht luid",
+    "fi": "Ystäväni hymyilee iloisesti / Ystäväni nauraa äänekkäästi",
+    "fr": "Mon ami sourit joyeusement / Mon ami rit fort",
+    "he": "חבר שלי מחייך באושר. / חבר שלי צוחק בקול רם",
+    "hi": "मेरा दोस्त खुशमिजाज मुस्कुरा रहा है / मेरा दोस्त जोर से हंसता है",
+    "hu": "A barátom boldogan mosolyog / A barátom hangosan nevet",
+    "id": "Temanku tersenyum bahagia / Temanku tertawa keras",
+    "it": "Il mio amico sorride felicemente / Il mio amico ride forte",
+    "ja": "友達がにこにこしています / 友達がげらげら笑っています",
+    "nb": "Min venn smiler lykkelig / Min venn ler høyt",
+    "pl": "Mój przyjaciel uśmiecha się szczęśliwie / Mój przyjaciel śmieje się głośno",
+    "pt": "Meu amigo sorri feliz / Meu amigo ri alto",
+    "ro": "Prietenul meu zâmbește fericit / Prietenul meu râde tare",
+    "ru": "Мой друг улыбается счастливо / Мой друг громко смеется",
+    "sk": "Môj priateľ sa usmieva šťastne / Môj priateľ sa nahlas smeje",
+    "es": "Mi amigo sonríe felizmente / Mi amigo se ríe fuerte",
+    "th": "เพื่อนของฉันยิ้มอย่างมีความสุข / เพื่อนฉันหัวเราะดังๆ",
+    "tr": "Arkadaşım mutlu gülümsüyor. / Arkadaşım gürültülü gülüyor.",
+    "uk": "Мій друг щасливо посміхається. / Мій друг сміється голосно.",
+    "vi": "Bạn tôi mỉm cười vui vẻ / Bạn tôi cười lớn"
+  },
+  "pictureRefs": [
+    "sound/sound_15_nikoniko.webp",
+    "sound/sound_16_geragera.webp"
+  ],
+  "topicId": "sound",
+  "compare": "15",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "sound/sound_15_nikoniko.webp",
+      "highlight": [
+        "にこにこ"
+      ]
+    },
+    {
+      "pictureId": "sound/sound_16_geragera.webp",
+      "highlight": [
+        "げらげら"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-sound-nikoniko-practice",
+    "options": [
+      "sound/sound_15_nikoniko.webp",
+      "sound/sound_16_geragera.webp"
+    ],
+    "answerId": "sound/sound_15_nikoniko.webp"
+  }
+}

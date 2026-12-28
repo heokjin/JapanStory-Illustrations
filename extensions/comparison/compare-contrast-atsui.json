@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-contrast-atsui",
+  "title": {
+    "en": "A thick book / A thin book",
+    "ko": "두꺼운 책 / 얇은 책",
+    "ar": "كتاب سميك / كتاب رقيق",
+    "zh": "一本厚厚的书 / 一本薄书",
+    "cs": "Tlustá kniha / Tenká kniha",
+    "nl": "Een dik boek / Een dun boek",
+    "fi": "Paksu kirja / Ohut kirja",
+    "fr": "Un livre épais / Un livre mince",
+    "he": "ספר עבה. / ספר דק.",
+    "hi": "एक मोटी किताब / एक पतली किताब",
+    "hu": "Egy vastag könyv / Egy vékony könyv",
+    "id": "Sebuah buku tebal / Sebuah buku tipis",
+    "it": "Un libro spesso / Un libro sottile",
+    "ja": "厚い本 / 薄い本",
+    "nb": "En tykk bok / En tynn bok",
+    "pl": "Gruba książka / Cienka książka",
+    "pt": "Um livro grosso / Um livro fino",
+    "ro": "O carte groasă / O carte subţire",
+    "ru": "Толстая книга / Тонкая книга",
+    "sk": "Hrubá kniha / Tenká kniha",
+    "es": "Un libro grueso / Un libro delgado",
+    "th": "หนังสือหนา / หนังสือบางๆ",
+    "tr": "Kalın bir kitap. / İnce bir kitap.",
+    "uk": "Товста книжка / Тонка книга",
+    "vi": "Một quyển sách dày / Một quyển sách mỏng"
+  },
+  "pictureRefs": [
+    "contrast/contrast_11_atsui.webp",
+    "contrast/contrast_12_usui.webp"
+  ],
+  "topicId": "contrast",
+  "compare": "11",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "contrast/contrast_11_atsui.webp",
+      "highlight": [
+        "厚い"
+      ]
+    },
+    {
+      "pictureId": "contrast/contrast_12_usui.webp",
+      "highlight": [
+        "薄い"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-contrast-atsui-practice",
+    "options": [
+      "contrast/contrast_11_atsui.webp",
+      "contrast/contrast_12_usui.webp"
+    ],
+    "answerId": "contrast/contrast_11_atsui.webp"
+  }
+}

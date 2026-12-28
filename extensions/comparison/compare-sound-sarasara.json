@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-sound-sarasara",
+  "title": {
+    "en": "Sand flows smoothly through my fingers / My hands are sticky with honey",
+    "ko": "마른 모래가 손가락 사이로 사르르 흐르다 / 손이 꿀로 끈적끈적하다",
+    "ar": "الرمال تتدفق بسلاسة من خلال أصابعي / يدي لزجة من العسل",
+    "zh": "沙子顺滑地从指缝间流下 / 我的双手粘满了蜂蜜",
+    "cs": "Písek plyne hladce skrz mé prsty / Moje ruce jsou lepkavé od medu",
+    "nl": "Zand stroomt soepel door mijn vingers / Mijn handen zijn plakkerig van honing",
+    "fi": "Hiekka virtaa pehmeästi sormieni läpi / Käteni ovat tahmeita hunajasta",
+    "fr": "Le sable coule doucement à travers mes doigts / Mes mains sont collantes de miel",
+    "he": "חול זורם בעדינות דרך אצבעותיי / הידיים שלי דביקות בדבש.",
+    "hi": "रेत मेरी उंगलियों के माध्यम से सुचारू रूप से बहता है / मेरे हाथ शहद के साथ चिपचिपा हैं",
+    "hu": "A homok simán átfolyik az ujjaimon / A kezeim ragadósak a méztől",
+    "id": "Pasir mengalir mulus melalui jari-jariku / Tanganku lengket karena madu",
+    "it": "La sabbia scorre dolcemente tra le mie dita / Le mie mani sono appiccicose di miele",
+    "ja": "砂がさらさらと指の間から落ちます / 手がはちみつでべたべたです",
+    "nb": "Sand flyter jevnt gjennom fingrene mine / Mine hender er klebrig med honning",
+    "pl": "Piasek płynie gładko przez moje palce / Moje ręce są lepkie od miodu",
+    "pt": "Areia flui suavemente através dos meus dedos / Minhas mãos estão pegajosas de mel",
+    "ro": "Nisipul curge lin prin degetele mele / Mâinile îmi sunt lipicioase de miere",
+    "ru": "Песок гладко течет через мои пальцы / Мои руки липкие от меда",
+    "sk": "Piesok plynule preteká cez moje prsty / Moje ruky sú lepkavé od medu",
+    "es": "La arena fluye suavemente entre mis dedos / Mis manos están pegajosas de miel",
+    "th": "ทรายไหลลื่นผ่านนิ้วมือฉัน / มือฉันเหนียวเพราะน้ำผึ้ง",
+    "tr": "Kum parmaklarımdan yumuşakça akıyor / Ellerim baldan yapışkan.",
+    "uk": "Пісок гладко тече через мої пальці. / Мої руки липкі від меду.",
+    "vi": "Cát chảy êm ái qua ngón tay tôi / Tay tôi dính mật."
+  },
+  "pictureRefs": [
+    "sound/sound_09_sarasara.webp",
+    "sound/sound_10_betabeta.webp"
+  ],
+  "topicId": "sound",
+  "compare": "9",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "sound/sound_09_sarasara.webp",
+      "highlight": [
+        "さらさら"
+      ]
+    },
+    {
+      "pictureId": "sound/sound_10_betabeta.webp",
+      "highlight": [
+        "べたべた"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-sound-sarasara-practice",
+    "options": [
+      "sound/sound_09_sarasara.webp",
+      "sound/sound_10_betabeta.webp"
+    ],
+    "answerId": "sound/sound_09_sarasara.webp"
+  }
+}

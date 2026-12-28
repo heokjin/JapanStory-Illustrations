@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-contrast-marui",
+  "title": {
+    "en": "A round plate / A square plate",
+    "ko": "둥근 접시 / 네모난 접시",
+    "ar": "صحن مستدير / طبق مربع",
+    "zh": "一个圆盘 / 方盘子",
+    "cs": "Kulatý talíř / Čtvercový talíř",
+    "nl": "Een rond bord / Een vierkant bord",
+    "fi": "Pyöreä lautanen / Neliönmuotoinen lautanen",
+    "fr": "Une assiette ronde / Une assiette carrée",
+    "he": "צלחת עגולה / צלחת מרובעת.",
+    "hi": "एक गोल प्लेट / एक वर्गाकार प्लेट",
+    "hu": "Egy kerek tányér / Egy négyzet alakú tányér",
+    "id": "Piring bundar / Sebuah piring persegi",
+    "it": "Un piatto rotondo / Un piatto quadrato",
+    "ja": "丸い皿 / 四角い皿",
+    "nb": "En rund tallerken / En firkantet tallerken",
+    "pl": "Okrągły talerz / Kwadratowy talerz",
+    "pt": "Um prato redondo / Um prato quadrado",
+    "ro": "O farfurie rotundă / O farfurie pătrată",
+    "ru": "Круглая тарелка / Квадратная тарелка",
+    "sk": "Okrúhly tanier / Štvorcový tanier",
+    "es": "Un plato redondo / Un plato cuadrado",
+    "th": "จานกลม / จานสี่เหลี่ยม",
+    "tr": "Yuvarlak bir tabak. / Kare bir tabak",
+    "uk": "Кругла тарілка / Квадратна тарілка",
+    "vi": "Một đĩa tròn / Một đĩa vuông"
+  },
+  "pictureRefs": [
+    "contrast/contrast_15_marui.webp",
+    "contrast/contrast_16_shikakui.webp"
+  ],
+  "topicId": "contrast",
+  "compare": "15",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "contrast/contrast_15_marui.webp",
+      "highlight": [
+        "丸い"
+      ]
+    },
+    {
+      "pictureId": "contrast/contrast_16_shikakui.webp",
+      "highlight": [
+        "四角い"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-contrast-marui-practice",
+    "options": [
+      "contrast/contrast_15_marui.webp",
+      "contrast/contrast_16_shikakui.webp"
+    ],
+    "answerId": "contrast/contrast_15_marui.webp"
+  }
+}

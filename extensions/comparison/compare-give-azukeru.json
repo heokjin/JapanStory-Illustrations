@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "compare-give-azukeru",
+  "title": {
+    "en": "I leave my bag with a friend / I look after a friend's bag",
+    "ko": "나는 친구에게 짐을 맡긴다 / 나는 친구의 짐을 맡아 둔다",
+    "ar": "أودع حقيبتي عند صديق / أحفظ حقيبة صديق",
+    "zh": "我把行李寄放在朋友那里 / 我替朋友保管行李",
+    "cs": "Svěřuji svou tašku kamarádce, aby ji měla v bezpečí. / Opatruji kamarádovu tašku",
+    "nl": "Ik vertrouw mijn tas toe aan een vriend voor bewaring. / Ik bewaar de tas van een vriend",
+    "fi": "Jätän laukkuni ystäväni säilytettäväksi / Säilytän ystäväni laukkua",
+    "fr": "Je confie mon sac à un ami / Je garde le sac d’un ami pour lui",
+    "he": "אני מפקיד את התיק שלי אצל חבר / אני שומר על התיק של חבר",
+    "hi": "मैं अपने बैग को सुरक्षित रखने के लिए एक दोस्त को सौंप देता हूं। / मैं दोस्त का बैग संभालकर रखता हूँ",
+    "hu": "Egy barátomra bízom a táskámat, hogy őrizze meg. / Megőrzöm egy barátom táskáját",
+    "id": "Aku menyerahkan tasku pada temanku untuk dijaga. / Aku menjaga tas milik teman",
+    "it": "Affido la mia borsa ad un amico per la custodia. / Custodisco la borsa di un amico",
+    "ja": "私は友達に荷物を預ける / 私は友達の荷物を預かる",
+    "nb": "Jeg overlater vesken min til en venn for oppbevaring. / Jeg passer på vesken til en venn",
+    "pl": "Powierzam moją torbę znajomemu do przechowywania. / Przechowuję torbę przyjaciela",
+    "pt": "Deixo a minha mala à guarda de um amigo / Guardo a mala de um amigo",
+    "ro": "Îmi încredinţez geanta unui prieten pentru păstrare. / Păstrez geanta unui prieten",
+    "ru": "Я доверяю свою сумку другу на хранение. / Я храню сумку друга",
+    "sk": "Svoju tašku zverím na úschovu kamarátke. / Strážim tašku priateľa",
+    "es": "Le confío mi bolso a un amigo para que lo guarde. / Cuido el bolso de un amigo",
+    "th": "ฉันฝากกระเป๋าไว้กับเพื่อน / ฉันรับฝากกระเป๋าของเพื่อน",
+    "tr": "Çantamı bir arkadaşıma emanet ediyorum. / Bir arkadaşımın çantasını onun için saklıyorum",
+    "uk": "Я довіряю свою сумку другу на зберігання. / Я зберігаю сумку друга",
+    "vi": "Tôi gửi túi cho một người bạn giữ hộ / Tôi giữ hộ túi của một người bạn"
+  },
+  "pictureRefs": [
+    "give/give_09_azukeru.webp",
+    "give/give_10_azukaru.webp"
+  ],
+  "topicId": "give",
+  "compare": "9",
+  "mode": "sentence",
+  "explanation": {
+    "en": "Identify the speaker, the grammatical subject and the direction of transfer. The same exchange can be described from different viewpoints.",
+    "ko": "화자, 문장의 주어, 전달 방향을 확인하세요. 같은 전달도 관점에 따라 다르게 표현할 수 있습니다.",
+    "ar": "حدد المتكلم والفاعل واتجاه النقل. يمكن وصف التبادل نفسه من وجهات نظر مختلفة.",
+    "zh": "确认说话者、主语和传递方向。同一次交接可以从不同视角描述。",
+    "cs": "Určete mluvčího, podmět a směr předání. Stejnou výměnu lze popsat z různých pohledů.",
+    "nl": "Bepaal de spreker, het onderwerp en de richting van overdracht. Dezelfde overdracht kan vanuit verschillende perspectieven worden beschreven.",
+    "fi": "Tunnista puhuja, subjekti ja siirron suunta. Samaa vaihtoa voi kuvata eri näkökulmista.",
+    "fr": "Identifiez le locuteur, le sujet et le sens du transfert. Un même échange peut être décrit de plusieurs points de vue.",
+    "he": "זהו את הדובר, נושא המשפט וכיוון ההעברה. אפשר לתאר אותה העברה מנקודות מבט שונות.",
+    "hi": "वक्ता, कर्ता और देने-लेने की दिशा पहचानें। एक ही लेन-देन को अलग दृष्टिकोणों से बताया जा सकता है।",
+    "hu": "Azonosítsd a beszélőt, az alanyt és az átadás irányát. Ugyanaz az átadás több nézőpontból leírható.",
+    "id": "Kenali penutur, subjek dan arah perpindahan. Pertukaran yang sama dapat dijelaskan dari sudut pandang berbeda.",
+    "it": "Individua chi parla, il soggetto e la direzione del trasferimento. Lo stesso scambio può essere descritto da prospettive diverse.",
+    "ja": "話し手、主語、受け渡しの方向を確認しましょう。同じ受け渡しでも視点によって表現が変わります。",
+    "nb": "Finn taleren, subjektet og retningen på overføringen. Samme utveksling kan beskrives fra ulike synsvinkler.",
+    "pl": "Ustal mówiącego, podmiot i kierunek przekazania. To samo przekazanie można opisać z różnych perspektyw.",
+    "pt": "Identifique o falante, o sujeito e a direção da transferência. A mesma troca pode ser descrita de perspetivas diferentes.",
+    "ro": "Identifică vorbitorul, subiectul și direcția transferului. Același schimb poate fi descris din perspective diferite.",
+    "ru": "Определите говорящего, подлежащее и направление передачи. Один обмен можно описать с разных точек зрения.",
+    "sk": "Určte hovoriaceho, podmet a smer odovzdania. Rovnakú výmenu možno opísať z rôznych pohľadov.",
+    "es": "Identifica al hablante, el sujeto y la dirección de la transferencia. Un mismo intercambio puede describirse desde distintas perspectivas.",
+    "th": "ระบุผู้พูด ประธาน และทิศทางการส่งมอบ การส่งมอบครั้งเดียวกันอธิบายได้จากหลายมุมมอง",
+    "tr": "Konuşanı, özneyi ve aktarım yönünü belirle. Aynı alışveriş farklı bakış açılarıyla anlatılabilir.",
+    "uk": "Визначте мовця, підмет і напрямок передачі. Один обмін можна описати з різних поглядів.",
+    "vi": "Xác định người nói, chủ ngữ và hướng chuyển giao. Cùng một sự trao đổi có thể được diễn đạt từ nhiều góc nhìn."
+  },
+  "scenes": [
+    {
+      "pictureId": "give/give_09_azukeru.webp",
+      "highlight": [
+        "私は",
+        "預ける"
+      ]
+    },
+    {
+      "pictureId": "give/give_10_azukaru.webp",
+      "highlight": [
+        "私は",
+        "預かる"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-give-azukeru-practice",
+    "options": [
+      "give/give_09_azukeru.webp",
+      "give/give_10_azukaru.webp"
+    ],
+    "answerId": "give/give_09_azukeru.webp"
+  }
+}

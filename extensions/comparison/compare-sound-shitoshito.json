@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-sound-shitoshito",
+  "title": {
+    "en": "Rain falls softly and steadily / Rain pours down",
+    "ko": "비가 부슬부슬 내리다 / 비가 세차게 쏟아지다",
+    "ar": "المطر يسقط بلطف وثبات / يهطل المطر بغزارة",
+    "zh": "细雨淅淅沥沥地下着 / 大雨哗哗地下着",
+    "cs": "Déšť padá měkce a vytrvale / Silně prší.",
+    "nl": "Regen valt zacht en gestaag / Zware regen stroomt neer.",
+    "fi": "Sade putoaa pehmeästi ja tasaisesti / Sataa rankasti.",
+    "fr": "La pluie tombe doucement et régulièrement / La pluie tombe à verse",
+    "he": "גשם יורד בעדינות וביציבות / יורד גשם כבד.",
+    "hi": "हल्की बारिश लगातार होती है / मूसलाधार बारिश होती है",
+    "hu": "Az eső lágyan és egyenletesen esik / Heves eső hull le.",
+    "id": "Hujan turun lembut dan stabil / Hujan deras turun.",
+    "it": "La pioggia cade dolcemente e costantemente / La pioggia cade a dirotto",
+    "ja": "雨がしとしと降っています / 雨がざあざあ降っています",
+    "nb": "Regnet faller mykt og jevnt / Kraftig regn strømmer ned.",
+    "pl": "Deszcz spada łagodnie i stabilnie / Obfity deszcz pada.",
+    "pt": "A chuva cai suave e constantemente / Chuva forte cai.",
+    "ro": "Ploaia cade uşor şi constant / Ploaia se revarsă.",
+    "ru": "Дождь падает мягко и равномерно / Проливной дождь.",
+    "sk": "Dážď padá jemne a rovnomerne / Silný dážď sa prelieva.",
+    "es": "La lluvia cae suave y constantemente / Lluvias torrenciales caen.",
+    "th": "ฝนตกปรอย ๆ อย่างต่อเนื่อง / ฝนตกหนัก",
+    "tr": "Yağmur yumuşak ve düzenli olarak yağıyor / Şiddetli yağmur yağıyor.",
+    "uk": "Дощ тихо й рівномірно падає / Ллє сильний дощ",
+    "vi": "Mưa rơi lất phất đều đặn / Trời mưa to."
+  },
+  "pictureRefs": [
+    "sound/sound_01_shitoshito.webp",
+    "sound/sound_02_zaazaa.webp"
+  ],
+  "topicId": "sound",
+  "compare": "1",
+  "mode": "listen",
+  "explanation": {
+    "en": "しとしと depicts gentle rain; ざあざあ depicts heavy pouring rain. The amount of rain visibly differs here.",
+    "ko": "しとしと는 부드럽게 내리는 비, ざあざあ는 세차게 쏟아지는 비입니다. 두 그림에서는 비의 세기가 분명히 다릅니다.",
+    "ar": "しとしと مطر خفيف وざあざあ مطر غزير. تختلف شدة المطر بوضوح هنا.",
+    "zh": "しとしと表示细雨，ざあざあ表示倾盆大雨。图中雨势明显不同。",
+    "cs": "しとしと označuje mírný déšť, ざあざあ liják. Na obrázcích se intenzita deště zřetelně liší.",
+    "nl": "しとしと is zachte regen, ざあざあ stortregen. De regensterkte verschilt hier duidelijk.",
+    "fi": "しとしと kuvaa hiljaista sadetta, ざあざあ kaatosadetta. Sateen voimakkuus eroaa selvästi.",
+    "fr": "しとしと décrit une pluie douce, ざあざあ une pluie battante. L’intensité diffère visiblement.",
+    "he": "しとしと מתאר גשם קל, ざあざあ גשם שוטף. עוצמת הגשם שונה בבירור.",
+    "hi": "しとしと हल्की बारिश है, ざあざあ मूसलाधार बारिश। यहाँ बारिश की तीव्रता साफ अलग है।",
+    "hu": "しとしと csendes esőt, ざあざあ szakadó esőt jelöl. A csapadék erőssége jól láthatóan eltér.",
+    "id": "しとしと menggambarkan hujan lembut, ざあざあ hujan deras. Intensitas hujan jelas berbeda.",
+    "it": "しとしと indica pioggia leggera, ざあざあ pioggia torrenziale. Qui l’intensità è visibilmente diversa.",
+    "ja": "しとしとは静かに降る雨、ざあざあは勢いよく降る雨です。この絵では雨の強さが明確に違います。",
+    "nb": "しとしと betyr rolig regn, ざあざあ øsregn. Regnintensiteten er tydelig forskjellig.",
+    "pl": "しとしと oznacza łagodny deszcz, ざあざあ ulewę. Natężenie deszczu wyraźnie się różni.",
+    "pt": "しとしと descreve chuva suave, ざあざあ chuva torrencial. A intensidade é visivelmente diferente.",
+    "ro": "しとしと descrie ploaia ușoară, ざあざあ ploaia torențială. Intensitatea diferă vizibil.",
+    "ru": "しとしと — тихий дождь, ざあざあ — ливень. Интенсивность здесь явно различается.",
+    "sk": "しとしと označuje mierny dážď, ざあざあ lejak. Intenzita dažďa sa zreteľne líši.",
+    "es": "しとしと describe lluvia suave, ざあざあ lluvia torrencial. La intensidad es visiblemente distinta.",
+    "th": "しとしと คือฝนตกเบา ๆ ส่วน ざあざあ คือฝนตกหนัก ภาพแสดงความแรงของฝนต่างกันชัดเจน",
+    "tr": "しとしと hafif, ざあざあ sağanak yağmuru anlatır. Yağmurun şiddeti burada açıkça farklıdır.",
+    "uk": "しとしと — тихий дощ, ざあざあ — злива. Інтенсивність чітко відрізняється.",
+    "vi": "しとしと tả mưa nhẹ, ざあざあ tả mưa xối xả. Cường độ mưa trong hai hình khác nhau rõ rệt."
+  },
+  "scenes": [
+    {
+      "pictureId": "sound/sound_01_shitoshito.webp",
+      "highlight": [
+        "しとしと"
+      ]
+    },
+    {
+      "pictureId": "sound/sound_02_zaazaa.webp",
+      "highlight": [
+        "ざあざあ"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-sound-shitoshito-practice",
+    "options": [
+      "sound/sound_01_shitoshito.webp",
+      "sound/sound_02_zaazaa.webp"
+    ],
+    "answerId": "sound/sound_01_shitoshito.webp"
+  }
+}

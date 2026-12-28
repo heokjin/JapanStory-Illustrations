@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-daily-kaburu",
+  "title": {
+    "en": "Put on a hat / Put on glasses",
+    "ko": "모자를 쓰다 / 안경을 쓰다",
+    "ar": "ضع قبعة / ضعي النظارات",
+    "zh": "戴上帽子 / 戴上眼镜",
+    "cs": "Nasaď si klobouk / Nasaďte si brýle",
+    "nl": "Zet een hoed op / Zet een bril op",
+    "fi": "Laita hattu päähän / Laita silmälasit päälle",
+    "fr": "Mettre un chapeau / Mettre des lunettes",
+    "he": "לחבוש כובע / להרכיב משקפיים",
+    "hi": "टोपी पहन लो / चश्मा पहन लो",
+    "hu": "Vedd fel a kalapot / Tedd fel a szemüveget",
+    "id": "Pakai topi. / Pasang kacamata",
+    "it": "Indossa un cappello / Metti gli occhiali",
+    "ja": "帽子をかぶる / 眼鏡をかける",
+    "nb": "Ta på deg en lue / Sett på briller",
+    "pl": "Załóż kapelusz / Załóż okulary",
+    "pt": "Coloque um chapéu / Pôr os óculos",
+    "ro": "Pune-ți o pălărie / Pune-ți ochelarii",
+    "ru": "Надень шляпу / Наденьте очки",
+    "sk": "Dajte si klobúk / Nasadiť si okuliare",
+    "es": "Póngase un sombrero / Póngase gafas",
+    "th": "สวมหมวก / ใส่แว่น",
+    "tr": "Şapka tak. / Gözlük tak.",
+    "uk": "Надіти капелюх / Надіти окуляри",
+    "vi": "Đội mũ / Đeo kính"
+  },
+  "pictureRefs": [
+    "daily/daily_05_kaburu.webp",
+    "daily/daily_06_kakeru.webp"
+  ],
+  "topicId": "daily",
+  "compare": "5",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "daily/daily_05_kaburu.webp",
+      "highlight": [
+        "かぶる"
+      ]
+    },
+    {
+      "pictureId": "daily/daily_06_kakeru.webp",
+      "highlight": [
+        "かける"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-daily-kaburu-practice",
+    "options": [
+      "daily/daily_05_kaburu.webp",
+      "daily/daily_06_kakeru.webp"
+    ],
+    "answerId": "daily/daily_05_kaburu.webp"
+  }
+}

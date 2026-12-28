@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-sound-wakuwaku",
+  "title": {
+    "en": "I am excited about the trip / My heart pounds before my presentation",
+    "ko": "여행이 기대되어 설레다 / 발표 전에 긴장해 가슴이 두근거리다",
+    "ar": "أنا متحمس بشأن الرحلة / يخفق قلبي بشدة قبل عرضي",
+    "zh": "我对这次旅行感到兴奋 / 发表前我的心怦怦直跳",
+    "cs": "Jsem nadšený z cesty / Moje srdce bije rychle před mou prezentaci.",
+    "nl": "Ik ben enthousiast over de reis / Mijn hart klopt snel voor mijn presentatie.",
+    "fi": "Olen innoissani matkasta / Sydämeni lyö nopeasti ennen esitystäni.",
+    "fr": "J’ai hâte de partir en voyage / Mon cœur bat vite avant ma présentation.",
+    "he": "אני מתרגשת לגבי הטיול. / הלב שלי פועם מהר לפני ההצגה שלי.",
+    "hi": "मैं यात्रा के बारे में उत्साहित हूँ / प्रस्तुति से पहले मेरा दिल ज़ोर से धड़कता है",
+    "hu": "Izgatott vagyok az utazás miatt / A szívem gyorsan dobog az előadásom előtt.",
+    "id": "Aku senang tentang perjalanan / Jantungku berdetak cepat sebelum presentasiku.",
+    "it": "Sono entusiasta del viaggio / Il mio cuore batte veloce prima della mia presentazione.",
+    "ja": "旅行が楽しみでわくわくしています / 発表の前でどきどきしています",
+    "nb": "Jeg gleder meg til turen / Hjertet mitt slår fort før presentasjonen min.",
+    "pl": "Jestem podekscytowany podróżą / Moje serce bije szybko przed moją prezentacją.",
+    "pt": "Estou entusiasmado com a viagem / Meu coração bate rápido antes da minha apresentação.",
+    "ro": "Sunt încântat de călătorie / Inima îmi bate repede înainte de prezentarea mea.",
+    "ru": "Я в восторге от поездки / Мое сердце бьется быстрее перед моей презентацией.",
+    "sk": "Som nadšený z výletu / Moje srdce bije rýchlo pred mojou prezentáciou.",
+    "es": "Estoy emocionado por el viaje / Mi corazón late rápido antes de mi presentación.",
+    "th": "ฉันตื่นเต้นกับการเดินทาง / หัวใจฉันเต้นเร็ว ก่อนการนำเสนอของฉัน",
+    "tr": "Yolculuk için heyecanlıyım. / Sunumum öncesinde kalbim hızla atıyor.",
+    "uk": "Я в захваті від поїздки. / Моє серце швидко б’ється перед виступом",
+    "vi": "Tôi háo hức về chuyến đi / Tim tôi đập nhanh trước khi tôi trình bày."
+  },
+  "pictureRefs": [
+    "sound/sound_13_wakuwaku.webp",
+    "sound/sound_14_dokidoki.webp"
+  ],
+  "topicId": "sound",
+  "compare": "13",
+  "mode": "explain",
+  "explanation": {
+    "en": "These expressions can overlap in real situations. Compare the example contexts; a still image alone cannot establish a unique answer.",
+    "ko": "실제 상황에서 두 표현의 의미가 겹칠 수 있습니다. 예문 속 맥락을 비교하세요. 정지 그림만으로 유일한 답을 정할 수 없습니다.",
+    "ar": "قد تتداخل هذه التعبيرات في الواقع. قارن سياقات الأمثلة؛ الصورة الثابتة وحدها لا تحدد إجابة وحيدة.",
+    "zh": "这些表达在实际情境中可能重叠。比较例句语境，静态图片无法确定唯一答案。",
+    "cs": "Tyto výrazy se mohou překrývat. Porovnejte kontext příkladů; samotný obrázek neurčuje jedinou odpověď.",
+    "nl": "Deze uitdrukkingen kunnen overlappen. Vergelijk de context van de voorbeelden; een stilstaand beeld geeft geen uniek antwoord.",
+    "fi": "Ilmaukset voivat mennä päällekkäin. Vertaa esimerkkien tilanteita; yksittäinen kuva ei ratkaise ainoaa vastausta.",
+    "fr": "Ces expressions peuvent se recouper. Comparez les contextes des exemples ; une image fixe ne suffit pas à établir une réponse unique.",
+    "he": "הביטויים עשויים לחפוף. השוו את ההקשרים בדוגמאות; תמונה בודדת אינה קובעת תשובה יחידה.",
+    "hi": "इन अभिव्यक्तियों के अर्थ मिल सकते हैं। उदाहरणों के संदर्भ देखें; स्थिर चित्र से एकमात्र उत्तर तय नहीं होता।",
+    "hu": "A kifejezések átfedhetik egymást. Hasonlítsd össze a példák helyzeteit; egy állókép nem ad egyetlen biztos választ.",
+    "id": "Ungkapan ini dapat bertumpang tindih. Bandingkan konteks contoh; gambar diam tidak menentukan satu jawaban.",
+    "it": "Queste espressioni possono sovrapporsi. Confronta i contesti degli esempi; un’immagine fissa non determina una risposta unica.",
+    "ja": "実際の場面では表現が重なることがあります。例文の文脈を比べましょう。静止画だけでは答えを一つに決められません。",
+    "nb": "Uttrykkene kan overlappe. Sammenlign konteksten i eksemplene; et stillbilde gir ikke ett entydig svar.",
+    "pl": "Te wyrażenia mogą się nakładać. Porównaj konteksty przykładów; sam obraz nie wyznacza jednej odpowiedzi.",
+    "pt": "As expressões podem sobrepor-se. Compare os contextos dos exemplos; uma imagem estática não determina uma resposta única.",
+    "ro": "Expresiile se pot suprapune. Compară contextele exemplelor; o imagine statică nu stabilește un singur răspuns.",
+    "ru": "Эти выражения могут пересекаться по смыслу. Сравните контексты примеров; статичная картинка не даёт единственного ответа.",
+    "sk": "Výrazy sa môžu prekrývať. Porovnajte kontext príkladov; samotný obrázok neurčuje jedinú odpoveď.",
+    "es": "Estas expresiones pueden solaparse. Compara los contextos de los ejemplos; una imagen fija no permite determinar una única respuesta.",
+    "th": "สำนวนเหล่านี้อาจมีความหมายทับซ้อนกัน เปรียบเทียบบริบทตัวอย่าง ภาพนิ่งเพียงอย่างเดียวระบุคำตอบเดียวไม่ได้",
+    "tr": "Bu ifadeler örtüşebilir. Örneklerin bağlamlarını karşılaştır; durağan resim tek bir yanıtı belirlemez.",
+    "uk": "Ці вирази можуть перетинатися за значенням. Порівняйте контексти прикладів; статичне зображення не дає єдиної відповіді.",
+    "vi": "Các cách diễn đạt này có thể chồng lấn. So sánh ngữ cảnh ví dụ; ảnh tĩnh không xác định được một đáp án duy nhất."
+  },
+  "scenes": [
+    {
+      "pictureId": "sound/sound_13_wakuwaku.webp",
+      "highlight": [
+        "わくわく"
+      ]
+    },
+    {
+      "pictureId": "sound/sound_14_dokidoki.webp",
+      "highlight": [
+        "どきどき"
+      ]
+    }
+  ]
+}

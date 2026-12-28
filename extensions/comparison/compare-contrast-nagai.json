@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-contrast-nagai",
+  "title": {
+    "en": "A long pencil / A short pencil",
+    "ko": "긴 연필 / 짧은 연필",
+    "ar": "قلم رصاص طويل / قلم رصاص قصير",
+    "zh": "一支长铅笔 / 短铅笔",
+    "cs": "Dlouhá tužka / Krátká tužka",
+    "nl": "Een lang potlood / Een kort potlood",
+    "fi": "Pitkä lyijykynä / Lyhyt lyijykynä",
+    "fr": "Un long crayon / Un crayon court",
+    "he": "עיפרון ארוך. / עיפרון קצר.",
+    "hi": "एक लंबी पेंसिल / एक छोटी पेंसिल",
+    "hu": "Egy hosszú ceruza / Egy rövid ceruza",
+    "id": "Pensil panjang / Pensil pendek",
+    "it": "Una lunga matita / Una matita corta",
+    "ja": "長い鉛筆 / 短い鉛筆",
+    "nb": "En lang blyant / En kort blyant",
+    "pl": "Długi ołówek / Krótki ołówek",
+    "pt": "Um lápis longo / Um lápis curto",
+    "ro": "Un creion lung / Un creion scurt",
+    "ru": "Длинный карандаш / Короткий карандаш",
+    "sk": "Dlhá ceruzka / Krátka ceruzka",
+    "es": "Un lápiz largo / Un lápiz corto",
+    "th": "ดินสอยาว / ดินสอสั้น",
+    "tr": "Uzun bir kalem. / Kısa bir kalem.",
+    "uk": "Довгий олівець / Короткий олівець",
+    "vi": "Một cây bút chì dài. / Một cây bút chì ngắn."
+  },
+  "pictureRefs": [
+    "contrast/contrast_03_nagai.webp",
+    "contrast/contrast_04_mijikai.webp"
+  ],
+  "topicId": "contrast",
+  "compare": "3",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "contrast/contrast_03_nagai.webp",
+      "highlight": [
+        "長い"
+      ]
+    },
+    {
+      "pictureId": "contrast/contrast_04_mijikai.webp",
+      "highlight": [
+        "短い"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-contrast-nagai-practice",
+    "options": [
+      "contrast/contrast_03_nagai.webp",
+      "contrast/contrast_04_mijikai.webp"
+    ],
+    "answerId": "contrast/contrast_03_nagai.webp"
+  }
+}

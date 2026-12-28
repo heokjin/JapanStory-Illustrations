@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-space-mae",
+  "title": {
+    "en": "In front of the box / Behind the box",
+    "ko": "상자 앞 / 상자 뒤",
+    "ar": "أمام الصندوق / خلف الصندوق",
+    "zh": "在盒子前面 / 盒子背后",
+    "cs": "Před krabicí / Za krabicí",
+    "nl": "Voor de doos / Achter de doos",
+    "fi": "Laatikon edessä / Laatikon takana",
+    "fr": "Devant la boîte / Derrière la boîte",
+    "he": "לפני הקופסה / מאחורי הקופסה",
+    "hi": "डिब्बे के सामने / डिब्बे के पीछे",
+    "hu": "A doboz előtt / A doboz mögött",
+    "id": "Di depan kotak / Di belakang kotak",
+    "it": "Davanti alla scatola / Dietro la scatola",
+    "ja": "猫は箱の前にいます / 猫は箱の後ろにいます",
+    "nb": "Foran boksen / Bak boksen",
+    "pl": "Przed pudełkiem / Za pudełkiem",
+    "pt": "Na frente da caixa / Atrás da caixa",
+    "ro": "În fața cutiei / În spatele cutiei",
+    "ru": "Перед коробкой / За коробкой",
+    "sk": "Pred krabicou / Za krabicou",
+    "es": "Delante de la caja / Detrás de la caja",
+    "th": "ตรงหน้ากล่อง / ข้างหลังกล่อง",
+    "tr": "Kutunun önünde. / Kutunun arkasında.",
+    "uk": "Перед коробкою / За коробкою",
+    "vi": "Trước cái hộp. / Đằng sau cái hộp"
+  },
+  "pictureRefs": [
+    "space/space_05_mae.webp",
+    "space/space_06_ushiro.webp"
+  ],
+  "topicId": "space",
+  "compare": "5",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "space/space_05_mae.webp",
+      "highlight": [
+        "前"
+      ]
+    },
+    {
+      "pictureId": "space/space_06_ushiro.webp",
+      "highlight": [
+        "後ろ"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-space-mae-practice",
+    "options": [
+      "space/space_05_mae.webp",
+      "space/space_06_ushiro.webp"
+    ],
+    "answerId": "space/space_05_mae.webp"
+  }
+}

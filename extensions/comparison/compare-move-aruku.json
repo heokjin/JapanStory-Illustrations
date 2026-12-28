@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-move-aruku",
+  "title": {
+    "en": "Walk in the park / Run in the park",
+    "ko": "공원을 걷다 / 공원을 달리다",
+    "ar": "مشي في الحديقة / جري في الحديقة",
+    "zh": "在公园里散步 / 在公园里跑",
+    "cs": "Procházka v parku / Běh v parku",
+    "nl": "Wandelen in het park / Hardlopen in het park",
+    "fi": "Kävely puistossa / Juokse puistossa",
+    "fr": "Promenade dans le parc / Courir dans le parc",
+    "he": "הליכה בפארק / לרוץ בפארק.",
+    "hi": "पार्क में टहलना / पार्क में दौड़ना",
+    "hu": "Séta a parkban / Fuss a parkban",
+    "id": "Jalan-jalan di taman / Lari di taman",
+    "it": "Passeggiata nel parco / Correre nel parco",
+    "ja": "公園を歩く / 公園を走る",
+    "nb": "Tur i parken / Løp i parken",
+    "pl": "Spacer w parku / Bieganie w parku",
+    "pt": "Caminhe no parque / Correr no parque",
+    "ro": "Plimbare în parc / Alergare în parc",
+    "ru": "Прогулка в парке / Бег в парке",
+    "sk": "Prechádzka v parku / Beh v parku",
+    "es": "Paseo en el parque / Correr en el parque",
+    "th": "เดินเล่นในสวน / วิ่งในสวน",
+    "tr": "Parkta yürü. / Parkta koş.",
+    "uk": "Прогулянка в парку / Бігати в парку",
+    "vi": "Đi dạo trong công viên / Chạy trong công viên"
+  },
+  "pictureRefs": [
+    "move/move_05_aruku.webp",
+    "move/move_06_hashiru.webp"
+  ],
+  "topicId": "move",
+  "compare": "5",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "move/move_05_aruku.webp",
+      "highlight": [
+        "歩く"
+      ]
+    },
+    {
+      "pictureId": "move/move_06_hashiru.webp",
+      "highlight": [
+        "走る"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-move-aruku-practice",
+    "options": [
+      "move/move_05_aruku.webp",
+      "move/move_06_hashiru.webp"
+    ],
+    "answerId": "move/move_05_aruku.webp"
+  }
+}

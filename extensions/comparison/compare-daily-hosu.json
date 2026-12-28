@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-daily-hosu",
+  "title": {
+    "en": "Hang out the laundry / Fold a shirt",
+    "ko": "빨래를 널다 / 셔츠를 개다",
+    "ar": "أنشر الغسيل ليجف / طي قميص",
+    "zh": "晾晒洗好的衣服 / 折叠一件衬衫",
+    "cs": "Vyprané oblečení pověste k sušení. / Složit košili",
+    "nl": "Hang de gewassen kleding op om te drogen. / Een shirt vouwen",
+    "fi": "Ripusta pestyt vaatteet kuivumaan. / Taita paita",
+    "fr": "Accrochez les vêtements lavés pour les faire sécher. / Plier une chemise",
+    "he": "לתלות את הכביסה לייבוש / קיפול חולצה",
+    "hi": "धुले कपड़े सूखने के लिए टाँगना / एक शर्ट को मोड़ें",
+    "hu": "A kimosott ruhákat akaszd fel száradni. / Összehajtani egy inget",
+    "id": "Menjemur pakaian yang sudah dicuci / Lipat baju",
+    "it": "Appendi i vestiti lavati ad asciugare. / Piegare una camicia",
+    "ja": "洗濯物を干す / シャツを畳む",
+    "nb": "Heng opp de vasket klærne til tørk. / Brett en skjorte",
+    "pl": "Powiesić umyte ubrania do wyschnięcia. / Złóż koszulę",
+    "pt": "Estender a roupa lavada para secar / Dobrar uma camisa",
+    "ro": "Întinde rufele spălate la uscat / Îndoiți o cămașă",
+    "ru": "Повесите вымытую одежду, чтобы она высохла. / Сложить рубашку",
+    "sk": "Prané oblečenie zaveste na sušenie. / Poskladať košeľu",
+    "es": "Cuelga la ropa lavada para que se seque. / Doblar una camisa",
+    "th": "แขวนเสื้อผ้าที่ซักแล้วให้แห้ง / พับเสื้อ",
+    "tr": "Yıkanmış kıyafetleri kurumaya as. / Gömleği katla.",
+    "uk": "Повісити випрану білизну на сушіння. / Скласти сорочку",
+    "vi": "Phơi quần áo đã giặt / Gấp áo sơ mi"
+  },
+  "pictureRefs": [
+    "daily/daily_14_hosu.webp",
+    "daily/daily_15_tatamu.webp"
+  ],
+  "topicId": "daily",
+  "compare": "14",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "daily/daily_14_hosu.webp",
+      "highlight": [
+        "干す"
+      ]
+    },
+    {
+      "pictureId": "daily/daily_15_tatamu.webp",
+      "highlight": [
+        "畳む"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-daily-hosu-practice",
+    "options": [
+      "daily/daily_14_hosu.webp",
+      "daily/daily_15_tatamu.webp"
+    ],
+    "answerId": "daily/daily_14_hosu.webp"
+  }
+}

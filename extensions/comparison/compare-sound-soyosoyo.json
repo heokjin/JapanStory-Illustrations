@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-sound-soyosoyo",
+  "title": {
+    "en": "A breeze blows gently / The wind howls",
+    "ko": "바람이 산들산들 불다 / 바람이 휭휭 세차게 불다",
+    "ar": "الرياح تهب بلطف / تعصف الرياح بقوة",
+    "zh": "一阵微风轻轻吹过 / 狂风呼呼地吹",
+    "cs": "Vánek fouká jemně / Silný vítr fouká s burácejícím zvukem.",
+    "nl": "Een briesje waait zachtjes / Een sterke wind waait met een brullend geluid.",
+    "fi": "Tuuli puhaltaa lempeästi / Voimakas tuuli puhaltaa pauhulla.",
+    "fr": "Une brise souffle doucement / Le vent souffle fort en hurlant",
+    "he": "רוח נושבת בעדינות / רוח חזקה נושבת בשריקה",
+    "hi": "एक हवा धीरे से बह रही है / एक तेज आवाज़ के साथ एक तेज हवा चलती है।",
+    "hu": "Egy szellő gyengéden fúj / Egy erős szél fúj, egy ordító hang.",
+    "id": "Angin sepoi-sepoi bertiup lembut / Angin yang kencang bertiup dengan suara yang menggelegar.",
+    "it": "Una brezza soffia dolcemente / Il vento forte soffia ululando",
+    "ja": "風がそよそよ吹いています / 風がびゅうびゅう吹いています",
+    "nb": "En bris blåser lett / En sterk vind blåser med en brølende lyd.",
+    "pl": "Bryza wieje delikatnie / Silny wiatr wieje z ryczącym dźwiękiem.",
+    "pt": "Uma brisa sopra suavemente / Um vento forte sopra com um som rugindo.",
+    "ro": "O briza sufla usor / Un vânt puternic suflă cu un sunet răcnit.",
+    "ru": "Нежно дует ветер, / Сильный ветер дует с ревущим звуком.",
+    "sk": "Vánok fúka jemne / Silný vietor fúka s búrlivým zvukom.",
+    "es": "Una brisa sopla suavemente / Un fuerte viento sopla con un sonido rugiente.",
+    "th": "ลมพัดสบายๆ / ลมแรงพัดเสียงหวีดหวิว",
+    "tr": "Hafif bir esinti esiyor / Güçlü bir rüzgar gürültülü bir ses çıkarır.",
+    "uk": "Вітерець дме м'яко. / Сильний вітер шумить",
+    "vi": "Gió thổi nhẹ nhàng / Gió mạnh thổi ù ù"
+  },
+  "pictureRefs": [
+    "sound/sound_03_soyosoyo.webp",
+    "sound/sound_04_byuubyuu.webp"
+  ],
+  "topicId": "sound",
+  "compare": "3",
+  "mode": "listen",
+  "explanation": {
+    "en": "そよそよ is a gentle breeze; びゅうびゅう is a strong howling wind. The hanging cloth shows the difference.",
+    "ko": "そよそよ는 산들바람, びゅうびゅう는 세찬 바람입니다. 걸려 있는 천의 움직임에서 차이가 드러납니다.",
+    "ar": "そよそよ نسيم لطيف وびゅうびゅう رياح قوية عاصفة. يوضح القماش المعلق الفرق.",
+    "zh": "そよそよ是微风，びゅうびゅう是呼啸的强风。悬挂的布显示了区别。",
+    "cs": "そよそよ je mírný vánek, びゅうびゅう silný vítr. Rozdíl ukazuje zavěšená látka.",
+    "nl": "そよそよ is een zacht briesje, びゅうびゅう een harde huilende wind. De hangende doek toont het verschil.",
+    "fi": "そよそよ on lempeä tuuli, びゅうびゅう voimakas viheltävä tuuli. Riippuva kangas näyttää eron.",
+    "fr": "そよそよ décrit une brise légère, びゅうびゅう un vent violent. Le tissu suspendu montre la différence.",
+    "he": "そよそよ הוא משב קל, びゅうびゅう רוח חזקה ושורקת. הבד התלוי ממחיש את ההבדל.",
+    "hi": "そよそよ हल्की हवा है, びゅうびゅう तेज़ सनसनाती हवा। लटका कपड़ा अंतर दिखाता है।",
+    "hu": "そよそよ enyhe szellő, びゅうびゅう erős süvítő szél. A függő vászon mutatja a különbséget.",
+    "id": "そよそよ adalah angin sepoi-sepoi, びゅうびゅう angin kencang yang menderu. Kain yang tergantung menunjukkan perbedaannya.",
+    "it": "そよそよ è una brezza leggera, びゅうびゅう un vento forte e sibilante. Il telo appeso mostra la differenza.",
+    "ja": "そよそよは穏やかなそよ風、びゅうびゅうは強く吹く風です。干した布の動きに違いが表れています。",
+    "nb": "そよそよ er en mild bris, びゅうびゅう en sterk ulende vind. Det hengende stoffet viser forskjellen.",
+    "pl": "そよそよ to łagodny powiew, びゅうびゅう silny wyjący wiatr. Wisząca tkanina pokazuje różnicę.",
+    "pt": "そよそよ é uma brisa suave, びゅうびゅう é vento forte e uivante. O pano pendurado mostra a diferença.",
+    "ro": "そよそよ este o adiere ușoară, びゅうびゅう un vânt puternic șuierător. Pânza agățată arată diferența.",
+    "ru": "そよそよ — лёгкий ветерок, びゅうびゅう — сильный свистящий ветер. Разницу показывает висящая ткань.",
+    "sk": "そよそよ je jemný vánok, びゅうびゅう silný svištiaci vietor. Rozdiel ukazuje zavesená látka.",
+    "es": "そよそよ es una brisa suave, びゅうびゅう un viento fuerte y silbante. La tela colgada muestra la diferencia.",
+    "th": "そよそよ คือลมพัดอ่อน ๆ ส่วน びゅうびゅう คือลมแรงที่หวีดหวิว ผ้าที่แขวนอยู่แสดงความแตกต่าง",
+    "tr": "そよそよ hafif esinti, びゅうびゅう uğuldayan sert rüzgârdır. Asılı kumaş farkı gösterir.",
+    "uk": "そよそよ — легкий вітерець, びゅうびゅう — сильний вітрисько зі свистом. Різницю показує тканина.",
+    "vi": "そよそよ là gió nhẹ, びゅうびゅう là gió mạnh rít lên. Tấm vải treo cho thấy sự khác biệt."
+  },
+  "scenes": [
+    {
+      "pictureId": "sound/sound_03_soyosoyo.webp",
+      "highlight": [
+        "そよそよ"
+      ]
+    },
+    {
+      "pictureId": "sound/sound_04_byuubyuu.webp",
+      "highlight": [
+        "びゅうびゅう"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-sound-soyosoyo-practice",
+    "options": [
+      "sound/sound_03_soyosoyo.webp",
+      "sound/sound_04_byuubyuu.webp"
+    ],
+    "answerId": "sound/sound_03_soyosoyo.webp"
+  }
+}

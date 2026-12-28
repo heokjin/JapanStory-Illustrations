@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-contrast-ookii",
+  "title": {
+    "en": "A large bag / A small bag",
+    "ko": "큰 가방 / 작은 가방",
+    "ar": "حقيبة كبيرة / حقيبة صغيرة",
+    "zh": "大包 / 小包",
+    "cs": "Velká taška / Malá taška",
+    "nl": "Een grote tas / Een kleine tas",
+    "fi": "Suuri laukku / Pieni laukku",
+    "fr": "Un grand sac / Un petit sac",
+    "he": "תיק גדול. / תיק קטן.",
+    "hi": "एक बड़ा बैग / एक छोटा सा बैग",
+    "hu": "Egy nagy táska / Egy kis táska",
+    "id": "Tas besar. / Tas kecil.",
+    "it": "Una grande borsa / Una piccola borsa",
+    "ja": "大きいかばん / 小さいかばん",
+    "nb": "En stor veske / En liten veske",
+    "pl": "Duża torba / Mała torba",
+    "pt": "Um saco grande / Um saco pequeno",
+    "ro": "O geantă mare / O geantă mică",
+    "ru": "Большая сумка / Небольшая сумка",
+    "sk": "Veľká taška / Malá taška",
+    "es": "Una bolsa grande / Una pequeña bolsa",
+    "th": "กระเป๋าใหญ่ / กระเป๋าใบเล็ก",
+    "tr": "Büyük bir çanta. / Küçük bir çanta.",
+    "uk": "Велика сумка. / Невелика сумка.",
+    "vi": "Một cái túi lớn. / Túi nhỏ."
+  },
+  "pictureRefs": [
+    "contrast/contrast_01_ookii.webp",
+    "contrast/contrast_02_chiisai.webp"
+  ],
+  "topicId": "contrast",
+  "compare": "1",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "contrast/contrast_01_ookii.webp",
+      "highlight": [
+        "大きい"
+      ]
+    },
+    {
+      "pictureId": "contrast/contrast_02_chiisai.webp",
+      "highlight": [
+        "小さい"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-contrast-ookii-practice",
+    "options": [
+      "contrast/contrast_01_ookii.webp",
+      "contrast/contrast_02_chiisai.webp"
+    ],
+    "answerId": "contrast/contrast_01_ookii.webp"
+  }
+}

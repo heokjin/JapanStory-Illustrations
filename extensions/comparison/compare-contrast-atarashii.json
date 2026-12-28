@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-contrast-atarashii",
+  "title": {
+    "en": "New shoes / Old shoes",
+    "ko": "새 신발 / 낡은 신발",
+    "ar": "أحذية جديدة / أحذية قديمة",
+    "zh": "新鞋 / 旧鞋",
+    "cs": "Nové boty / Staré boty",
+    "nl": "Nieuwe schoenen / De oude schoenen",
+    "fi": "Uudet kengät / Vanhat kengät",
+    "fr": "De nouvelles chaussures / De vieilles chaussures",
+    "he": "נעליים חדשות. / נעליים ישנות.",
+    "hi": "नए जूते / पुराने जूते",
+    "hu": "Új cipő / Régi cipők",
+    "id": "Sepatu baru / Sepatu lama",
+    "it": "Le scarpe nuove / Le vecchie scarpe",
+    "ja": "新しい靴 / 古い靴",
+    "nb": "Nye sko / Gamle sko.",
+    "pl": "Nowe buty / Stare buty",
+    "pt": "Sapatos novos / Sapatos velhos",
+    "ro": "Pantofi noi / Pantofi vechi",
+    "ru": "Новая обувь / Старая обувь",
+    "sk": "Nové topánky / Staré topánky",
+    "es": "Los zapatos nuevos / Los zapatos viejos",
+    "th": "รองเท้าใหม่ / รองเท้าเก่า",
+    "tr": "Yeni ayakkabı. / Eski ayakkabı.",
+    "uk": "Нові туфлі / Старі туфлі.",
+    "vi": "Giày mới. / Giày cũ."
+  },
+  "pictureRefs": [
+    "contrast/contrast_07_atarashii.webp",
+    "contrast/contrast_08_furui.webp"
+  ],
+  "topicId": "contrast",
+  "compare": "7",
+  "mode": "listen",
+  "explanation": {
+    "en": "Compare the visible actions or features in these scenes.",
+    "ko": "두 장면의 눈에 보이는 행동이나 특징을 비교하세요.",
+    "ar": "قارن الأفعال أو الصفات الظاهرة في المشاهد.",
+    "zh": "比较场景中可见的动作或特征。",
+    "cs": "Porovnejte viditelné děje nebo vlastnosti scén.",
+    "nl": "Vergelijk de zichtbare handelingen of kenmerken.",
+    "fi": "Vertaa kuvissa näkyviä toimintoja tai piirteitä.",
+    "fr": "Comparez les actions ou les caractéristiques visibles.",
+    "he": "השוו את הפעולות או המאפיינים הנראים בתמונות.",
+    "hi": "दृश्यों में दिख रही क्रियाओं या विशेषताओं की तुलना करें।",
+    "hu": "Hasonlítsd össze a látható cselekvéseket vagy jellemzőket.",
+    "id": "Bandingkan tindakan atau ciri yang terlihat.",
+    "it": "Confronta le azioni o le caratteristiche visibili.",
+    "ja": "場面に見える動作や特徴を比べましょう。",
+    "nb": "Sammenlign synlige handlinger eller trekk.",
+    "pl": "Porównaj widoczne czynności lub cechy scen.",
+    "pt": "Compare as ações ou características visíveis.",
+    "ro": "Compară acțiunile sau trăsăturile vizibile.",
+    "ru": "Сравните видимые действия или признаки.",
+    "sk": "Porovnajte viditeľné deje alebo vlastnosti.",
+    "es": "Compara las acciones o características visibles.",
+    "th": "เปรียบเทียบการกระทำหรือลักษณะที่เห็นในภาพ",
+    "tr": "Görünen eylemleri veya özellikleri karşılaştır.",
+    "uk": "Порівняйте видимі дії або ознаки.",
+    "vi": "So sánh hành động hoặc đặc điểm nhìn thấy."
+  },
+  "scenes": [
+    {
+      "pictureId": "contrast/contrast_07_atarashii.webp",
+      "highlight": [
+        "新しい"
+      ]
+    },
+    {
+      "pictureId": "contrast/contrast_08_furui.webp",
+      "highlight": [
+        "古い"
+      ]
+    }
+  ],
+  "question": {
+    "id": "compare-contrast-atarashii-practice",
+    "options": [
+      "contrast/contrast_07_atarashii.webp",
+      "contrast/contrast_08_furui.webp"
+    ],
+    "answerId": "contrast/contrast_07_atarashii.webp"
+  }
+}
