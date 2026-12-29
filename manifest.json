@@ -405,27 +405,6 @@
       "schema": 1,
       "minReader": 1,
       "path": "extensions/grammar/grammar-sound.json"
-    },
-    {
-      "id": "story-morning",
-      "type": "stories",
-      "schema": 1,
-      "minReader": 1,
-      "path": "extensions/stories/story-morning.json"
-    },
-    {
-      "id": "story-train",
-      "type": "stories",
-      "schema": 1,
-      "minReader": 1,
-      "path": "extensions/stories/story-train.json"
-    },
-    {
-      "id": "story-friend",
-      "type": "stories",
-      "schema": 1,
-      "minReader": 1,
-      "path": "extensions/stories/story-friend.json"
     }
   ]
 }

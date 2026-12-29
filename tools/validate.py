@@ -12,7 +12,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = "en ko ar zh cs nl fi fr he hi hu id it ja nb pl pt ro ru sk es th tr uk vi".split()
 BASE = dict(move=16, daily=16, give=12, change=20, contrast=16, space=12, sound=20)
-KINDS = {"review", "comparison", "grammar", "stories"}
+KINDS = {"review", "comparison", "grammar"}
 errors = []
 
 
@@ -110,9 +110,6 @@ def main():
     comparison_counts = {}
     bundled_comparisons = {}
     bundled_grammars = {}
-    bundled_stories = {}
-    scene_ids = set()
-    story_count = 0
     grammar_counts = {}
     grammar_refs = set()
     grammar_rules = {}
@@ -297,46 +294,7 @@ def main():
                 check(actual_refs == set(refs), path, "grammar reference mismatch")
                 if actual_refs and all(r.split("/")[0] in ("move", "daily") for r in actual_refs):
                     bundled_grammars[identifier] = {"type": kind, "path": path, "payload": payload}
-            if kind == "stories":
-                story_count += 1
-                def story_translation(value, location):
-                    translations(value, location)
-                    if isinstance(value, dict):
-                        check(all(value.get(lang) != value.get("en") for lang in LANGUAGES if lang != "en"),
-                              location, "English copied into story translation")
-                story_translation(payload.get("title"), f"{path}/title")
-                story_translation(payload.get("introduction"), f"{path}/introduction")
-                scenes = payload.get("scenes", [])
-                if not check(isinstance(scenes, list) and 4 <= len(scenes) <= 6
-                             and all(isinstance(scene, dict) for scene in scenes), path, "invalid story scenes"):
-                    continue
-                actual = [scene.get("pictureId") for scene in scenes]
-                check(len(set(actual)) == len(actual) and set(actual) == set(refs), path, "story reference mismatch")
-                local_ids = set()
-                for scene in scenes:
-                    sid = scene.get("id")
-                    check(isinstance(sid, str) and bool(re.fullmatch(r"[a-z][a-z0-9_-]{0,95}", sid))
-                          and sid not in scene_ids, path, "invalid/duplicate scene ID")
-                    scene_ids.add(sid)
-                    local_ids.add(sid)
-                    check(text(scene.get("sentence")) and text(scene.get("reading")), path, "missing narration")
-                    story_translation(scene.get("meaning"), f"{path}/{sid}/meaning")
-                questions = payload.get("questions", [])
-                if not check(isinstance(questions, list) and len(questions) >= 2
-                             and all(isinstance(q, dict) for q in questions), path, "missing comprehension questions"):
-                    continue
-                for question in questions:
-                    check(text(question.get("prompt")) and question.get("answerId") in local_ids,
-                          path, "invalid comprehension answer")
-                    story_translation(question.get("evidence"), f"{path}/{question.get('id')}/evidence")
-                for qid in [payload.get("orderQuestionId")] + [q.get("id") for q in questions]:
-                    check(isinstance(qid, str) and bool(re.fullmatch(r"[a-z][a-z0-9_-]{0,95}", qid))
-                          and qid != "base" and qid not in question_ids, path, "invalid/duplicate story question ID")
-                    question_ids.add(qid)
-                if all(ref.split("/")[0] in ("move", "daily") for ref in actual):
-                    bundled_stories[identifier] = {"type": kind, "path": path, "payload": payload}
     if args.baseline:
-        check(story_count == 3 and len(bundled_stories) == 2, "baseline", "story coverage differs")
         check(grammar_refs == ids, "baseline", "grammar coverage differs")
         expected_groups = {(key.split("/")[0], str(row["compare"])) for key, row in pictures.items() if row.get("compare")}
         check(comparison_groups == expected_groups and len(comparison_groups) == 48, "baseline", "comparison coverage differs")
@@ -351,11 +309,6 @@ def main():
     if not args.sync_bundled:
         check(grammar_copy.is_file() and grammar_copy.read_text(encoding="utf-8") == grammar_data,
               grammar_copy, "bundled grammar copy differs")
-    story_copy = illustrations / "stories.json"
-    story_data = json.dumps(bundled_stories, ensure_ascii=False, indent=2) + "\n"
-    if not args.sync_bundled:
-        check(story_copy.is_file() and story_copy.read_text(encoding="utf-8") == story_data,
-              story_copy, "bundled story copy differs")
     if errors:
         print("\n".join(errors))
         return 1
@@ -364,10 +317,8 @@ def main():
             shutil.copyfile(ROOT / f"bundled/{topic}.json", illustrations / f"{topic}.json")
         bundled_comparison_copy.write_text(expected_copy, encoding="utf-8")
         grammar_copy.write_text(grammar_data, encoding="utf-8")
-        story_copy.write_text(story_data, encoding="utf-8")
     print(f"OK: {counts}; {sum(counts.values())} pictures, {sum(free_counts.values())} free; {len(LANGUAGES)} languages")
     print(f"Comparison groups by (mode, free): {comparison_counts}")
-    print(f"Stories: {story_count}; {len(bundled_stories)} bundled; {len(scene_ids)} scenes")
     print(f"Grammar questions: {grammar_counts}; {len(grammar_refs)} pictures")
     return 0
 

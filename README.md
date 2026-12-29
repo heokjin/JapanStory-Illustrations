@@ -49,10 +49,10 @@ Git에는 이 두 주제의 WebP를 추가하지 않습니다.
 - `contentId`: 고정값 `japan-story-pictures`.
 - `minReader`: 필요한 콘텐츠 리더 버전(현재 1, 앱 버전 코드와 별개).
 - `bundled`: 두 내장 주제 ID와 고정 JSON 경로의 매핑.
-- `extensions`: 확장 파일 목록. 빈 배열도 유효하며 현재 복습 힌트 2개, 비교 그룹 48개, 그림 문법 주제 7개, 그림 이야기 3편을 선언합니다.
+- `extensions`: 확장 파일 목록. 빈 배열도 유효하며 현재 복습 힌트 2개, 비교 그룹 48개, 그림 문법 주제 7개를 선언합니다.
 
 확장 디렉터리는 `extensions/review/`, `extensions/comparison/`,
-`extensions/grammar/`, `extensions/stories/`입니다. 현재 복습 힌트, 비교 그룹, 그림 문법과 그림 이야기를 등록하며,
+`extensions/grammar/`입니다. 현재 복습 힌트, 비교 그룹, 그림 문법을 등록하며,
 확장 항목을 추가할 때 매니페스트에 다음 형식으로 선언합니다.
 
 ```json
@@ -62,11 +62,11 @@ Git에는 이 두 주제의 WebP를 추가하지 않습니다.
 선언 파일의 공통 필드는 `schema: 1`, 동일한 `id`, 25개 언어의 `title`,
 그리고 `pictureRefs`(예: `["move/move_01_hairu.webp"]`)입니다.
 확장 ID는 영문 소문자로 시작하는 소문자, 숫자, 하이픈, 밑줄 최대 96자이며
-전체 확장 목록에서 유일해야 합니다. 문제와 이야기의 영구 ID와 각 유형의
+전체 확장 목록에서 유일해야 합니다. 문제의 영구 ID와 각 유형의
 구체적인 데이터 및 실행 로직은 해당 기능을 구현하는 단계에서 정의합니다.
 제목·번역·배열 순서·파일 해시 변경으로 ID를 바꾸지 마세요.
-정답·선택지·해설·이야기가 참조하는 모든 그림 ID를 pictureRefs에 포함해야 하며,
-앱에서 해당 참조 전체에 현재 구매 권한을 확인합니다. 각 기능 리더는 실제 정답·선택지·해설·이야기 필드의 참조 집합이 선언과 일치하는지 추가로 검증해야 합니다.
+정답·선택지·해설이 참조하는 모든 그림 ID를 pictureRefs에 포함해야 하며,
+앱에서 해당 참조 전체에 현재 구매 권한을 확인합니다. 각 기능 리더는 실제 정답·선택지·해설 필드의 참조 집합이 선언과 일치하는지 추가로 검증해야 합니다.
 지원하지 않는 종류와 버전의 확장 항목은 앱이 건너뜁니다.
 최상위 `extensions/lessons.json` 및 `bundled/lessons.json`은 만들지 마세요.
 
@@ -170,38 +170,4 @@ python3 tools/validate.py --app ../StudioJa --sync-bundled
 공통 규칙의 일치, 실제 보기/조각을 통한 허용 답안 구성, 번역 존재와 영어 복제 여부를 확인한다.
 일본어 의미·자연스러움과 현지 언어 표현은 별도의 언어 검수 대상이다.
 
-### 연속 그림 이야기 확장 (reader 1)
-
-현재 `extensions/stories/story-morning.json`, `story-train.json`,
-`story-friend.json`을 등록합니다. 각 편은 기존 WebP 4장을 사용합니다.
-아침 준비와 전철 이야기는 내장 무료 그림만 사용하며 친구 이야기는 전체
-참조가 현재 이용권으로 열리고 파일이 준비된 경우 이용할 수 있습니다.
-
-- 공통 `id`, `schema`, `title`, `pictureRefs` 외에 `introduction`(25개 언어의
-  줄거리), `scenes`, `orderQuestionId`, `questions`을 사용합니다.
-- `scenes` 배열은 이야기 순서입니다. 각 객체의 영구 `id`, 기존 `pictureId`,
-  이야기 전용 일본어 `sentence`, `reading`, 25개 언어의 `meaning`을 등록합니다.
-  `pictureRefs`는 장면의 그림 집합과 일치해야 합니다. 기본 lessons 원문은 유지합니다.
-- `questions`에는 최소 두 개의 영구 `id`, 일본어 `prompt`, 정답 장면 `answerId`,
-  근거 문장의 25개 언어 `evidence`를 둡니다. 모든 장면이 보기 후보입니다.
-  순서 문제는 명시된 시간 연결 표현을 근거로 scenes 배열과 비교합니다.
-- 예를 들어 `story-morning`의 장면 `story-morning-okiru`는
-  `daily/daily_01_okiru.webp`를 참조합니다. `story-morning-after-waking`의
-  정답은 `story-morning-migaku`입니다. 텍스트 수정이나 순서 변경에도 ID를 유지합니다.
-- 현지화와 실제 장면 연결, 일본어 문체, 의미상 유일한 정답은 작성자와 언어 검수자가 확인합니다.
-
-관리자는 원본 JSON과 매니페스트를 함께 수정하고 다음 명령을 실행합니다.
-
-```sh
-python3 tools/validate.py --app ../StudioJa --sync-bundled
-python3 tools/validate.py --app ../StudioJa --baseline
-```
-
-내장 그림만 참조하는 이야기의 사본은 앱의 `illustrations/stories.json`에 동기화됩니다.
-신규 콘텐츠를 추가하는 경우 기준 수량 검사 대신 일반 검사를 사용합니다.
-공개 전에는 앱의 로컬 Git 응답 통합 테스트부터 통과시키고, 구형 앱이 읽는
-최상위 주제 lessons.json의 schema 1과 파일 경로를 유지합니다. 이후 검증한
-콘텐츠 전체와 manifest를 동일한 커밋으로 공개하고 해당 내장 사본을 포함한 앱을
-준비합니다. 실패 시 새 콘텐츠를 제거하는 임의 변경 대신 직전 정상 커밋의
-manifest 및 해당 payload를 함께 복원하여 새 정상 커밋으로 공개합니다.
-앱은 검증되지 않은 갱신을 적용하지 않으며 기존 이미지 blob과 개인 영구 ID 기록을 재사용합니다.
+확장 파일과 manifest를 같은 커밋에 공개합니다. 복구할 때는 직전 정상 커밋의 선언과 파일을 함께 복원하고 일반 검증을 다시 실행합니다.
