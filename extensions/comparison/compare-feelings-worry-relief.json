@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-feelings-worry-relief",
+  "topicId": "feelings",
+  "compare": "worry-relief",
+  "title": {
+    "en": "Worry and relief",
+    "ko": "걱정과 안심",
+    "ar": "القلق والارتياح",
+    "zh": "担心与安心",
+    "cs": "Obavy a úleva",
+    "nl": "Zorgen en opluchting",
+    "fi": "Huoli ja helpotus",
+    "fr": "Inquiétude et soulagement",
+    "he": "דאגה והקלה",
+    "hi": "चिंता और राहत",
+    "hu": "Aggodalom és megkönnyebbülés",
+    "id": "Kekhawatiran dan kelegaan",
+    "it": "Preoccupazione e sollievo",
+    "ja": "心配・安心する",
+    "nb": "Bekymring og lettelse",
+    "pl": "Niepokój i ulga",
+    "pt": "Preocupação e alívio",
+    "ro": "Îngrijorare și ușurare",
+    "ru": "Тревога и облегчение",
+    "sk": "Obavy a úľava",
+    "es": "Preocupación y alivio",
+    "th": "ความกังวลและความโล่งใจ",
+    "tr": "Kaygı ve rahatlama",
+    "uk": "Тривога й полегшення",
+    "vi": "Lo lắng và nhẹ nhõm"
+  },
+  "pictureRefs": [
+    "feelings/feelings_03_shinpai.webp",
+    "feelings/feelings_04_anshin.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "feelings/feelings_03_shinpai.webp",
+      "highlight": [
+        "心配だ"
+      ]
+    },
+    {
+      "pictureId": "feelings/feelings_04_anshin.webp",
+      "highlight": [
+        "安心する"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The empty cat bed suggests worry; finding the cat brings relief.",
+    "ko": "빈 고양이 방석은 걱정을, 고양이를 찾은 모습은 안심을 뒷받침한다.",
+    "ar": "سرير القط الفارغ يوحي بالقلق، والعثور على القط يجلب الارتياح.",
+    "zh": "空猫窝暗示担心，找到猫后便安心。",
+    "cs": "Prázdný kočičí pelíšek naznačuje obavy, nalezení kočky přináší úlevu.",
+    "nl": "Het lege kattenmandje wijst op zorgen; de kat terugvinden geeft opluchting.",
+    "fi": "Tyhjä kissanpeti viittaa huoleen, kissan löytyminen tuo helpotuksen.",
+    "fr": "Le panier vide évoque l'inquiétude; retrouver le chat apporte du soulagement.",
+    "he": "מיטת החתול הריקה מרמזת על דאגה, ומציאת החתול מביאה הקלה.",
+    "hi": "बिल्ली का खाली बिस्तर चिंता का संकेत है; बिल्ली मिलने से राहत मिलती है।",
+    "hu": "Az üres macskafekhely aggodalmat jelez; a macska megtalálása megkönnyebbülést hoz.",
+    "id": "Alas tidur kucing yang kosong mengisyaratkan kekhawatiran; menemukan kucing membawa kelegaan.",
+    "it": "La cuccia vuota suggerisce preoccupazione; ritrovare il gatto porta sollievo.",
+    "ja": "空の猫用ベッドは心配を、猫を見つけた様子は安心を示唆します。",
+    "nb": "Den tomme kattesengen antyder bekymring; å finne katten gir lettelse.",
+    "pl": "Puste legowisko kota sugeruje niepokój; znalezienie kota przynosi ulgę.",
+    "pt": "A cama vazia do gato sugere preocupação; encontrar o gato traz alívio.",
+    "ro": "Culcușul gol al pisicii sugerează îngrijorare; găsirea pisicii aduce ușurare.",
+    "ru": "Пустая лежанка кошки намекает на тревогу; когда кошка найдена, наступает облегчение.",
+    "sk": "Prázdny mačací pelech naznačuje obavy, nájdenie mačky prináša úľavu.",
+    "es": "La cama vacía del gato sugiere preocupación; encontrar al gato trae alivio.",
+    "th": "เบาะแมวที่ว่างเปล่าสื่อถึงความกังวล การพบแมวทำให้โล่งใจ",
+    "tr": "Boş kedi yatağı kaygıyı düşündürür; kediyi bulmak rahatlama getirir.",
+    "uk": "Порожнє котяче ліжечко натякає на тривогу; знайдений кіт приносить полегшення.",
+    "vi": "Ổ mèo trống gợi sự lo lắng; tìm được mèo mang lại cảm giác nhẹ nhõm."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "feelings-worry-relief-identify",
+    "options": [
+      "feelings/feelings_03_shinpai.webp",
+      "feelings/feelings_04_anshin.webp"
+    ],
+    "answerId": "feelings/feelings_04_anshin.webp"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-weather-sky-state",
+  "topicId": "weather",
+  "compare": "sky-state",
+  "title": {
+    "en": "It's sunny today / It's cloudy today",
+    "ko": "오늘은 맑다 / 오늘은 흐리다",
+    "ar": "الجو مشمس اليوم / الجو غائم اليوم",
+    "zh": "今天是晴天 / 今天是阴天",
+    "cs": "Dnes je slunečno / Dnes je zataženo",
+    "nl": "Vandaag is het zonnig / Vandaag is het bewolkt",
+    "fi": "Tänään on aurinkoista / Tänään on pilvistä",
+    "fr": "Il fait beau aujourd'hui / Le ciel est couvert aujourd'hui",
+    "he": "היום שמשי / היום מעונן",
+    "hi": "आज धूप है / आज बादल छाए हैं",
+    "hu": "Ma napos az idő / Ma borult az ég",
+    "id": "Hari ini cerah / Hari ini berawan",
+    "it": "Oggi c'è il sole / Oggi è nuvoloso",
+    "ja": "今日は晴れだ / 今日は曇りだ",
+    "nb": "Det er sol i dag / Det er overskyet i dag",
+    "pl": "Dzisiaj jest słonecznie / Dzisiaj jest pochmurno",
+    "pt": "Hoje está sol / Hoje está nublado",
+    "ro": "Astăzi e soare / Astăzi e înnorat",
+    "ru": "Сегодня солнечно / Сегодня облачно",
+    "sk": "Dnes je slnečno / Dnes je zamračené",
+    "es": "Hoy hace sol / Hoy está nublado",
+    "th": "วันนี้แดดออก / วันนี้มีเมฆมาก",
+    "tr": "Bugün hava güneşli / Bugün hava bulutlu",
+    "uk": "Сьогодні сонячно / Сьогодні хмарно",
+    "vi": "Hôm nay trời nắng / Hôm nay trời nhiều mây"
+  },
+  "pictureRefs": [
+    "weather/weather_01_hare.webp",
+    "weather/weather_02_kumori.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "weather/weather_01_hare.webp",
+      "highlight": [
+        "晴れ"
+      ]
+    },
+    {
+      "pictureId": "weather/weather_02_kumori.webp",
+      "highlight": [
+        "曇り"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Blue sky and distinct shadows indicate 晴れ; a dry road under gray clouds indicates 曇り.",
+    "ko": "파란 하늘과 뚜렷한 그림자는 晴れ, 회색 구름과 마른 길은 曇り의 단서다.",
+    "ar": "السماء الزرقاء والظلال الواضحة تدلان على «晴れ»، والسحب الرمادية والطريق الجاف يدلان على «曇り».",
+    "zh": "蓝天和清晰的影子表示晴れ，灰云和干燥的路面表示曇り。",
+    "cs": "Modrá obloha a ostré stíny ukazují 晴れ; šedé mraky a suchá cesta ukazují 曇り.",
+    "nl": "Een blauwe hemel en duidelijke schaduwen wijzen op 晴れ; grijze wolken en een droge weg op 曇り.",
+    "fi": "Sininen taivas ja selvät varjot viittaavat sanaan 晴れ; harmaat pilvet ja kuiva tie sanaan 曇り.",
+    "fr": "Le ciel bleu et les ombres nettes indiquent 晴れ; les nuages gris et le sol sec indiquent 曇り.",
+    "he": "שמיים כחולים וצללים ברורים מעידים על 晴れ, ועננים אפורים ודרך יבשה מעידים על 曇り.",
+    "hi": "नीला आसमान और साफ़ छायाएँ 晴れ दिखाते हैं, जबकि भूरे बादल और सूखी सड़क 曇り दिखाते हैं।",
+    "hu": "A kék ég és az éles árnyékok a 晴れ, a szürke felhők és a száraz út a 曇り jelei.",
+    "id": "Langit biru dan bayangan yang jelas menunjukkan 晴れ; awan kelabu dan jalan kering menunjukkan 曇り.",
+    "it": "Il cielo azzurro e le ombre nette indicano 晴れ; le nuvole grigie e la strada asciutta indicano 曇り.",
+    "ja": "青空とくっきりした影は晴れ、灰色の雲と乾いた道は曇りの手がかりです。",
+    "nb": "Blå himmel og tydelige skygger viser 晴れ; grå skyer og en tørr vei viser 曇り.",
+    "pl": "Błękitne niebo i wyraźne cienie wskazują na 晴れ; szare chmury i sucha droga na 曇り.",
+    "pt": "O céu azul e as sombras nítidas indicam 晴れ; as nuvens cinzentas e a estrada seca indicam 曇り.",
+    "ro": "Cerul albastru și umbrele clare indică 晴れ; norii cenușii și drumul uscat indică 曇り.",
+    "ru": "Голубое небо и чёткие тени указывают на 晴れ, серые облака и сухая дорога — на 曇り.",
+    "sk": "Modrá obloha a výrazné tiene naznačujú 晴れ; sivé oblaky a suchá cesta naznačujú 曇り.",
+    "es": "El cielo azul y las sombras nítidas indican 晴れ; las nubes grises y el suelo seco indican 曇り.",
+    "th": "ท้องฟ้าสีฟ้าและเงาชัดเจนบ่งบอกถึง 晴れ ส่วนเมฆสีเทาและทางแห้งบ่งบอกถึง 曇り",
+    "tr": "Mavi gökyüzü ve belirgin gölgeler 晴れ, gri bulutlar ve kuru yol 曇り için ipucudur.",
+    "uk": "Блакитне небо й виразні тіні вказують на 晴れ, сірі хмари та суха дорога — на 曇り.",
+    "vi": "Bầu trời xanh và bóng đổ rõ nét cho thấy 晴れ; mây xám và đường khô cho thấy 曇り."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "weather-sky-state-identify",
+    "options": [
+      "weather/weather_01_hare.webp",
+      "weather/weather_02_kumori.webp"
+    ],
+    "answerId": "weather/weather_01_hare.webp"
+  }
+}

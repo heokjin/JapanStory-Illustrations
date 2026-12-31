@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-kitchen-temperature",
+  "topicId": "kitchen",
+  "compare": "temperature",
+  "title": {
+    "en": "Warm up soup in a microwave / Chill fruit in a refrigerator",
+    "ko": "전자레인지로 수프를 데운다 / 냉장고에서 과일을 차게 한다",
+    "ar": "سخّن الحساء في الميكروويف / برّد الفاكهة في الثلاجة",
+    "zh": "用微波炉加热汤 / 用冰箱冷却水果",
+    "cs": "Ohřát polévku v mikrovlnce / Vychladit ovoce v lednici",
+    "nl": "Soep in de magnetron opwarmen / Fruit in de koelkast koelen",
+    "fi": "Lämmittää keittoa mikroaaltouunissa / Viilentää hedelmiä jääkaapissa",
+    "fr": "Réchauffer une soupe au micro-ondes / Rafraîchir des fruits au réfrigérateur",
+    "he": "לחמם מרק במיקרוגל / לקרר פירות במקרר",
+    "hi": "माइक्रोवेव में सूप गरम करना / फ्रिज में फल ठंडे करना",
+    "hu": "Levest melegíteni a mikrohullámú sütőben / Gyümölcsöt hűteni a hűtőben",
+    "id": "Menghangatkan sup di microwave / Mendinginkan buah di lemari es",
+    "it": "Scaldare la zuppa nel microonde / Raffreddare la frutta in frigorifero",
+    "ja": "温める / 冷やす",
+    "nb": "Varme suppe i mikrobølgeovn / Kjøle ned frukt i kjøleskap",
+    "pl": "Podgrzać zupę w mikrofalówce / Schłodzić owoce w lodówce",
+    "pt": "Aquecer sopa no micro-ondas / Arrefecer fruta no frigorífico",
+    "ro": "A încălzi supa la microunde / A răci fructele în frigider",
+    "ru": "Разогреть суп в микроволновке / Охладить фрукты в холодильнике",
+    "sk": "Zohriať polievku v mikrovlnke / Vychladiť ovocie v chladničke",
+    "es": "Calentar sopa en el microondas / Enfriar fruta en la nevera",
+    "th": "อุ่นซุปในไมโครเวฟ / แช่ผลไม้ให้เย็นในตู้เย็น",
+    "tr": "Mikrodalgada çorba ısıtmak / Buzdolabında meyveleri soğutmak",
+    "uk": "Розігріти суп у мікрохвильовці / Охолодити фрукти в холодильнику",
+    "vi": "Hâm nóng súp bằng lò vi sóng / Làm lạnh trái cây trong tủ lạnh"
+  },
+  "pictureRefs": [
+    "kitchen/kitchen_11_atatameru.webp",
+    "kitchen/kitchen_12_hiyasu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "kitchen/kitchen_11_atatameru.webp",
+      "highlight": [
+        "温める"
+      ]
+    },
+    {
+      "pictureId": "kitchen/kitchen_12_hiyasu.webp",
+      "highlight": [
+        "冷やす"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The microwave warms soup; the refrigerator cools fruit. The temperature change is inferred from the appliances.",
+    "ko": "전자레인지는 수프를 데우고 냉장고는 과일을 차게 한다. 온도 변화는 도구로 추정한다.",
+    "ar": "يسخن الميكروويف الحساء، وتبرد الثلاجة الفاكهة. نستنتج تغير الحرارة من الجهاز.",
+    "zh": "微波炉加热汤；冰箱冷却水果。温度变化由设备推断。",
+    "cs": "Mikrovlnka ohřívá polévku, lednice chladí ovoce. Změnu teploty odvozujeme ze spotřebiče.",
+    "nl": "De magnetron warmt soep op; de koelkast koelt fruit. De temperatuurverandering leiden we af uit het apparaat.",
+    "fi": "Mikro lämmittää keittoa, jääkaappi viilentää hedelmiä. Lämpötilan muutos päätellään laitteista.",
+    "fr": "Le micro-ondes réchauffe la soupe, le réfrigérateur refroidit les fruits. On déduit le changement de température grâce aux appareils.",
+    "he": "המיקרוגל מחמם את המרק והמקרר מקרר את הפירות. את שינוי הטמפרטורה מסיקים מהמכשירים.",
+    "hi": "माइक्रोवेव सूप गरम करता है, फ्रिज फल ठंडे करता है। तापमान का बदलाव उपकरण से समझते हैं।",
+    "hu": "A mikro felmelegíti a levest, a hűtő lehűti a gyümölcsöt. A hőmérséklet változására a készülékből következtetünk.",
+    "id": "Microwave menghangatkan sup; lemari es mendinginkan buah. Perubahan suhu disimpulkan dari alatnya.",
+    "it": "Il microonde scalda la zuppa; il frigorifero raffredda la frutta. Il cambio di temperatura si deduce dagli apparecchi.",
+    "ja": "電子レンジでスープを温め、冷蔵庫で果物を冷やします。温度の変化は器具から推測します。",
+    "nb": "Mikrobølgeovnen varmer suppe, kjøleskapet kjøler frukt. Temperaturendringen utledes av apparatene.",
+    "pl": "Mikrofalówka podgrzewa zupę, a lodówka chłodzi owoce. Zmianę temperatury wnioskujemy z urządzeń.",
+    "pt": "O micro-ondas aquece a sopa; o frigorífico arrefece a fruta. A mudança de temperatura deduz-se pelos aparelhos.",
+    "ro": "Cuptorul cu microunde încălzește supa, frigiderul răcește fructele. Schimbarea temperaturii se deduce din aparate.",
+    "ru": "Микроволновка греет суп, холодильник охлаждает фрукты. Об изменении температуры судят по приборам.",
+    "sk": "Mikrovlnka zohrieva polievku, chladnička chladí ovocie. Zmenu teploty odvodíme zo spotrebičov.",
+    "es": "El microondas calienta la sopa y la nevera enfría la fruta. El cambio de temperatura se deduce de los aparatos.",
+    "th": "ไมโครเวฟอุ่นซุป ตู้เย็นทำให้ผลไม้เย็น เราอนุมานการเปลี่ยนอุณหภูมิจากเครื่องใช้",
+    "tr": "Mikrodalga çorbayı ısıtır, buzdolabı meyveyi soğutur. Sıcaklık değişimini cihazlardan çıkarırız.",
+    "uk": "Мікрохвильовка гріє суп, холодильник охолоджує фрукти. Зміну температури визначаємо за приладами.",
+    "vi": "Lò vi sóng hâm nóng súp, tủ lạnh làm lạnh trái cây. Ta suy ra thay đổi nhiệt độ từ thiết bị."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "kitchen-temperature-identify",
+    "options": [
+      "kitchen/kitchen_11_atatameru.webp",
+      "kitchen/kitchen_12_hiyasu.webp"
+    ],
+    "answerId": "kitchen/kitchen_12_hiyasu.webp"
+  }
+}

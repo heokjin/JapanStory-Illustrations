@@ -405,6 +405,594 @@
       "schema": 1,
       "minReader": 1,
       "path": "extensions/grammar/grammar-sound.json"
+    },
+    {
+      "type": "comparison",
+      "id": "compare-dining-eat-drink",
+      "path": "extensions/comparison/compare-dining-eat-drink.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-dining-utensils",
+      "path": "extensions/comparison/compare-dining-utensils.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-dining-dishes",
+      "path": "extensions/comparison/compare-dining-dishes.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-dining-temperature",
+      "path": "extensions/comparison/compare-dining-temperature.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-dining-quantity",
+      "path": "extensions/comparison/compare-dining-quantity.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-dining-orders",
+      "path": "extensions/comparison/compare-dining-orders.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-dining",
+      "path": "extensions/grammar/grammar-dining.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-shopping-payment",
+      "path": "extensions/comparison/compare-shopping-payment.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-shopping-buyer-seller",
+      "path": "extensions/comparison/compare-shopping-buyer-seller.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-shopping-basket-cart",
+      "path": "extensions/comparison/compare-shopping-basket-cart.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-shopping-choose-compare",
+      "path": "extensions/comparison/compare-shopping-choose-compare.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-shopping-try-on",
+      "path": "extensions/comparison/compare-shopping-try-on.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-shopping-packing-receipt",
+      "path": "extensions/comparison/compare-shopping-packing-receipt.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-shopping",
+      "path": "extensions/grammar/grammar-shopping.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-transit-bus-train",
+      "path": "extensions/comparison/compare-transit-bus-train.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-transit-station-facilities",
+      "path": "extensions/comparison/compare-transit-station-facilities.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-transit-tickets",
+      "path": "extensions/comparison/compare-transit-tickets.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-transit-stairs-escalator",
+      "path": "extensions/comparison/compare-transit-stairs-escalator.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-transit-seat-availability",
+      "path": "extensions/comparison/compare-transit-seat-availability.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-transit-queue-transfer",
+      "path": "extensions/comparison/compare-transit-queue-transfer.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-transit",
+      "path": "extensions/grammar/grammar-transit.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-stay-luggage",
+      "path": "extensions/comparison/compare-stay-luggage.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-stay-arrival-departure",
+      "path": "extensions/comparison/compare-stay-arrival-departure.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-stay-room-keys",
+      "path": "extensions/comparison/compare-stay-room-keys.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-stay-bedding",
+      "path": "extensions/comparison/compare-stay-bedding.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-stay-hotel-services",
+      "path": "extensions/comparison/compare-stay-hotel-services.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-stay-packing",
+      "path": "extensions/comparison/compare-stay-packing.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-stay",
+      "path": "extensions/grammar/grammar-stay.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-weather-sky-state",
+      "path": "extensions/comparison/compare-weather-sky-state.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-weather-precipitation",
+      "path": "extensions/comparison/compare-weather-precipitation.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-weather-air-temperature",
+      "path": "extensions/comparison/compare-weather-air-temperature.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-weather-sky-phenomena",
+      "path": "extensions/comparison/compare-weather-sky-phenomena.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-weather-road-moisture",
+      "path": "extensions/comparison/compare-weather-road-moisture.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-weather-umbrella-use",
+      "path": "extensions/comparison/compare-weather-umbrella-use.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-weather",
+      "path": "extensions/grammar/grammar-weather.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-wear-removal",
+      "path": "extensions/comparison/compare-wear-removal.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-wear-neck-hand",
+      "path": "extensions/comparison/compare-wear-neck-hand.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-wear-fasteners",
+      "path": "extensions/comparison/compare-wear-fasteners.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-wear-sleeve-length",
+      "path": "extensions/comparison/compare-wear-sleeve-length.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-wear-patterns",
+      "path": "extensions/comparison/compare-wear-patterns.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-wear-shoe-fit",
+      "path": "extensions/comparison/compare-wear-shoe-fit.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-wear",
+      "path": "extensions/grammar/grammar-wear.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-body-posture",
+      "path": "extensions/comparison/compare-body-posture.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-body-arms",
+      "path": "extensions/comparison/compare-body-arms.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-body-knees",
+      "path": "extensions/comparison/compare-body-knees.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-body-head",
+      "path": "extensions/comparison/compare-body-head.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-body-signals",
+      "path": "extensions/comparison/compare-body-signals.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-body-low",
+      "path": "extensions/comparison/compare-body-low.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-body",
+      "path": "extensions/grammar/grammar-body.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-kitchen-liquid",
+      "path": "extensions/comparison/compare-kitchen-liquid.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-kitchen-cooking-methods",
+      "path": "extensions/comparison/compare-kitchen-cooking-methods.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-kitchen-preparation",
+      "path": "extensions/comparison/compare-kitchen-preparation.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-kitchen-seasoning",
+      "path": "extensions/comparison/compare-kitchen-seasoning.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-kitchen-bread",
+      "path": "extensions/comparison/compare-kitchen-bread.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-kitchen-temperature",
+      "path": "extensions/comparison/compare-kitchen-temperature.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-kitchen",
+      "path": "extensions/grammar/grammar-kitchen.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-chores-floor-cleaning",
+      "path": "extensions/comparison/compare-chores-floor-cleaning.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-chores-storing",
+      "path": "extensions/comparison/compare-chores-storing.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-chores-clothes-shoes",
+      "path": "extensions/comparison/compare-chores-clothes-shoes.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-chores-plants",
+      "path": "extensions/comparison/compare-chores-plants.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-chores-sorting",
+      "path": "extensions/comparison/compare-chores-sorting.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-chores-repairs",
+      "path": "extensions/comparison/compare-chores-repairs.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-chores",
+      "path": "extensions/grammar/grammar-chores.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-studyroom-reading-writing",
+      "path": "extensions/comparison/compare-studyroom-reading-writing.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-studyroom-listening-speaking",
+      "path": "extensions/comparison/compare-studyroom-listening-speaking.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-studyroom-teacher-learner",
+      "path": "extensions/comparison/compare-studyroom-teacher-learner.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-studyroom-question-answer",
+      "path": "extensions/comparison/compare-studyroom-question-answer.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-studyroom-dictionary-eraser",
+      "path": "extensions/comparison/compare-studyroom-dictionary-eraser.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-studyroom-page-bookmark",
+      "path": "extensions/comparison/compare-studyroom-page-bookmark.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-studyroom",
+      "path": "extensions/grammar/grammar-studyroom.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-feelings-reunion-loneliness",
+      "path": "extensions/comparison/compare-feelings-reunion-loneliness.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-feelings-worry-relief",
+      "path": "extensions/comparison/compare-feelings-worry-relief.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-feelings-laugh-cry",
+      "path": "extensions/comparison/compare-feelings-laugh-cry.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-feelings-surprise-trouble",
+      "path": "extensions/comparison/compare-feelings-surprise-trouble.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-feelings-cooking-skill",
+      "path": "extensions/comparison/compare-feelings-cooking-skill.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-feelings-tired-sleepy",
+      "path": "extensions/comparison/compare-feelings-tired-sleepy.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-feelings",
+      "path": "extensions/grammar/grammar-feelings.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-counting-people",
+      "path": "extensions/comparison/compare-counting-people.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-counting-pencils",
+      "path": "extensions/comparison/compare-counting-pencils.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-counting-plates",
+      "path": "extensions/comparison/compare-counting-plates.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-counting-books",
+      "path": "extensions/comparison/compare-counting-books.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-counting-cats",
+      "path": "extensions/comparison/compare-counting-cats.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "comparison",
+      "id": "compare-counting-apples",
+      "path": "extensions/comparison/compare-counting-apples.json",
+      "schema": 1,
+      "minReader": 1
+    },
+    {
+      "type": "grammar",
+      "id": "grammar-counting",
+      "path": "extensions/grammar/grammar-counting.json",
+      "schema": 1,
+      "minReader": 1
     }
   ]
 }

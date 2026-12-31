@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-dining-eat-drink",
+  "title": {
+    "en": "Eat a rice ball / Drink tea",
+    "ko": "주먹밥을 먹다 / 차를 마시다",
+    "ar": "يأكل كرة أرز / يشرب الشاي",
+    "zh": "吃饭团 / 喝茶",
+    "cs": "Jíst rýžovou kouli / Pít čaj",
+    "nl": "Een rijstbal eten / Thee drinken",
+    "fi": "Syödä riisipallo / Juoda teetä",
+    "fr": "Manger une boule de riz / Boire du thé",
+    "he": "לאכול כדור אורז / לשתות תה",
+    "hi": "चावल की गोली खाना / चाय पीना",
+    "hu": "Rizsgombócot enni / Teát inni",
+    "id": "Makan onigiri / Minum teh",
+    "it": "Mangiare una polpetta di riso / Bere il tè",
+    "ja": "おにぎりを食べる / お茶を飲む",
+    "nb": "Spise en risball / Drikke te",
+    "pl": "Zjeść kulkę ryżową / Pić herbatę",
+    "pt": "Comer um bolinho de arroz / Beber chá",
+    "ro": "A mânca un bulgăre de orez / A bea ceai",
+    "ru": "Есть рисовый шарик / Пить чай",
+    "sk": "Jesť ryžovú guľku / Piť čaj",
+    "es": "Comer una bola de arroz / Beber té",
+    "th": "กินข้าวปั้น / ดื่มชา",
+    "tr": "Pirinç topu yemek / Çay içmek",
+    "uk": "Їсти рисову кульку / Пити чай",
+    "vi": "Ăn cơm nắm / Uống trà"
+  },
+  "topicId": "dining",
+  "compare": "eat-drink",
+  "pictureRefs": [
+    "dining/dining_01_taberu.webp",
+    "dining/dining_02_nomu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "dining/dining_01_taberu.webp",
+      "highlight": [
+        "食べる"
+      ]
+    },
+    {
+      "pictureId": "dining/dining_02_nomu.webp",
+      "highlight": [
+        "飲む"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The rice ball is bitten; the cup is tilted to sip. Eating and drinking are different actions.",
+    "ko": "주먹밥을 베어 물고, 잔을 기울여 마신다. 먹기와 마시기는 서로 다른 동작이다.",
+    "ar": "تُقضم كرة الأرز ويُمال الكوب للشرب. الأكل والشرب فعلان مختلفان.",
+    "zh": "咬一口饭团，倾斜杯子喝茶。吃和喝是不同的动作。",
+    "cs": "Rýžová koule se kouše, šálek se naklání k pití. Jídlo a pití jsou různé činnosti.",
+    "nl": "Er wordt in de rijstbal gebeten en het kopje wordt gekanteld om te drinken. Eten en drinken zijn verschillende handelingen.",
+    "fi": "Riisipalloa purraan ja kuppia kallistetaan juomista varten. Syöminen ja juominen ovat eri toimintoja.",
+    "fr": "On mord dans la boule de riz et on incline la tasse pour boire. Manger et boire sont deux actions différentes.",
+    "he": "נוגסים בכדור האורז ומטים את הכוס כדי לשתות. אכילה ושתייה הן פעולות שונות.",
+    "hi": "चावल की गोली को काटकर खाते हैं और कप को झुकाकर पीते हैं। खाना और पीना अलग क्रियाएँ हैं।",
+    "hu": "A rizsgombócba beleharapnak, a csészét iváshoz megdöntik. Az evés és ivás eltérő cselekvés.",
+    "id": "Onigiri digigit, cangkir dimiringkan untuk minum. Makan dan minum berbeda.",
+    "it": "Si addenta la polpetta di riso e si inclina la tazza per bere. Mangiare e bere sono azioni diverse.",
+    "ja": "おにぎりをかじり、湯飲みを傾けて飲みます。食べる動作と飲む動作は異なります。",
+    "nb": "Risbollen bites i, og koppen vippes for å drikke. Spising og drikking er ulike handlinger.",
+    "pl": "Kulkę ryżową się gryzie, a filiżankę przechyla do picia. Jedzenie i picie to różne czynności.",
+    "pt": "Morde-se o bolinho de arroz e inclina-se a chávena para beber. Comer e beber são ações distintas.",
+    "ro": "Bulgărele de orez este mușcat, iar ceașca înclinată pentru a bea. Mâncatul și băutul sunt acțiuni diferite.",
+    "ru": "Рисовый шарик откусывают, чашку наклоняют, чтобы пить. Есть и пить — разные действия.",
+    "sk": "Ryžová guľka sa hryzie, šálka sa nakláňa na pitie. Jedenie a pitie sú rôzne činnosti.",
+    "es": "Se muerde la bola de arroz y se inclina la taza para beber. Comer y beber son acciones diferentes.",
+    "th": "กัดข้าวปั้นและเอียงถ้วยเพื่อดื่ม การกินกับการดื่มเป็นคนละการกระทำ",
+    "tr": "Pirinç topu ısırılır, içmek için fincan eğilir. Yemek ve içmek farklı eylemlerdir.",
+    "uk": "Рисову кульку надкушують, чашку нахиляють, щоб пити. Їсти й пити — різні дії.",
+    "vi": "Cắn cơm nắm và nghiêng cốc để uống. Ăn và uống là hai hành động khác nhau."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "dining-eat-drink-identify",
+    "options": [
+      "dining/dining_01_taberu.webp",
+      "dining/dining_02_nomu.webp"
+    ],
+    "answerId": "dining/dining_01_taberu.webp"
+  }
+}

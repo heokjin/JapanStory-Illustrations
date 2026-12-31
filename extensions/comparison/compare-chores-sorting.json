@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-chores-sorting",
+  "topicId": "chores",
+  "compare": "sorting",
+  "title": {
+    "en": "Sort waste by type / Bundle newspapers with string",
+    "ko": "쓰레기를 종류별로 분류하다 / 신문을 끈으로 묶다",
+    "ar": "افرز النفايات حسب نوعها / اربط الصحف بخيط",
+    "zh": "把垃圾按种类分类 / 用绳子捆好报纸",
+    "cs": "Roztřídit odpad podle druhu / Svázat noviny provázkem",
+    "nl": "Sorteer afval per soort / Bind kranten samen met touw",
+    "fi": "Lajittele jätteet lajeittain / Sido sanomalehdet narulla nipuksi",
+    "fr": "Trier les déchets par type / Attacher les journaux avec de la ficelle",
+    "he": "למיין פסולת לפי סוג / לקשור עיתונים בחוט",
+    "hi": "कचरे को प्रकार के अनुसार अलग करना / अख़बारों को डोरी से बाँधना",
+    "hu": "Fajtánként szétválogatni a hulladékot / Zsineggel összekötni az újságokat",
+    "id": "Memilah sampah berdasarkan jenis / Mengikat koran dengan tali",
+    "it": "Separare i rifiuti per tipo / Legare i giornali con uno spago",
+    "ja": "分ける / まとめる",
+    "nb": "Sortere avfall etter type / Bunte aviser med hyssing",
+    "pl": "Segregować odpady według rodzaju / Związać gazety sznurkiem",
+    "pt": "Separar o lixo por tipo / Amarrar os jornais com barbante",
+    "ro": "A sorta deșeurile după tip / A lega ziarele cu sfoară",
+    "ru": "Сортировать мусор по видам / Связывать газеты верёвкой",
+    "sk": "Triediť odpad podľa druhu / Zviazať noviny špagátom",
+    "es": "Separar la basura por tipo / Atar los periódicos con una cuerda",
+    "th": "แยกขยะตามประเภท / มัดหนังสือพิมพ์ด้วยเชือก",
+    "tr": "Çöpleri türlerine göre ayırmak / Gazeteleri iple bağlamak",
+    "uk": "Сортувати сміття за видами / Зв’язати газети мотузкою",
+    "vi": "Phân loại rác theo loại / Buộc báo thành bó bằng dây"
+  },
+  "pictureRefs": [
+    "chores/chores_09_wakeru.webp",
+    "chores/chores_10_matomeru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "chores/chores_09_wakeru.webp",
+      "highlight": [
+        "種類ごとに分ける"
+      ]
+    },
+    {
+      "pictureId": "chores/chores_10_matomeru.webp",
+      "highlight": [
+        "ひもでまとめる"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Bottles and paper go into separate bins; newspapers are tied into one bundle.",
+    "ko": "병과 종이는 다른 통에 분류하고 신문은 끈으로 한 묶음을 만든다.",
+    "ar": "توضع الزجاجات والورق في حاويتين منفصلتين، وتربط الصحف في حزمة واحدة.",
+    "zh": "玻璃瓶和纸分装，报纸则用绳子捆成一捆。",
+    "cs": "Lahve a papír patří do různých nádob, noviny se vážou do svazku.",
+    "nl": "Flessen en papier gaan in aparte bakken; kranten worden gebundeld.",
+    "fi": "Pullot ja paperi lajitellaan eri astioihin; lehdet sidotaan nipuksi.",
+    "fr": "Les bouteilles et le papier sont séparés, les journaux sont réunis en un paquet.",
+    "he": "בקבוקים ונייר נכנסים לכלים נפרדים ועיתונים נקשרים לחבילה אחת.",
+    "hi": "बोतलें और कागज़ अलग डिब्बों में जाते हैं, अख़बार एक गट्ठर में बँधते हैं।",
+    "hu": "Az üvegek és a papír külön edénybe kerülnek, az újságokat kötegbe kötik.",
+    "id": "Botol dan kertas masuk wadah terpisah; koran diikat menjadi satu bundel.",
+    "it": "Bottiglie e carta vanno in contenitori distinti; i giornali sono legati insieme.",
+    "ja": "瓶と紙を別々の容器に分け、新聞をひもで一束にする。",
+    "nb": "Flasker og papir legges i hver sin beholder; aviser bindes i en bunt.",
+    "pl": "Butelki i papier trafiają do osobnych pojemników; gazety wiąże się w paczkę.",
+    "pt": "Garrafas e papel vão para recipientes separados; os jornais são amarrados num feixe.",
+    "ro": "Sticlele și hârtia ajung în recipiente separate; ziarele sunt legate într-un pachet.",
+    "ru": "Бутылки и бумагу сортируют в разные ёмкости, газеты связывают в одну пачку.",
+    "sk": "Fľaše a papier idú do rôznych nádob, noviny sa zviažu do balíka.",
+    "es": "Las botellas y el papel van a recipientes distintos; los periódicos se atan en un fardo.",
+    "th": "แยกขวดกับกระดาษลงคนละถัง ส่วนหนังสือพิมพ์มัดรวมกัน",
+    "tr": "Şişe ve kâğıt ayrı kutulara, gazeteler tek bir bağa toplanır.",
+    "uk": "Пляшки й папір кладуть у різні контейнери; газети зв’язують у пачку.",
+    "vi": "Chai và giấy vào hai thùng riêng; báo được buộc thành một bó."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "chores-sorting-identify",
+    "options": [
+      "chores/chores_09_wakeru.webp",
+      "chores/chores_10_matomeru.webp"
+    ],
+    "answerId": "chores/chores_09_wakeru.webp"
+  }
+}

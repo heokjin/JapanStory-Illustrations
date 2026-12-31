@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-chores-clothes-shoes",
+  "topicId": "chores",
+  "compare": "clothes-shoes",
+  "title": {
+    "en": "Iron a shirt / Polish shoes with a brush",
+    "ko": "셔츠를 다림질하다 / 솔로 구두를 닦다",
+    "ar": "اكْوِ القميص / لمّع الحذاء بالفرشاة",
+    "zh": "熨衬衫 / 用刷子擦皮鞋",
+    "cs": "Vyžehlit košili / Vyleštit boty kartáčem",
+    "nl": "Strijk een overhemd / Poets schoenen met een borstel",
+    "fi": "Silitä paita / Kiillota kengät harjalla",
+    "fr": "Repasser une chemise / Cirer les chaussures avec une brosse",
+    "he": "לגהץ חולצה / להבריק נעליים במברשת",
+    "hi": "कमीज़ पर इस्त्री करना / ब्रश से जूते चमकाना",
+    "hu": "Inget vasalni / Kefével kifényesíteni a cipőt",
+    "id": "Menyetrika kemeja / Menyemir sepatu dengan sikat",
+    "it": "Stirare una camicia / Lucidare le scarpe con una spazzola",
+    "ja": "アイロン / ブラシ",
+    "nb": "Stryke en skjorte / Pusse sko med en børste",
+    "pl": "Wyprasować koszulę / Wypolerować buty szczotką",
+    "pt": "Passar uma camisa a ferro / Engraxar os sapatos com uma escova",
+    "ro": "A călca o cămașă / A lustrui pantofii cu peria",
+    "ru": "Гладить рубашку / Чистить туфли щёткой",
+    "sk": "Vyžehliť košeľu / Vyleštiť topánky kefou",
+    "es": "Planchar una camisa / Lustrar los zapatos con un cepillo",
+    "th": "รีดเสื้อเชิ้ต / ขัดรองเท้าด้วยแปรง",
+    "tr": "Gömleği ütülemek / Ayakkabıları fırçayla parlatmak",
+    "uk": "Прасувати сорочку / Чистити туфлі щіткою",
+    "vi": "Ủi áo sơ mi / Đánh bóng giày bằng bàn chải"
+  },
+  "pictureRefs": [
+    "chores/chores_05_airon.webp",
+    "chores/chores_06_burashi.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "chores/chores_05_airon.webp",
+      "highlight": [
+        "アイロン"
+      ]
+    },
+    {
+      "pictureId": "chores/chores_06_burashi.webp",
+      "highlight": [
+        "ブラシ"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "An iron presses a shirt; a brush polishes shoes. Listen for アイロン or ブラシ.",
+    "ko": "다리미는 셔츠를 펴고 솔은 구두를 닦는다. アイロン과 ブラシ를 구별해 듣는다.",
+    "ar": "تكوي المكواة القميص، وتلمّع الفرشاة الحذاء. استمع إلى アイロン أو ブラシ.",
+    "zh": "熨斗压平衬衫，刷子擦亮鞋子。留意アイロン或ブラシ。",
+    "cs": "Žehlička žehlí košili, kartáč leští boty. Poslouchejte アイロン a ブラシ.",
+    "nl": "Een strijkijzer strijkt het overhemd, een borstel poetst schoenen. Luister naar アイロン of ブラシ.",
+    "fi": "Silitysrauta silittää paitaa, harja kiillottaa kengät. Kuuntele sanoja アイロン ja ブラシ.",
+    "fr": "Le fer repasse la chemise, la brosse polit les chaussures. Écoutez アイロン ou ブラシ.",
+    "he": "המגהץ מחליק את החולצה והמברשת מבריקה נעליים. הקשיבו ל־アイロン או ל־ブラシ.",
+    "hi": "इस्त्री कमीज़ सीधी करती है और ब्रश जूते चमकाता है। アイロン या ブラシ सुनें।",
+    "hu": "A vasaló az inget simítja, a kefe a cipőt fényesíti. Figyelj az アイロン vagy ブラシ szóra.",
+    "id": "Setrika merapikan kemeja, sikat mengilapkan sepatu. Dengarkan アイロン atau ブラシ.",
+    "it": "Il ferro stira la camicia, la spazzola lucida le scarpe. Ascolta アイロン o ブラシ.",
+    "ja": "アイロンはシャツを伸ばし、ブラシは靴を磨く。道具の名前を聞き分ける。",
+    "nb": "Strykejernet stryker skjorten, børsten pusser skoene. Lytt etter アイロン eller ブラシ.",
+    "pl": "Żelazko prasuje koszulę, szczotka poleruje buty. Słuchaj アイロン lub ブラシ.",
+    "pt": "O ferro passa a camisa, a escova lustra os sapatos. Ouça アイロン ou ブラシ.",
+    "ro": "Fierul calcă cămașa, peria lustruiește pantofii. Ascultă アイロン sau ブラシ.",
+    "ru": "Утюг гладит рубашку, щётка чистит обувь. Слушайте アイロン или ブラシ.",
+    "sk": "Žehlička žehlí košeľu, kefa leští topánky. Počúvajte アイロン alebo ブラシ.",
+    "es": "La plancha alisa la camisa y el cepillo lustra los zapatos. Escucha アイロン o ブラシ.",
+    "th": "เตารีดทำให้เสื้อเรียบ แปรงขัดรองเท้า ให้ฟัง アイロン หรือ ブラシ",
+    "tr": "Ütü gömleği düzeltir, fırça ayakkabıyı parlatır. アイロン veya ブラシ sözcüğünü dinle.",
+    "uk": "Праска прасує сорочку, щітка чистить туфлі. Слухайте アイロン або ブラシ.",
+    "vi": "Bàn ủi làm phẳng áo, bàn chải đánh bóng giày. Hãy nghe アイロン hoặc ブラシ."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "chores-clothes-shoes-identify",
+    "options": [
+      "chores/chores_05_airon.webp",
+      "chores/chores_06_burashi.webp"
+    ],
+    "answerId": "chores/chores_05_airon.webp"
+  }
+}

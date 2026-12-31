@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-body-arms",
+  "topicId": "body",
+  "compare": "arms",
+  "title": {
+    "en": "Raise a hand / Fold your arms",
+    "ko": "손을 든다 / 팔짱을 낀다",
+    "ar": "يرفع يده / يعقد ذراعيه",
+    "zh": "举手 / 双臂交叉抱在胸前",
+    "cs": "Zvednout ruku / Zkřížit ruce na hrudi",
+    "nl": "Een hand opsteken / De armen over elkaar slaan",
+    "fi": "Nostaa käsi / Ristiä kädet rinnalle",
+    "fr": "Lever la main / Croiser les bras",
+    "he": "להרים יד / לשלב ידיים על החזה",
+    "hi": "हाथ उठाना / छाती पर बाँहें मोड़ना",
+    "hu": "Felemelni a kezet / Karba tenni a kezeket",
+    "id": "Mengangkat tangan / Melipat kedua lengan di dada",
+    "it": "Alzare la mano / Incrociare le braccia",
+    "ja": "上げる / 腕を組む",
+    "nb": "Rekke opp hånden / Legge armene i kors",
+    "pl": "Podnieść rękę / Skrzyżować ręce na piersi",
+    "pt": "Levantar a mão / Cruzar os braços",
+    "ro": "A ridica mâna / A încrucișa brațele",
+    "ru": "Поднять руку / Сложить руки на груди",
+    "sk": "Zdvihnúť ruku / Prekrížiť ruky na hrudi",
+    "es": "Levantar la mano / Cruzar los brazos",
+    "th": "ยกมือขึ้น / กอดอก",
+    "tr": "Elini kaldırmak / Kollarını göğsünde kavuşturmak",
+    "uk": "Підняти руку / Схрестити руки на грудях",
+    "vi": "Giơ tay lên / Khoanh tay trước ngực"
+  },
+  "pictureRefs": [
+    "body/body_03_ageru.webp",
+    "body/body_04_kumu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "body/body_03_ageru.webp",
+      "highlight": [
+        "手を上げる"
+      ]
+    },
+    {
+      "pictureId": "body/body_04_kumu.webp",
+      "highlight": [
+        "腕を組む"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Look at the arms: one hand is held overhead in 上げる, while 腕を組む means folding the arms across the chest.",
+    "ko": "팔을 보면 上げる는 손을 머리 위로 들고, 腕を組む는 가슴 앞에서 팔을 교차하는 동작이다.",
+    "ar": "انظر إلى الذراعين: في 上げる ترتفع اليد فوق الرأس، وفي 腕を組む تتقاطع الذراعان أمام الصدر.",
+    "zh": "观察手臂：上げる 是把手举过头顶，腕を組む 是双臂交叉抱在胸前。",
+    "cs": "Sledujte paže: při 上げる je ruka nad hlavou, zatímco 腕を組む znamená zkřížit paže na hrudi.",
+    "nl": "Kijk naar de armen: bij 上げる steekt de hand boven het hoofd uit, bij 腕を組む zijn de armen voor de borst gekruist.",
+    "fi": "Katso käsiä: 上げる tarkoittaa käden nostamista pään yläpuolelle, 腕を組む käsien ristimistä rinnalle.",
+    "fr": "Observez les bras : dans 上げる, une main est levée au-dessus de la tête, tandis que 腕を組む signifie croiser les bras sur la poitrine.",
+    "he": "שימו לב לזרועות: ב־上げる היד מורמת מעל הראש, וב־腕を組む הזרועות משולבות על החזה.",
+    "hi": "बाँहों को देखें: 上げる में हाथ सिर के ऊपर है, जबकि 腕を組む में बाँहें छाती पर एक-दूसरे के ऊपर हैं।",
+    "hu": "Figyeld a karokat: 上げる esetén a kéz a fej fölé kerül, 腕を組む esetén a karok a mellkas előtt keresztezik egymást.",
+    "id": "Perhatikan lengan: 上げる berarti mengangkat tangan melewati kepala, sedangkan 腕を組む berarti melipat lengan di dada.",
+    "it": "Osserva le braccia: in 上げる la mano è sopra la testa, mentre 腕を組む significa incrociare le braccia sul petto.",
+    "ja": "手を頭より高く上げるのが「手を上げる」、胸の前で両腕を交差させるのが「腕を組む」です。",
+    "nb": "Se på armene: ved 上げる er hånden over hodet, mens 腕を組む betyr å legge armene i kors foran brystet.",
+    "pl": "Spójrz na ręce: przy 上げる dłoń jest nad głową, a 腕を組む oznacza skrzyżowanie rąk na piersi.",
+    "pt": "Observe os braços: em 上げる, a mão está acima da cabeça; 腕を組む significa cruzar os braços à frente do peito.",
+    "ro": "Privește brațele: în 上げる mâna este ridicată deasupra capului, iar 腕を組む înseamnă încrucișarea brațelor pe piept.",
+    "ru": "Обратите внимание на руки: в 上げる рука поднята над головой, а 腕を組む означает сложить руки на груди.",
+    "sk": "Sleduj ruky: pri 上げる je ruka nad hlavou, pri 腕を組む sú ruky prekrížené na hrudi.",
+    "es": "Fíjate en los brazos: en 上げる la mano está por encima de la cabeza, mientras que 腕を組む significa cruzar los brazos sobre el pecho.",
+    "th": "ดูแขน: 上げる คือยกมือเหนือศีรษะ ส่วน 腕を組む คือไขว้แขนไว้หน้าอก",
+    "tr": "Kollara bak: 上げる elin başın üzerine kaldırılması, 腕を組む kolların göğüste kavuşturulmasıdır.",
+    "uk": "Зверни увагу на руки: у 上げる рука піднята над головою, а 腕を組む означає схрестити руки на грудях.",
+    "vi": "Nhìn cánh tay: 上げる là giơ tay cao hơn đầu, còn 腕を組む là khoanh hai tay trước ngực."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "body-arms-identify",
+    "options": [
+      "body/body_03_ageru.webp",
+      "body/body_04_kumu.webp"
+    ],
+    "answerId": "body/body_04_kumu.webp"
+  }
+}

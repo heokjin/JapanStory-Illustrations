@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-studyroom-reading-writing",
+  "topicId": "studyroom",
+  "compare": "reading-writing",
+  "title": {
+    "en": "Read a book / Write characters in a notebook",
+    "ko": "책을 읽는다 / 공책에 글자를 쓴다",
+    "ar": "يقرأ كتابًا / يكتب الحروف في دفتر",
+    "zh": "读书 / 在笔记本上写字",
+    "cs": "Číst knihu / Psát znaky do sešitu",
+    "nl": "Een boek lezen / Tekens in een schrift schrijven",
+    "fi": "Lukea kirjaa / Kirjoittaa merkkejä vihkoon",
+    "fr": "Lire un livre / Écrire des caractères dans un cahier",
+    "he": "לקרוא ספר / לכתוב סימנים במחברת",
+    "hi": "किताब पढ़ना / कॉपी में अक्षर लिखना",
+    "hu": "Könyvet olvasni / Írásjegyeket írni a füzetbe",
+    "id": "Membaca buku / Menulis huruf di buku catatan",
+    "it": "Leggere un libro / Scrivere caratteri su un quaderno",
+    "ja": "読む / 書く",
+    "nb": "Lese en bok / Skrive tegn i en notatbok",
+    "pl": "Czytać książkę / Pisać znaki w zeszycie",
+    "pt": "Ler um livro / Escrever caracteres no caderno",
+    "ro": "A citi o carte / A scrie caractere într-un caiet",
+    "ru": "Читать книгу / Писать знаки в тетради",
+    "sk": "Čítať knihu / Písať znaky do zošita",
+    "es": "Leer un libro / Escribir caracteres en un cuaderno",
+    "th": "อ่านหนังสือ / เขียนตัวอักษรลงในสมุด",
+    "tr": "Kitap okumak / Deftere karakter yazmak",
+    "uk": "Читати книжку / Писати знаки в зошиті",
+    "vi": "Đọc sách / Viết chữ vào vở"
+  },
+  "pictureRefs": [
+    "studyroom/studyroom_01_yomu.webp",
+    "studyroom/studyroom_02_kaku.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "studyroom/studyroom_01_yomu.webp",
+      "highlight": [
+        "読む"
+      ]
+    },
+    {
+      "pictureId": "studyroom/studyroom_02_kaku.webp",
+      "highlight": [
+        "書く"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The open book and downward gaze show reading; the pencil touching the notebook shows writing.",
+    "ko": "펼친 책을 내려다보면 읽기, 연필 끝을 공책에 대면 쓰기다.",
+    "ar": "النظر إلى الكتاب المفتوح يدل على القراءة، وملامسة القلم للدفتر تدل على الكتابة.",
+    "zh": "低头看打开的书是在读书，铅笔尖接触笔记本是在写字。",
+    "cs": "Otevřená kniha a pohled dolů ukazují čtení, tužka na sešitě psaní.",
+    "nl": "Het open boek en de neerwaartse blik wijzen op lezen; het potlood op het schrift wijst op schrijven.",
+    "fi": "Avoin kirja ja alas suunnattu katse kertovat lukemisesta, vihkoon osuva kynä kirjoittamisesta.",
+    "fr": "Le livre ouvert et le regard baissé indiquent la lecture ; le crayon sur le cahier indique l'écriture.",
+    "he": "הספר הפתוח והמבט מטה מצביעים על קריאה, והעיפרון הנוגע במחברת מצביע על כתיבה.",
+    "hi": "खुली किताब और नीचे की ओर नज़र पढ़ने का संकेत हैं, कॉपी पर लगी पेंसिल लिखने का।",
+    "hu": "A nyitott könyv és lefelé néző tekintet az olvasást, a füzethez érő ceruza az írást mutatja.",
+    "id": "Buku terbuka dan pandangan ke bawah menunjukkan membaca; pensil yang menyentuh buku catatan menunjukkan menulis.",
+    "it": "Il libro aperto e lo sguardo verso il basso indicano la lettura; la matita sul quaderno indica la scrittura.",
+    "ja": "開いた本に視線を落とすのが読む動作で、ノートに鉛筆を当てるのが書く動作だ。",
+    "nb": "Den åpne boken og blikket ned viser lesing; blyanten mot notatboken viser skriving.",
+    "pl": "Otwarta książka i spojrzenie w dół wskazują na czytanie, ołówek dotykający zeszytu na pisanie.",
+    "pt": "O livro aberto e o olhar para baixo indicam leitura; o lápis no caderno indica escrita.",
+    "ro": "Cartea deschisă și privirea în jos indică lectura; creionul care atinge caietul indică scrierea.",
+    "ru": "Открытая книга и взгляд вниз указывают на чтение, карандаш на тетради — на письмо.",
+    "sk": "Otvorená kniha a pohľad nadol ukazujú čítanie, ceruzka na zošite písanie.",
+    "es": "El libro abierto y la mirada hacia abajo indican lectura; el lápiz sobre el cuaderno indica escritura.",
+    "th": "หนังสือที่เปิดและสายตาที่มองลงแสดงการอ่าน ส่วนดินสอที่แตะสมุดแสดงการเขียน",
+    "tr": "Açık kitap ve aşağıya yönelen bakış okumayı, deftere değen kalem yazmayı gösterir.",
+    "uk": "Відкрита книжка й погляд униз вказують на читання, олівець на зошиті — на письмо.",
+    "vi": "Sách mở và mắt nhìn xuống cho thấy đang đọc; đầu bút chạm vở cho thấy đang viết."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "studyroom-reading-writing-identify",
+    "options": [
+      "studyroom/studyroom_01_yomu.webp",
+      "studyroom/studyroom_02_kaku.webp"
+    ],
+    "answerId": "studyroom/studyroom_01_yomu.webp"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-feelings-laugh-cry",
+  "topicId": "feelings",
+  "compare": "laugh-cry",
+  "title": {
+    "en": "Laughing and crying",
+    "ko": "웃기와 울기",
+    "ar": "الضحك والبكاء",
+    "zh": "笑与哭",
+    "cs": "Smích a pláč",
+    "nl": "Lachen en huilen",
+    "fi": "Nauru ja itku",
+    "fr": "Rire et pleurer",
+    "he": "צחוק ובכי",
+    "hi": "हँसना और रोना",
+    "hu": "Nevetés és sírás",
+    "id": "Tertawa dan menangis",
+    "it": "Ridere e piangere",
+    "ja": "笑う・泣く",
+    "nb": "Latter og gråt",
+    "pl": "Śmiech i płacz",
+    "pt": "Rir e chorar",
+    "ro": "Râs și plâns",
+    "ru": "Смех и плач",
+    "sk": "Smiech a plač",
+    "es": "Reír y llorar",
+    "th": "การหัวเราะและร้องไห้",
+    "tr": "Gülme ve ağlama",
+    "uk": "Сміх і плач",
+    "vi": "Cười và khóc"
+  },
+  "pictureRefs": [
+    "feelings/feelings_05_warau.webp",
+    "feelings/feelings_06_naku.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "feelings/feelings_05_warau.webp",
+      "highlight": [
+        "笑う"
+      ]
+    },
+    {
+      "pictureId": "feelings/feelings_06_naku.webp",
+      "highlight": [
+        "泣く"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The friends' open smiles show laughter; the tissue at the cinema shows crying.",
+    "ko": "친구들의 웃는 입과 영화관의 손수건이 웃음과 울음을 구별해 준다.",
+    "ar": "ابتسامات الصديقين تدل على الضحك، والمنديل في السينما يدل على البكاء.",
+    "zh": "朋友张嘴笑，电影院里用手帕擦眼泪，表现出笑和哭。",
+    "cs": "Úsměvy přátel ukazují smích, kapesník v kině ukazuje pláč.",
+    "nl": "De lachende vrienden en de zakdoek in de bioscoop tonen lachen en huilen.",
+    "fi": "Ystävien nauravat kasvot näyttävät naurun, nenäliina elokuvissa itkun.",
+    "fr": "Les sourires des amis montrent le rire; le mouchoir au cinéma évoque les pleurs.",
+    "he": "החיוכים של החברים מראים צחוק; הממחטה בקולנוע מראה בכי.",
+    "hi": "दोस्तों की हँसी और सिनेमाघर का रूमाल हँसने और रोने को दर्शाते हैं।",
+    "hu": "A barátok mosolya nevetést, a moziban használt zsebkendő sírást mutat.",
+    "id": "Senyum kedua teman menunjukkan tawa, sedangkan saputangan di bioskop menunjukkan tangisan.",
+    "it": "I sorrisi degli amici mostrano il riso; il fazzoletto al cinema mostra il pianto.",
+    "ja": "友達の笑顔と映画館でのハンカチが、笑う動作と泣く動作を示します。",
+    "nb": "Vennenes smil viser latter, og lommetørkleet på kino viser gråt.",
+    "pl": "Uśmiechy przyjaciół pokazują śmiech, a chusteczka w kinie płacz.",
+    "pt": "Os sorrisos dos amigos mostram o riso; o lenço no cinema mostra o choro.",
+    "ro": "Zâmbetele prietenilor arată râsul, iar batista la cinema arată plânsul.",
+    "ru": "Улыбки друзей показывают смех, а платок в кинотеатре — плач.",
+    "sk": "Úsmevy priateľov ukazujú smiech, vreckovka v kine plač.",
+    "es": "Las sonrisas de los amigos muestran la risa; el pañuelo en el cine muestra el llanto.",
+    "th": "รอยยิ้มของเพื่อนสื่อถึงเสียงหัวเราะ ผ้าเช็ดหน้าในโรงหนังสื่อถึงการร้องไห้",
+    "tr": "Arkadaşların gülümsemeleri gülmeyi, sinemadaki mendil ağlamayı gösterir.",
+    "uk": "Усмішки друзів показують сміх, а хустинка в кінотеатрі — плач.",
+    "vi": "Nụ cười của hai người bạn thể hiện tiếng cười; khăn tay ở rạp phim thể hiện việc khóc."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "feelings-laugh-cry-identify",
+    "options": [
+      "feelings/feelings_05_warau.webp",
+      "feelings/feelings_06_naku.webp"
+    ],
+    "answerId": "feelings/feelings_05_warau.webp"
+  }
+}

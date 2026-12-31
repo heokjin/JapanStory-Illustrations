@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-feelings-tired-sleepy",
+  "topicId": "feelings",
+  "compare": "tired-sleepy",
+  "title": {
+    "en": "Tiredness and sleepiness",
+    "ko": "피로와 졸음",
+    "ar": "التعب والنعاس",
+    "zh": "疲劳与困倦",
+    "cs": "Únava a ospalost",
+    "nl": "Vermoeidheid en slaperigheid",
+    "fi": "Väsymys ja uneliaisuus",
+    "fr": "Fatigue et somnolence",
+    "he": "עייפות ונמנום",
+    "hi": "थकान और नींद",
+    "hu": "Fáradtság és álmosság",
+    "id": "Kelelahan dan kantuk",
+    "it": "Stanchezza e sonnolenza",
+    "ja": "疲れる・眠い",
+    "nb": "Tretthet og søvnighet",
+    "pl": "Zmęczenie i senność",
+    "pt": "Cansaço e sonolência",
+    "ro": "Oboseală și somnolență",
+    "ru": "Усталость и сонливость",
+    "sk": "Únava a ospalosť",
+    "es": "Cansancio y sueño",
+    "th": "ความเหนื่อยและความง่วง",
+    "tr": "Yorgunluk ve uykululuk",
+    "uk": "Втома й сонливість",
+    "vi": "Mệt mỏi và buồn ngủ"
+  },
+  "pictureRefs": [
+    "feelings/feelings_11_tsukareru.webp",
+    "feelings/feelings_12_nemui.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "feelings/feelings_11_tsukareru.webp",
+      "highlight": [
+        "疲れた"
+      ]
+    },
+    {
+      "pictureId": "feelings/feelings_12_nemui.webp",
+      "highlight": [
+        "眠い"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Leg rubbing after walking suggests fatigue; yawning at breakfast suggests sleepiness. Both can occur together.",
+    "ko": "걷고 나서 다리를 주무르는 모습은 피로를, 아침 식탁의 하품은 졸음을 암시한다. 두 감정은 함께 나타날 수 있다.",
+    "ar": "تدليك الساق بعد المشي يوحي بالتعب، والتثاؤب عند الإفطار يوحي بالنعاس. قد يجتمعان.",
+    "zh": "走路后揉腿暗示疲劳，吃早餐时打哈欠暗示困倦。两者可能同时发生。",
+    "cs": "Masáž nohy po chůzi naznačuje únavu; zívání u snídaně ospalost. Obojí se může objevit zároveň.",
+    "nl": "Het wrijven over het been na het lopen wijst op vermoeidheid; gapen bij het ontbijt op slaperigheid. Beide kunnen samengaan.",
+    "fi": "Jalan hierominen kävelyn jälkeen viittaa väsymykseen, haukottelu aamiaisella uneliaisuuteen. Molemmat voivat esiintyä yhtä aikaa.",
+    "fr": "Se masser la jambe après la marche évoque la fatigue; bâiller au petit déjeuner, la somnolence. Les deux peuvent coexister.",
+    "he": "עיסוי הרגל אחרי הליכה מרמז על עייפות, ופיהוק בארוחת הבוקר על נמנום. אפשר לחוש את שניהם יחד.",
+    "hi": "चलने के बाद पैर मलना थकान का, नाश्ते के समय जम्हाई नींद का संकेत है। दोनों साथ हो सकते हैं।",
+    "hu": "A láb dörzsölése séta után fáradtságot, a reggeli ásítás álmosságot jelez. A kettő egyszerre is előfordulhat.",
+    "id": "Mengusap kaki setelah berjalan menunjukkan kelelahan; menguap saat sarapan menunjukkan kantuk. Keduanya bisa terjadi bersamaan.",
+    "it": "Massaggiarsi la gamba dopo la camminata suggerisce stanchezza; sbadigliare a colazione suggerisce sonnolenza. Possono coesistere.",
+    "ja": "歩いた後に脚をさする様子は疲れを、朝食時のあくびは眠気を示唆します。両方が同時に起こることもあります。",
+    "nb": "Å gni beinet etter å ha gått antyder tretthet; gjesping ved frokosten antyder søvnighet. Begge kan oppstå samtidig.",
+    "pl": "Masowanie nogi po chodzeniu sugeruje zmęczenie; ziewanie przy śniadaniu senność. Oba mogą wystąpić jednocześnie.",
+    "pt": "Massagear a perna depois de caminhar sugere cansaço; bocejar ao café da manhã sugere sono. Ambos podem ocorrer juntos.",
+    "ro": "Masarea piciorului după mers sugerează oboseală; căscatul la micul dejun sugerează somnolență. Ambele pot apărea împreună.",
+    "ru": "Растирание ноги после ходьбы намекает на усталость, зевота за завтраком — на сонливость. Они могут сочетаться.",
+    "sk": "Masáž nohy po chôdzi naznačuje únavu; zívanie pri raňajkách ospalosť. Oboje môže nastať naraz.",
+    "es": "Masajearse la pierna después de caminar sugiere cansancio; bostezar al desayunar sugiere sueño. Ambos pueden coexistir.",
+    "th": "การนวดขาหลังเดินสื่อถึงความเหนื่อย การหาวตอนกินมื้อเช้าสื่อถึงความง่วง ทั้งสองอย่างเกิดพร้อมกันได้",
+    "tr": "Yürüyüşten sonra bacağı ovmak yorgunluğu, kahvaltıda esnemek uykululuğu düşündürür. İkisi birlikte görülebilir.",
+    "uk": "Розтирання ноги після ходьби свідчить про втому, позіхання за сніданком — про сонливість. Вони можуть поєднуватися.",
+    "vi": "Xoa chân sau khi đi bộ gợi sự mệt mỏi; ngáp lúc ăn sáng gợi buồn ngủ. Cả hai có thể xảy ra cùng lúc."
+  },
+  "mode": "explain"
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-studyroom-listening-speaking",
+  "topicId": "studyroom",
+  "compare": "listening-speaking",
+  "title": {
+    "en": "Listen to Japanese with earphones / Speak Japanese with a friend",
+    "ko": "이어폰으로 일본어를 듣는다 / 친구와 일본어로 이야기한다",
+    "ar": "يستمع إلى اليابانية بسماعات الأذن / يتحدث باليابانية مع صديق",
+    "zh": "用耳机听日语 / 和朋友用日语交谈",
+    "cs": "Poslouchat japonštinu se sluchátky / Mluvit s kamarádem japonsky",
+    "nl": "Met oordopjes naar Japans luisteren / Japans spreken met een vriend",
+    "fi": "Kuunnella japania kuulokkeilla / Puhua japania ystävän kanssa",
+    "fr": "Écouter du japonais avec des écouteurs / Parler japonais avec un ami",
+    "he": "להאזין ליפנית באוזניות / לדבר יפנית עם חבר",
+    "hi": "ईयरफ़ोन से जापानी सुनना / दोस्त से जापानी में बात करना",
+    "hu": "Fülhallgatóval japán beszédet hallgatni / Japánul beszélni egy baráttal",
+    "id": "Mendengarkan bahasa Jepang dengan earphone / Berbicara dalam bahasa Jepang dengan teman",
+    "it": "Ascoltare il giapponese con gli auricolari / Parlare in giapponese con un amico",
+    "ja": "聞く / 話す",
+    "nb": "Lytte til japansk med øretelefoner / Snakke japansk med en venn",
+    "pl": "Słuchać japońskiego przez słuchawki / Rozmawiać po japońsku z przyjacielem",
+    "pt": "Ouvir japonês com fones de ouvido / Falar em japonês com um amigo",
+    "ro": "A asculta japoneză la căști / A vorbi japoneză cu un prieten",
+    "ru": "Слушать японскую речь в наушниках / Говорить с другом по-японски",
+    "sk": "Počúvať japončinu cez slúchadlá / Rozprávať sa s kamarátom po japonsky",
+    "es": "Escuchar japonés con auriculares / Hablar en japonés con un amigo",
+    "th": "ฟังภาษาญี่ปุ่นผ่านหูฟัง / พูดภาษาญี่ปุ่นกับเพื่อน",
+    "tr": "Kulaklıkla Japonca dinlemek / Arkadaşla Japonca konuşmak",
+    "uk": "Слухати японську в навушниках / Розмовляти японською з другом",
+    "vi": "Nghe tiếng Nhật bằng tai nghe / Nói chuyện bằng tiếng Nhật với bạn"
+  },
+  "pictureRefs": [
+    "studyroom/studyroom_03_kiku.webp",
+    "studyroom/studyroom_04_hanasu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "studyroom/studyroom_03_kiku.webp",
+      "highlight": [
+        "聞く"
+      ]
+    },
+    {
+      "pictureId": "studyroom/studyroom_04_hanasu.webp",
+      "highlight": [
+        "話す"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The earbud and closed mouth suggest listening; the open mouth and facing a friend suggest speaking. The Japanese language is specified in the examples.",
+    "ko": "이어폰과 다문 입은 듣기, 친구를 향해 열린 입과 손짓은 말하기의 단서다. 일본어라는 내용은 예문에서 알 수 있다.",
+    "ar": "سماعة الأذن والفم المغلق يدلان على الاستماع، والفم المفتوح والإشارة نحو الصديق يدلان على الكلام. تحدد الأمثلة أن اللغة هي اليابانية.",
+    "zh": "耳机和闭着的嘴提示在听，面向朋友张嘴并打手势提示在说。例句说明使用的是日语。",
+    "cs": "Sluchátko a zavřená ústa naznačují poslech, otevřená ústa a gesto k příteli mluvení. Japonštinu určuje věta.",
+    "nl": "Het oordopje en de gesloten mond wijzen op luisteren; de open mond en het gebaar naar een vriend op spreken. De voorbeelden noemen Japans.",
+    "fi": "Kuuloke ja suljettu suu viittaavat kuunteluun, avoin suu ja ele ystävälle puhumiseen. Esimerkit kertovat kieleksi japanin.",
+    "fr": "L'écouteur et la bouche fermée évoquent l'écoute ; la bouche ouverte et le geste vers l'ami évoquent la parole. Les exemples précisent la langue japonaise.",
+    "he": "האוזנייה והפה הסגור מעידים על האזנה, והפה הפתוח והמחווה כלפי החבר על דיבור. המשפטים מציינים שהשפה היא יפנית.",
+    "hi": "ईयरफ़ोन और बंद मुँह सुनने का संकेत हैं, खुले मुँह से दोस्त की ओर इशारा करना बोलने का। उदाहरण बताते हैं कि भाषा जापानी है।",
+    "hu": "A fülhallgató és csukott száj hallgatásra, a nyitott száj és barát felé tett gesztus beszédre utal. A példák jelzik a japán nyelvet.",
+    "id": "Earphone dan mulut tertutup menandakan mendengarkan; mulut terbuka dan isyarat ke teman menandakan berbicara. Contoh menyebut bahasa Jepang.",
+    "it": "L'auricolare e la bocca chiusa suggeriscono ascolto; la bocca aperta e il gesto verso l'amico suggeriscono conversazione. Gli esempi precisano che la lingua è il giapponese.",
+    "ja": "イヤホンと閉じた口は聞く動作、友達に向けた口と身振りは話す動作の手がかりだ。日本語であることは例文に示される。",
+    "nb": "Øretelefonen og lukket munn tyder på lytting; åpen munn og en gest mot en venn tyder på samtale. Eksemplene oppgir japansk.",
+    "pl": "Słuchawka i zamknięte usta sugerują słuchanie, otwarte usta i gest do przyjaciela rozmowę. Przykłady wskazują język japoński.",
+    "pt": "O fone e a boca fechada sugerem que está ouvindo; a boca aberta e o gesto para o amigo sugerem fala. Os exemplos indicam que o idioma é japonês.",
+    "ro": "Casca și gura închisă sugerează ascultarea; gura deschisă și gestul către prieten sugerează vorbirea. Exemplele precizează limba japoneză.",
+    "ru": "Наушник и закрытый рот подсказывают слушание, открытый рот и жест к другу — разговор. В примерах указан японский язык.",
+    "sk": "Slúchadlo a zatvorené ústa naznačujú počúvanie, otvorené ústa a gesto k priateľovi hovorenie. Príklady určujú japončinu.",
+    "es": "El auricular y la boca cerrada sugieren escucha; la boca abierta y el gesto hacia un amigo sugieren conversación. Los ejemplos indican que es japonés.",
+    "th": "หูฟังและปากที่ปิดบ่งบอกการฟัง ปากที่เปิดและท่าทางต่อเพื่อนบ่งบอกการพูด ประโยคตัวอย่างระบุว่าเป็นภาษาญี่ปุ่น",
+    "tr": "Kulaklık ve kapalı ağız dinlemeyi, açık ağız ve arkadaşa doğru el hareketi konuşmayı gösterir. Örnekler dilin Japonca olduğunu belirtir.",
+    "uk": "Навушник і закритий рот вказують на слухання, відкритий рот і жест до друга — на розмову. Приклади уточнюють, що це японська.",
+    "vi": "Tai nghe và miệng khép gợi ý việc nghe; miệng mở và cử chỉ hướng về bạn gợi ý việc nói. Ví dụ xác định ngôn ngữ là tiếng Nhật."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "studyroom-listening-speaking-identify",
+    "options": [
+      "studyroom/studyroom_03_kiku.webp",
+      "studyroom/studyroom_04_hanasu.webp"
+    ],
+    "answerId": "studyroom/studyroom_04_hanasu.webp"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "compare-studyroom-teacher-learner",
+  "topicId": "studyroom",
+  "compare": "teacher-learner",
+  "title": {
+    "en": "The teacher teaches Japanese / Learn Japanese from the teacher",
+    "ko": "선생님이 일본어를 가르친다 / 선생님에게 일본어를 배운다",
+    "ar": "يدرّس المعلم اللغة اليابانية / يتعلم اليابانية من المعلم",
+    "zh": "老师教日语 / 跟老师学日语",
+    "cs": "Učitel vyučuje japonštinu / Učit se japonštinu od učitele",
+    "nl": "De docent geeft Japanse les / Japans leren van de docent",
+    "fi": "Opettaja opettaa japania / Oppia japania opettajalta",
+    "fr": "Le professeur enseigne le japonais / Apprendre le japonais auprès du professeur",
+    "he": "המורה מלמד יפנית / ללמוד יפנית מהמורה",
+    "hi": "शिक्षक जापानी सिखाते हैं / शिक्षक से जापानी सीखना",
+    "hu": "A tanár japánt tanít / Japánul tanulni a tanártól",
+    "id": "Guru mengajar bahasa Jepang / Belajar bahasa Jepang dari guru",
+    "it": "L'insegnante insegna il giapponese / Imparare il giapponese dall'insegnante",
+    "ja": "教える / 習う",
+    "nb": "Læreren underviser i japansk / Lære japansk av læreren",
+    "pl": "Nauczyciel uczy japońskiego / Uczyć się japońskiego od nauczyciela",
+    "pt": "O professor ensina japonês / Aprender japonês com o professor",
+    "ro": "Profesorul predă japoneza / A învăța japoneză de la profesor",
+    "ru": "Учитель преподаёт японский язык / Учить японский язык у учителя",
+    "sk": "Učiteľ vyučuje japončinu / Učiť sa japončinu od učiteľa",
+    "es": "El profesor enseña japonés / Aprender japonés del profesor",
+    "th": "ครูสอนภาษาญี่ปุ่น / เรียนภาษาญี่ปุ่นจากครู",
+    "tr": "Öğretmen Japonca öğretir / Öğretmenden Japonca öğrenmek",
+    "uk": "Учитель викладає японську / Вивчати японську в учителя",
+    "vi": "Giáo viên dạy tiếng Nhật / Học tiếng Nhật từ giáo viên"
+  },
+  "pictureRefs": [
+    "studyroom/studyroom_05_oshieru.webp",
+    "studyroom/studyroom_06_narau.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "studyroom/studyroom_05_oshieru.webp",
+      "highlight": [
+        "先生が",
+        "教える"
+      ]
+    },
+    {
+      "pictureId": "studyroom/studyroom_06_narau.webp",
+      "highlight": [
+        "先生に",
+        "習う"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The teacher points to a picture while the learner watches or repeats. 教える describes the teacher's action; 習う describes the learner's action.",
+    "ko": "교사는 그림을 가리키고 학습자는 보거나 따라 말한다. 教える는 교사의 행동, 習う는 학습자의 행동이다.",
+    "ar": "يشير المعلم إلى صورة وينظر المتعلم إليها أو يكرر الكلام. يشير 教える إلى فعل المعلم و習う إلى فعل المتعلم.",
+    "zh": "老师指着图片，学习者看着或跟读。教える描述老师的行为，習う描述学习者的行为。",
+    "cs": "Učitel ukazuje na obrázek, žák sleduje nebo opakuje. 教える popisuje činnost učitele, 習う činnost žáka.",
+    "nl": "De docent wijst naar een afbeelding; de leerling kijkt of spreekt na. 教える beschrijft wat de docent doet, 習う wat de leerling doet.",
+    "fi": "Opettaja osoittaa kuvaa, oppija katsoo tai toistaa. 教える kuvaa opettajan toimintaa ja 習う oppijan toimintaa.",
+    "fr": "Le professeur montre une image, l'élève regarde ou répète. 教える décrit l'action du professeur, 習う celle de l'élève.",
+    "he": "המורה מצביע על תמונה והלומד מתבונן או חוזר אחריו. 教える מתאר את פעולת המורה ו־習う את פעולת הלומד.",
+    "hi": "शिक्षक चित्र दिखाते हैं और विद्यार्थी देखता या दोहराता है। 教える शिक्षक का काम है, 習う विद्यार्थी का।",
+    "hu": "A tanár képre mutat, a tanuló figyel vagy ismétel. 教える a tanár, 習う a tanuló cselekvése.",
+    "id": "Guru menunjuk gambar, murid memperhatikan atau menirukan. 教える adalah tindakan guru, 習う tindakan murid.",
+    "it": "L'insegnante indica un'immagine, l'allievo osserva o ripete. 教える descrive l'azione del docente, 習う quella dell'allievo.",
+    "ja": "先生は絵を指し、学習者は見たりまねして話したりする。教えるは先生側、習うは学習者側の動作だ。",
+    "nb": "Læreren peker på et bilde mens eleven ser eller gjentar. 教える beskriver lærerens handling, 習う elevens.",
+    "pl": "Nauczyciel wskazuje obrazek, uczeń patrzy lub powtarza. 教える opisuje działanie nauczyciela, 習う ucznia.",
+    "pt": "O professor aponta uma figura e o aluno observa ou repete. 教える descreve a ação do professor, 習う a do aluno.",
+    "ro": "Profesorul arată o imagine, elevul privește sau repetă. 教える descrie acțiunea profesorului, 習う pe cea a elevului.",
+    "ru": "Учитель показывает картинку, учащийся смотрит или повторяет. 教える — действие учителя, 習う — действие учащегося.",
+    "sk": "Učiteľ ukazuje na obrázok, žiak sleduje alebo opakuje. 教える opisuje činnosť učiteľa, 習う činnosť žiaka.",
+    "es": "El profesor señala una imagen y el alumno mira o repite. 教える describe la acción del profesor y 習う la del alumno.",
+    "th": "ครูชี้ภาพ ผู้เรียนดูหรือพูดตาม 教える คือการกระทำของครู ส่วน 習う คือการกระทำของผู้เรียน",
+    "tr": "Öğretmen resmi gösterir, öğrenci bakar veya tekrar eder. 教える öğretmenin, 習う öğrencinin eylemidir.",
+    "uk": "Учитель показує малюнок, учень дивиться або повторює. 教える описує дію вчителя, 習う — дію учня.",
+    "vi": "Giáo viên chỉ vào hình, học viên nhìn hoặc nhắc lại. 教える diễn tả hành động của giáo viên, 習う của học viên."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "studyroom-teacher-learner-identify",
+    "options": [
+      "studyroom/studyroom_05_oshieru.webp",
+      "studyroom/studyroom_06_narau.webp"
+    ],
+    "answerId": "studyroom/studyroom_05_oshieru.webp"
+  }
+}

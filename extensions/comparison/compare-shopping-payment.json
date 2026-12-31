@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-shopping-payment",
+  "topicId": "shopping",
+  "compare": "payment",
+  "title": {
+    "en": "Pay in cash / Pay by card",
+    "ko": "현금으로 계산하다 / 카드로 계산하다",
+    "ar": "الدفع نقدًا / الدفع بالبطاقة",
+    "zh": "用现金付款 / 用银行卡付款",
+    "cs": "Zaplatit v hotovosti / Zaplatit kartou",
+    "nl": "Contant betalen / Met een kaart betalen",
+    "fi": "Maksaa käteisellä / Maksaa kortilla",
+    "fr": "Payer en espèces / Payer par carte",
+    "he": "לשלם במזומן / לשלם בכרטיס",
+    "hi": "नकद भुगतान करना / कार्ड से भुगतान करना",
+    "hu": "Készpénzzel fizetni / Kártyával fizetni",
+    "id": "Membayar tunai / Membayar dengan kartu",
+    "it": "Pagare in contanti / Pagare con la carta",
+    "ja": "現金で支払う / カードで支払う",
+    "nb": "Betale kontant / Betale med kort",
+    "pl": "Zapłacić gotówką / Zapłacić kartą",
+    "pt": "Pagar em dinheiro / Pagar com cartão",
+    "ro": "A plăti în numerar / A plăti cu cardul",
+    "ru": "Платить наличными / Платить картой",
+    "sk": "Zaplatiť v hotovosti / Zaplatiť kartou",
+    "es": "Pagar en efectivo / Pagar con tarjeta",
+    "th": "จ่ายด้วยเงินสด / จ่ายด้วยบัตร",
+    "tr": "Nakit ödemek / Kartla ödemek",
+    "uk": "Платити готівкою / Платити карткою",
+    "vi": "Thanh toán bằng tiền mặt / Thanh toán bằng thẻ"
+  },
+  "pictureRefs": [
+    "shopping/shopping_01_genkin.webp",
+    "shopping/shopping_02_kaado.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "shopping/shopping_01_genkin.webp",
+      "highlight": [
+        "現金"
+      ]
+    },
+    {
+      "pictureId": "shopping/shopping_02_kaado.webp",
+      "highlight": [
+        "カード"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The coins and the card show different payment methods. The particle で marks the means of payment.",
+    "ko": "동전과 카드는 다른 결제 수단을 보여 준다. 조사 で는 결제 수단을 나타낸다.",
+    "ar": "توضح النقود المعدنية والبطاقة وسيلتين مختلفتين للدفع. تشير الأداة で إلى وسيلة الدفع.",
+    "zh": "硬币和银行卡表示不同的付款方式。助词で表示付款手段。",
+    "cs": "Mince a karta ukazují různé způsoby placení. Částice で vyjadřuje platební prostředek.",
+    "nl": "Munten en de kaart tonen verschillende betaalmiddelen. Het partikel で duidt het betaalmiddel aan.",
+    "fi": "Kolikot ja kortti osoittavat eri maksutapoja. Partikkeli で ilmaisee maksuvälineen.",
+    "fr": "Les pièces et la carte montrent deux moyens de paiement. La particule で indique le moyen utilisé.",
+    "he": "המטבעות והכרטיס מציגים אמצעי תשלום שונים. המילית で מציינת את אמצעי התשלום.",
+    "hi": "सिक्के और कार्ड भुगतान के अलग साधन दिखाते हैं। で भुगतान का साधन बताता है।",
+    "hu": "Az érmék és a kártya kétféle fizetési módot mutatnak. A で partikula a fizetőeszközt jelöli.",
+    "id": "Koin dan kartu menunjukkan cara pembayaran yang berbeda. Partikel で menandai alat pembayaran.",
+    "it": "Le monete e la carta mostrano due mezzi di pagamento. La particella で indica il mezzo usato.",
+    "ja": "硬貨とカードは異なる支払い手段を表す。助詞「で」は手段を示す。",
+    "nb": "Mynter og kort viser ulike betalingsmåter. Partikkelen で angir betalingsmiddelet.",
+    "pl": "Monety i karta pokazują różne sposoby płacenia. Partykuła で wskazuje środek płatności.",
+    "pt": "As moedas e o cartão mostram meios de pagamento diferentes. A partícula で indica o meio de pagamento.",
+    "ro": "Monedele și cardul arată modalități diferite de plată. Particula で indică mijlocul de plată.",
+    "ru": "Монеты и карта показывают разные способы оплаты. Частица で обозначает средство оплаты.",
+    "sk": "Mince a karta ukazujú rôzne spôsoby platenia. Častica で označuje platobný prostriedok.",
+    "es": "Las monedas y la tarjeta muestran medios de pago distintos. La partícula で indica el medio de pago.",
+    "th": "เหรียญกับบัตรแสดงวิธีจ่ายเงินที่ต่างกัน คำช่วย で บอกวิธีการจ่ายเงิน",
+    "tr": "Madeni paralar ve kart farklı ödeme yollarını gösterir. で ilgeci ödeme aracını belirtir.",
+    "uk": "Монети й картка показують різні способи оплати. Частка で позначає засіб оплати.",
+    "vi": "Tiền xu và thẻ thể hiện hai cách thanh toán khác nhau. Trợ từ で chỉ phương tiện thanh toán."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "shopping-payment-identify",
+    "options": [
+      "shopping/shopping_01_genkin.webp",
+      "shopping/shopping_02_kaado.webp"
+    ],
+    "answerId": "shopping/shopping_01_genkin.webp"
+  }
+}

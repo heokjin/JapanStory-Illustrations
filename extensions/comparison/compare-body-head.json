@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-body-head",
+  "topicId": "body",
+  "compare": "head",
+  "title": {
+    "en": "Bow to the other person / Tilt your head",
+    "ko": "상대에게 고개 숙여 인사한다 / 고개를 갸웃한다",
+    "ar": "ينحني تحيةً للشخص الآخر / يميل رأسه إلى الجانب",
+    "zh": "向对方鞠躬 / 歪着头",
+    "cs": "Uklonit se druhému člověku / Naklonit hlavu na stranu",
+    "nl": "Voor de ander buigen / Het hoofd schuin houden",
+    "fi": "Kumartaa toiselle henkilölle / Kallistaa päätä sivulle",
+    "fr": "S’incliner devant l’autre personne / Pencher la tête sur le côté",
+    "he": "לקוד קידה לאדם שממול / להטות את הראש הצידה",
+    "hi": "सामने वाले व्यक्ति को झुककर अभिवादन करना / सिर को एक तरफ झुकाना",
+    "hu": "Meghajolni a másik személy előtt / Oldalra billenteni a fejet",
+    "id": "Membungkuk kepada lawan bicara / Memiringkan kepala",
+    "it": "Inchinarsi davanti all’altra persona / Inclinare la testa di lato",
+    "ja": "お辞儀をする / 首をかしげる",
+    "nb": "Bøye seg for den andre personen / Legge hodet på skakke",
+    "pl": "Ukłonić się drugiej osobie / Przechylić głowę na bok",
+    "pt": "Curvar-se diante da outra pessoa / Inclinar a cabeça para o lado",
+    "ro": "A se înclina în fața celeilalte persoane / A înclina capul într-o parte",
+    "ru": "Поклониться собеседнику / Наклонить голову набок",
+    "sk": "Pokloniť sa druhému človeku / Nakloniť hlavu nabok",
+    "es": "Hacer una reverencia a la otra persona / Inclinar la cabeza hacia un lado",
+    "th": "โค้งคำนับอีกฝ่าย / เอียงศีรษะไปด้านข้าง",
+    "tr": "Karşısındaki kişiye eğilerek selam vermek / Başını yana eğmek",
+    "uk": "Вклонитися співрозмовнику / Нахилити голову набік",
+    "vi": "Cúi chào người đối diện / Nghiêng đầu sang một bên"
+  },
+  "pictureRefs": [
+    "body/body_07_ojigi.webp",
+    "body/body_08_kashigeru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "body/body_07_ojigi.webp",
+      "highlight": [
+        "お辞儀をする"
+      ]
+    },
+    {
+      "pictureId": "body/body_08_kashigeru.webp",
+      "highlight": [
+        "首をかしげる"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "In お辞儀をする, the upper body bends toward the other person; in 首をかしげる, the head tilts sideways as the torso stays upright.",
+    "ko": "お辞儀をする는 상대 쪽으로 상체를 숙이고, 首をかしげる는 몸을 세운 채 고개를 옆으로 기울인다.",
+    "ar": "في お辞儀をする ينحني الجذع نحو الشخص الآخر، وفي 首をかしげる يميل الرأس جانبًا مع استقامة الجذع.",
+    "zh": "お辞儀をする 是向对方弯腰鞠躬，首をかしげる 是身体保持直立、头向一侧倾斜。",
+    "cs": "Při お辞儀をする se trup sklání k druhé osobě, při 首をかしげる se hlava naklání do strany a trup zůstává vzpřímený.",
+    "nl": "Bij お辞儀をする buigt het bovenlichaam naar de ander; bij 首をかしげる helt het hoofd opzij terwijl de romp rechtop blijft.",
+    "fi": "お辞儀をする tarkoittaa ylävartalon kumartamista toista kohti, 首をかしげる pään kallistamista sivulle vartalon pysyessä suorana.",
+    "fr": "Dans お辞儀をする, le buste s’incline vers l’autre ; dans 首をかしげる, seule la tête penche sur le côté tandis que le buste reste droit.",
+    "he": "ב־お辞儀をする פלג הגוף העליון מתכופף כלפי האדם השני, וב־首をかしげる הראש נוטה הצידה כשהגוף זקוף.",
+    "hi": "お辞儀をする में धड़ सामने वाले की ओर झुकता है, जबकि 首をかしげる में धड़ सीधा और सिर एक तरफ झुका होता है।",
+    "hu": "お辞儀をする esetén a felsőtest a másik felé hajlik, 首をかしげる esetén a fej oldalra billen, miközben a törzs egyenes marad.",
+    "id": "Dalam お辞儀をする tubuh bagian atas membungkuk kepada lawan bicara; dalam 首をかしげる kepala miring ke samping tetapi badan tetap tegak.",
+    "it": "In お辞儀をする il busto si piega verso l’altra persona; in 首をかしげる la testa si inclina di lato e il busto resta dritto.",
+    "ja": "お辞儀をするときは相手に向かって上半身を倒し、首をかしげるときは体を起こしたまま頭を横に傾けます。",
+    "nb": "Ved お辞儀をする bøyes overkroppen mot den andre; ved 首をかしげる legges hodet på skakke mens overkroppen holdes rett.",
+    "pl": "Przy お辞儀をする tułów pochyla się ku drugiej osobie, a przy 首をかしげる głowa przechyla się na bok przy wyprostowanym tułowiu.",
+    "pt": "Em お辞儀をする, o tronco inclina-se para a outra pessoa; em 首をかしげる, a cabeça inclina-se de lado com o tronco direito.",
+    "ro": "În お辞儀をする trunchiul se apleacă spre celălalt, iar în 首をかしげる capul se înclină lateral, cu trunchiul drept.",
+    "ru": "В お辞儀をする туловище наклоняется к собеседнику, а в 首をかしげる голова наклоняется набок при прямом туловище.",
+    "sk": "Pri お辞儀をする sa trup skláňa k druhej osobe, pri 首をかしげる sa hlava nakláňa nabok a trup zostáva vzpriamený.",
+    "es": "En お辞儀をする el torso se inclina hacia la otra persona; en 首をかしげる la cabeza se inclina de lado y el torso permanece recto.",
+    "th": "お辞儀をする คือโน้มลำตัวเข้าหาอีกฝ่าย ส่วน 首をかしげる คือเอียงศีรษะด้านข้างโดยลำตัวตั้งตรง",
+    "tr": "お辞儀をする sırasında gövde diğer kişiye doğru eğilir; 首をかしげる sırasında gövde dik kalırken baş yana eğilir.",
+    "uk": "У お辞儀をする тулуб нахиляється до співрозмовника, у 首をかしげる голова нахиляється набік, а тулуб залишається прямим.",
+    "vi": "Khi お辞儀をする, thân trên cúi về phía người đối diện; khi 首をかしげる, đầu nghiêng sang một bên còn thân vẫn thẳng."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "body-head-identify",
+    "options": [
+      "body/body_07_ojigi.webp",
+      "body/body_08_kashigeru.webp"
+    ],
+    "answerId": "body/body_08_kashigeru.webp"
+  }
+}

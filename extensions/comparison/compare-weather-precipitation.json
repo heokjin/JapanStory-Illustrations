@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-weather-precipitation",
+  "topicId": "weather",
+  "compare": "precipitation",
+  "title": {
+    "en": "It's raining / It's snowing",
+    "ko": "비가 내리고 있다 / 눈이 내리고 있다",
+    "ar": "المطر يهطل / الثلج يتساقط",
+    "zh": "正在下雨 / 正在下雪",
+    "cs": "Prší / Sněží",
+    "nl": "Het regent / Het sneeuwt",
+    "fi": "Sataa vettä / Sataa lunta",
+    "fr": "Il pleut / Il neige",
+    "he": "יורד גשם / יורד שלג",
+    "hi": "बारिश हो रही है / बर्फ गिर रही है",
+    "hu": "Esik az eső / Esik a hó",
+    "id": "Hujan sedang turun / Salju sedang turun",
+    "it": "Sta piovendo / Sta nevicando",
+    "ja": "雨が降っている / 雪が降っている",
+    "nb": "Det regner / Det snør",
+    "pl": "Pada deszcz / Pada śnieg",
+    "pt": "Está a chover / Está a nevar",
+    "ro": "Plouă / Ninge",
+    "ru": "Идёт дождь / Идёт снег",
+    "sk": "Prší / Sneží",
+    "es": "Está lloviendo / Está nevando",
+    "th": "ฝนกำลังตก / หิมะกำลังตก",
+    "tr": "Yağmur yağıyor / Kar yağıyor",
+    "uk": "Іде дощ / Іде сніг",
+    "vi": "Trời đang mưa / Tuyết đang rơi"
+  },
+  "pictureRefs": [
+    "weather/weather_03_ame.webp",
+    "weather/weather_04_yuki.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "weather/weather_03_ame.webp",
+      "highlight": [
+        "雨"
+      ]
+    },
+    {
+      "pictureId": "weather/weather_04_yuki.webp",
+      "highlight": [
+        "雪"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Falling water and ripples indicate 雨; white flakes and accumulated snow indicate 雪.",
+    "ko": "떨어지는 물방울과 물결은 雨, 흰 눈송이와 쌓인 눈은 雪의 단서다.",
+    "ar": "قطرات الماء والتموجات تدل على «雨»، والرقائق البيضاء والثلج المتراكم يدلان على «雪».",
+    "zh": "下落的水滴和水波表示雨，白色雪花和积雪表示雪。",
+    "cs": "Padající kapky a vlnky ukazují 雨; bílé vločky a sněhová pokrývka ukazují 雪.",
+    "nl": "Vallende druppels en rimpels wijzen op 雨; witte vlokken en opgehoopte sneeuw op 雪.",
+    "fi": "Putoavat vesipisarat ja renkaat viittaavat sanaan 雨; valkoiset hiutaleet ja lumikertymä sanaan 雪.",
+    "fr": "Les gouttes et les ondulations indiquent 雨; les flocons blancs et la neige accumulée indiquent 雪.",
+    "he": "טיפות נופלות ואדוות מעידות על 雨, ופתיתים לבנים ושלג שהצטבר מעידים על 雪.",
+    "hi": "गिरती बूँदें और पानी की लहरें 雨 दिखाती हैं; सफ़ेद फाहे और जमी बर्फ 雪 दिखाते हैं।",
+    "hu": "A hulló vízcseppek és a vízgyűrűk az 雨, a fehér pelyhek és a felgyűlt hó a 雪 jelei.",
+    "id": "Tetesan air dan riak menunjukkan 雨; serpihan putih dan timbunan salju menunjukkan 雪.",
+    "it": "Gocce e increspature indicano 雨; fiocchi bianchi e neve accumulata indicano 雪.",
+    "ja": "落ちる水滴と波紋は雨、白い雪片と積もった雪は雪の手がかりです。",
+    "nb": "Fallende dråper og ringer i vannet viser 雨; hvite fnugg og snø som har lagt seg viser 雪.",
+    "pl": "Spadające krople i kręgi na wodzie wskazują na 雨; białe płatki i zalegający śnieg na 雪.",
+    "pt": "Gotas que caem e ondulações indicam 雨; flocos brancos e neve acumulada indicam 雪.",
+    "ro": "Picăturile și undele indică 雨; fulgii albi și zăpada depusă indică 雪.",
+    "ru": "Падающие капли и круги на воде указывают на 雨, белые хлопья и снежный покров — на 雪.",
+    "sk": "Padajúce kvapky a kruhy na vode naznačujú 雨; biele vločky a nahromadený sneh naznačujú 雪.",
+    "es": "Las gotas y las ondas indican 雨; los copos blancos y la nieve acumulada indican 雪.",
+    "th": "หยดน้ำที่ตกลงมาและวงคลื่นบ่งบอกถึง 雨 ส่วนเกล็ดสีขาวและหิมะที่ทับถมบ่งบอกถึง 雪",
+    "tr": "Düşen damlalar ve su halkaları 雨, beyaz taneler ve biriken kar 雪 için ipucudur.",
+    "uk": "Краплі, що падають, і кола на воді вказують на 雨, білі сніжинки й сніговий покрив — на 雪.",
+    "vi": "Giọt nước đang rơi và gợn sóng cho thấy 雨; bông tuyết trắng và tuyết đọng cho thấy 雪."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "weather-precipitation-identify",
+    "options": [
+      "weather/weather_03_ame.webp",
+      "weather/weather_04_yuki.webp"
+    ],
+    "answerId": "weather/weather_04_yuki.webp"
+  }
+}

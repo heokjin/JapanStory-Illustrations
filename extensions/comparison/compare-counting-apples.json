@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-counting-apples",
+  "topicId": "counting",
+  "compare": "apples",
+  "title": {
+    "en": "One apple / Six apples",
+    "ko": "사과 한 개와 여섯 개",
+    "ar": "تفاحة واحدة وست تفاحات",
+    "zh": "一个苹果和六个苹果",
+    "cs": "Jedno a šest jablek",
+    "nl": "Eén en zes appels",
+    "fi": "Yksi ja kuusi omenaa",
+    "fr": "Une et six pommes",
+    "he": "תפוח אחד ושישה תפוחים",
+    "hi": "एक और छह सेब",
+    "hu": "Egy és hat alma",
+    "id": "Satu dan enam apel",
+    "it": "Una mela e sei mele",
+    "ja": "りんごの数（一個・六個）",
+    "nb": "Ett og seks epler",
+    "pl": "Jedno i sześć jabłek",
+    "pt": "Uma e seis maçãs",
+    "ro": "Un măr și șase mere",
+    "ru": "Одно и шесть яблок",
+    "sk": "Jedno a šesť jabĺk",
+    "es": "Una manzana y seis manzanas",
+    "th": "แอปเปิลหนึ่งลูกและหกลูก",
+    "tr": "Bir ve altı elma",
+    "uk": "Одне і шість яблук",
+    "vi": "Một và sáu quả táo"
+  },
+  "pictureRefs": [
+    "counting/counting_11_ikko.webp",
+    "counting/counting_12_rokko.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "counting/counting_11_ikko.webp",
+      "highlight": [
+        "一個"
+      ]
+    },
+    {
+      "pictureId": "counting/counting_12_rokko.webp",
+      "highlight": [
+        "六個"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Individual objects such as apples can use 個. 一個 is read いっこ and 六個 is read ろっこ.",
+    "ko": "사과 같은 개별 물건은 個로 셀 수 있습니다. 一個는 いっこ, 六個는 ろっこ로 읽습니다.",
+    "ar": "يمكن عدّ الأشياء المفردة مثل التفاح باستخدام 個. تُقرأ 一個 هكذا いっこ وتُقرأ 六個 هكذا ろっこ.",
+    "zh": "苹果等单个物品可以用個来计数。一個读作いっこ，六個读作ろっこ。",
+    "cs": "Jednotlivé předměty jako jablka lze počítat pomocí 個. 一個 se čte いっこ a 六個 ろっこ.",
+    "nl": "Losse voorwerpen zoals appels kun je tellen met 個. 一個 spreek je uit als いっこ en 六個 als ろっこ.",
+    "fi": "Yksittäiset esineet, kuten omenat, voidaan laskea käyttäen sanaa 個. 一個 luetaan いっこ ja 六個 ろっこ.",
+    "fr": "Les objets individuels comme les pommes peuvent se compter avec 個. 一個 se lit いっこ et 六個 se lit ろっこ.",
+    "he": "עצמים בודדים כמו תפוחים אפשר לספור בעזרת 個. את 一個 קוראים いっこ ואת 六個 קוראים ろっこ.",
+    "hi": "सेब जैसी अलग-अलग चीज़ों के लिए 個 का प्रयोग कर सकते हैं। 一個 को いっこ और 六個 को ろっこ पढ़ते हैं।",
+    "hu": "Az önálló tárgyakhoz, például almákhoz, 個 használható. 一個 olvasata いっこ, 六個 olvasata ろっこ.",
+    "id": "Benda satuan seperti apel dapat dihitung dengan 個. 一個 dibaca いっこ dan 六個 dibaca ろっこ.",
+    "it": "Gli oggetti singoli come le mele si possono contare con 個. 一個 si legge いっこ e 六個 si legge ろっこ.",
+    "ja": "りんごのような一つ一つの物は「個」で数えられます。一個は「いっこ」、六個は「ろっこ」と読みます。",
+    "nb": "Enkeltgjenstander som epler kan telles med 個. 一個 leses いっこ og 六個 leses ろっこ.",
+    "pl": "Pojedyncze przedmioty, takie jak jabłka, można liczyć za pomocą 個. 一個 czyta się いっこ, a 六個 ろっこ.",
+    "pt": "Objetos individuais como maçãs podem ser contados com 個. 一個 lê-se いっこ e 六個 lê-se ろっこ.",
+    "ro": "Obiectele individuale precum merele se pot număra cu 個. 一個 se citește いっこ, iar 六個 ろっこ.",
+    "ru": "Отдельные предметы, например яблоки, можно считать с 個. 一個 читается いっこ, а 六個 — ろっこ.",
+    "sk": "Jednotlivé predmety, napríklad jablká, možno počítať pomocou 個. 一個 sa číta いっこ a 六個 ろっこ.",
+    "es": "Los objetos individuales como las manzanas se pueden contar con 個. 一個 se lee いっこ y 六個 se lee ろっこ.",
+    "th": "สิ่งของเป็นลูกหรือชิ้นอย่างแอปเปิลใช้ 個 ในการนับได้ 一個 อ่านว่า いっこ และ 六個 อ่านว่า ろっこ",
+    "tr": "Elma gibi tek tek nesneler 個 ile sayılabilir. 一個, いっこ; 六個, ろっこ diye okunur.",
+    "uk": "Окремі предмети, як-от яблука, можна лічити за допомогою 個. 一個 читається いっこ, а 六個 — ろっこ.",
+    "vi": "Các vật riêng lẻ như táo có thể được đếm bằng 個. 一個 đọc là いっこ, 六個 đọc là ろっこ."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "counting-apples-identify",
+    "options": [
+      "counting/counting_11_ikko.webp",
+      "counting/counting_12_rokko.webp"
+    ],
+    "answerId": "counting/counting_12_rokko.webp"
+  }
+}

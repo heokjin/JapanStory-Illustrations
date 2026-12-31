@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-transit-stairs-escalator",
+  "topicId": "transit",
+  "compare": "stairs-escalator",
+  "title": {
+    "en": "Go up the stairs / Ride the escalator",
+    "ko": "계단을 올라가다 / 에스컬레이터를 타다",
+    "ar": "صعود الدرج / ركوب السلم المتحرك",
+    "zh": "上楼梯 / 乘坐自动扶梯",
+    "cs": "Vyjít po schodech / Jet po eskalátoru",
+    "nl": "De trap oplopen / De roltrap nemen",
+    "fi": "Nousta portaita / Kulkea liukuportailla",
+    "fr": "Monter les escaliers / Prendre l’escalator",
+    "he": "לעלות במדרגות / לנסוע בדרגנוע",
+    "hi": "सीढ़ियाँ चढ़ना / एस्केलेटर पर चढ़ना",
+    "hu": "Felmenni a lépcsőn / Mozgólépcsőn utazni",
+    "id": "Naik tangga / Naik eskalator",
+    "it": "Salire le scale / Prendere la scala mobile",
+    "ja": "階段を上る / エスカレーターに乗る",
+    "nb": "Gå opp trappen / Ta rulletrappen",
+    "pl": "Wchodzić po schodach / Jechać schodami ruchomymi",
+    "pt": "Subir as escadas / Usar a escada rolante",
+    "ro": "A urca scările / A folosi scara rulantă",
+    "ru": "Подниматься по лестнице / Ехать на эскалаторе",
+    "sk": "Vyjsť po schodoch / Použiť eskalátor",
+    "es": "Subir las escaleras / Usar la escalera mecánica",
+    "th": "เดินขึ้นบันได / ขึ้นบันไดเลื่อน",
+    "tr": "Merdivenlerden çıkmak / Yürüyen merdivene binmek",
+    "uk": "Підніматися сходами / Їхати ескалатором",
+    "vi": "Đi lên cầu thang / Đi thang cuốn"
+  },
+  "pictureRefs": [
+    "transit/transit_07_kaidan.webp",
+    "transit/transit_08_esukareetaa.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "transit/transit_07_kaidan.webp",
+      "highlight": [
+        "階段"
+      ]
+    },
+    {
+      "pictureId": "transit/transit_08_esukareetaa.webp",
+      "highlight": [
+        "エスカレーター"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Feet climb fixed steps; the escalator carries standing passengers on moving steps.",
+    "ko": "고정된 계단은 발로 오르고 에스컬레이터는 움직이는 발판에 서서 이동한다.",
+    "ar": "تُصعد الدرجات الثابتة بالقدمين، ويحمل السلم المتحرك الركاب الواقفين.",
+    "zh": "固定楼梯靠脚步攀登，扶梯的移动踏板载着站立的乘客。",
+    "cs": "Po pevných schodech člověk stoupá, eskalátor veze stojící cestující.",
+    "nl": "Je loopt vaste treden op; de roltrap vervoert staande reizigers op bewegende treden.",
+    "fi": "Kiinteitä portaita noustaan askelin, liukuportaat kuljettavat seisovia matkustajia.",
+    "fr": "On monte les marches fixes à pied; l’escalator transporte les voyageurs debout.",
+    "he": "עולים במדרגות קבועות ברגל, והדרגנוע נושא נוסעים העומדים על מדרגות נעות.",
+    "hi": "स्थिर सीढ़ियाँ पैदल चढ़ते हैं, एस्केलेटर खड़े यात्रियों को चलती सीढ़ियों पर ले जाता है।",
+    "hu": "A lépcsőn fel kell lépni, a mozgólépcső álló utasokat szállít.",
+    "id": "Tangga tetap dinaiki dengan berjalan, eskalator membawa penumpang yang berdiri.",
+    "it": "Si salgono a piedi i gradini fissi; la scala mobile trasporta passeggeri in piedi.",
+    "ja": "階段は自分の足で上り、エスカレーターは動く段に立って移動する。",
+    "nb": "Man går opp faste trinn, mens rulletrappen frakter stående passasjerer.",
+    "pl": "Po stałych stopniach wchodzi się pieszo, ruchome schody przewożą stojących pasażerów.",
+    "pt": "Subimos os degraus fixos a pé; a escada rolante transporta passageiros em pé.",
+    "ro": "Treptele fixe se urcă pe jos, iar scara rulantă transportă pasagerii în picioare.",
+    "ru": "По неподвижным ступеням поднимаются пешком; эскалатор везёт стоящих пассажиров.",
+    "sk": "Po pevných schodoch sa kráča, eskalátor vezie stojacich cestujúcich.",
+    "es": "Los escalones fijos se suben a pie; la escalera mecánica transporta a pasajeros de pie.",
+    "th": "บันไดปกติต้องเดินขึ้นเอง บันไดเลื่อนพาผู้โดยสารที่ยืนอยู่ขึ้นไป",
+    "tr": "Sabit merdiven basamakları yürüyerek çıkılır, yürüyen merdiven ayakta duran yolcuları taşır.",
+    "uk": "Звичайними сходами йдуть пішки, ескалатор перевозить пасажирів, які стоять.",
+    "vi": "Cầu thang cố định phải bước lên, thang cuốn chở hành khách đứng trên các bậc di chuyển."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "transit-stairs-escalator-identify",
+    "options": [
+      "transit/transit_07_kaidan.webp",
+      "transit/transit_08_esukareetaa.webp"
+    ],
+    "answerId": "transit/transit_08_esukareetaa.webp"
+  }
+}

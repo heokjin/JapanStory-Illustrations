@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-studyroom-dictionary-eraser",
+  "topicId": "studyroom",
+  "compare": "dictionary-eraser",
+  "title": {
+    "en": "Look up a word in a dictionary / Erase characters with an eraser",
+    "ko": "사전에서 단어를 찾아본다 / 지우개로 글자를 지운다",
+    "ar": "يبحث عن كلمة في القاموس / يمحو الحروف بالممحاة",
+    "zh": "用词典查词 / 用橡皮擦掉字",
+    "cs": "Vyhledat slovo ve slovníku / Vygumovat znaky gumou",
+    "nl": "Een woord opzoeken in een woordenboek / Tekens uitgummen met een gum",
+    "fi": "Etsiä sana sanakirjasta / Pyyhkiä merkit pyyhekumilla",
+    "fr": "Chercher un mot dans un dictionnaire / Effacer des caractères avec une gomme",
+    "he": "לחפש מילה במילון / למחוק סימנים במחק",
+    "hi": "शब्दकोश में शब्द ढूँढ़ना / रबर से अक्षर मिटाना",
+    "hu": "Szót keresni a szótárban / Radírral kitörölni az írásjegyeket",
+    "id": "Mencari kata dalam kamus / Menghapus huruf dengan penghapus",
+    "it": "Cercare una parola nel dizionario / Cancellare i caratteri con la gomma",
+    "ja": "辞書 / 消しゴム",
+    "nb": "Slå opp et ord i en ordbok / Viske bort tegn med et viskelær",
+    "pl": "Sprawdzić słowo w słowniku / Wymazać znaki gumką",
+    "pt": "Procurar uma palavra no dicionário / Apagar caracteres com uma borracha",
+    "ro": "A căuta un cuvânt în dicționar / A șterge caracterele cu radiera",
+    "ru": "Искать слово в словаре / Стирать знаки ластиком",
+    "sk": "Vyhľadať slovo v slovníku / Vygumovať znaky gumou",
+    "es": "Buscar una palabra en el diccionario / Borrar caracteres con una goma",
+    "th": "ค้นหาคำศัพท์ในพจนานุกรม / ลบตัวอักษรด้วยยางลบ",
+    "tr": "Sözlükten bir kelimeye bakmak / Silgiyle karakterleri silmek",
+    "uk": "Шукати слово у словнику / Стирати знаки гумкою",
+    "vi": "Tra từ trong từ điển / Dùng tẩy xóa chữ"
+  },
+  "pictureRefs": [
+    "studyroom/studyroom_09_jisho.webp",
+    "studyroom/studyroom_10_keshigomu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "studyroom/studyroom_09_jisho.webp",
+      "highlight": [
+        "辞書"
+      ]
+    },
+    {
+      "pictureId": "studyroom/studyroom_10_keshigomu.webp",
+      "highlight": [
+        "消しゴム"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The thick indexed book is a dictionary, used for looking up words; the small white eraser removes pencil marks.",
+    "ko": "색인 홈이 있는 두꺼운 책은 단어를 찾는 사전이고, 작은 흰 지우개는 연필 자국을 지운다.",
+    "ar": "الكتاب السميك ذو الفهارس قاموس للبحث عن الكلمات، والممحاة البيضاء الصغيرة تمحو آثار القلم.",
+    "zh": "带索引的厚书是查词用的词典，小块白色橡皮用来擦铅笔痕迹。",
+    "cs": "Silná kniha s rejstříkem je slovník k vyhledávání slov, malá bílá guma maže stopy tužky.",
+    "nl": "Het dikke boek met register is een woordenboek; de kleine witte gum wist potloodsporen.",
+    "fi": "Paksu hakemistollinen kirja on sanakirja sanojen etsimiseen, pieni valkoinen pyyhekumi poistaa lyijykynän jälkiä.",
+    "fr": "Le gros livre à index est un dictionnaire pour chercher des mots ; la petite gomme blanche efface le crayon.",
+    "he": "הספר העבה עם האינדקס הוא מילון לחיפוש מילים, והמחק הלבן הקטן מוחק סימני עיפרון.",
+    "hi": "सूची वाला मोटा शब्दकोश शब्द खोजने के लिए है, छोटी सफ़ेद रबर पेंसिल के निशान मिटाती है।",
+    "hu": "A vastag, mutatófülekkel ellátott könyv a szavak keresésére szolgáló szótár, a kis fehér radír eltünteti a ceruzanyomot.",
+    "id": "Buku tebal berindeks adalah kamus untuk mencari kata; penghapus putih kecil menghilangkan bekas pensil.",
+    "it": "Il libro spesso con indice è un dizionario per cercare parole; la piccola gomma bianca cancella la matita.",
+    "ja": "索引のある厚い本は言葉を調べる辞書、小さな白い消しゴムは鉛筆の跡を消す道具だ。",
+    "nb": "Den tykke boken med register er en ordbok; det lille hvite viskelæret fjerner blyantstreker.",
+    "pl": "Gruba książka z indeksem to słownik do szukania słów; mała biała gumka usuwa ślady ołówka.",
+    "pt": "O livro grosso com índice é um dicionário para buscar palavras; a pequena borracha branca apaga traços de lápis.",
+    "ro": "Cartea groasă cu index este un dicționar pentru căutarea cuvintelor; radiera albă șterge urmele creionului.",
+    "ru": "Толстая книга с указателем — словарь для поиска слов, маленький белый ластик стирает карандашные следы.",
+    "sk": "Hrubá kniha s registrom je slovník na hľadanie slov; malá biela guma vymazáva stopy ceruzky.",
+    "es": "El libro grueso con índice es un diccionario para buscar palabras; la goma blanca pequeña borra trazos de lápiz.",
+    "th": "หนังสือหนาที่มีดัชนีคือพจนานุกรมสำหรับค้นคำ ยางลบสีขาวขนาดเล็กลบรอยดินสอ",
+    "tr": "Dizinli kalın kitap kelime aramaya yarayan sözlüktür; küçük beyaz silgi kalem izlerini siler.",
+    "uk": "Товста книжка з покажчиком — словник для пошуку слів, мала біла гумка стирає сліди олівця.",
+    "vi": "Cuốn sách dày có mục tra cứu là từ điển để tra từ; cục tẩy nhỏ màu trắng xóa dấu bút chì."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "studyroom-dictionary-eraser-identify",
+    "options": [
+      "studyroom/studyroom_09_jisho.webp",
+      "studyroom/studyroom_10_keshigomu.webp"
+    ],
+    "answerId": "studyroom/studyroom_09_jisho.webp"
+  }
+}

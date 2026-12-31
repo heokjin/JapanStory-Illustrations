@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-stay-packing",
+  "topicId": "stay",
+  "compare": "packing",
+  "title": {
+    "en": "Pack clothes into a bag / Take clothes out of a bag",
+    "ko": "가방에 옷을 채워 넣다 / 가방에서 옷을 꺼내다",
+    "ar": "أضع الملابس في الحقيبة / أخرج الملابس من الحقيبة",
+    "zh": "把衣服塞进行李包 / 从包里取出衣服",
+    "cs": "Napěchovat oblečení do tašky / Vyndat oblečení z tašky",
+    "nl": "Kleren in een tas stoppen / Kleren uit een tas halen",
+    "fi": "Pakata vaatteita laukkuun / Ottaa vaatteita laukusta",
+    "fr": "Ranger des vêtements dans un sac / Sortir des vêtements d'un sac",
+    "he": "לארוז בגדים בתיק / להוציא בגדים מתיק",
+    "hi": "बैग में कपड़े भरना / बैग से कपड़े निकालना",
+    "hu": "Ruhákat pakolni a táskába / Ruhákat kivenni a táskából",
+    "id": "Memasukkan pakaian ke dalam tas / Mengeluarkan pakaian dari tas",
+    "it": "Mettere i vestiti nella borsa / Tirare fuori i vestiti dalla borsa",
+    "ja": "服をかばんに詰める / かばんから服を取り出す",
+    "nb": "Pakke klær i en bag / Ta klær ut av en bag",
+    "pl": "Upakować ubrania w torbie / Wyjąć ubrania z torby",
+    "pt": "Arrumar roupa numa mala / Retirar roupa da mala",
+    "ro": "A îndesa haine în geantă / A scoate haine din geantă",
+    "ru": "Уложить одежду в сумку / Достать одежду из сумки",
+    "sk": "Natlačiť oblečenie do tašky / Vybrať oblečenie z tašky",
+    "es": "Meter ropa en una maleta / Sacar ropa de una maleta",
+    "th": "ยัดเสื้อผ้าใส่กระเป๋า / หยิบเสื้อผ้าออกจากกระเป๋า",
+    "tr": "Çantaya giysi yerleştirmek / Çantadan giysi çıkarmak",
+    "uk": "Спакувати одяг у сумку / Дістати одяг із сумки",
+    "vi": "Xếp quần áo vào túi / Lấy quần áo ra khỏi túi"
+  },
+  "pictureRefs": [
+    "stay/stay_11_tsumeru.webp",
+    "stay/stay_12_toridasu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "stay/stay_11_tsumeru.webp",
+      "highlight": [
+        "詰める"
+      ]
+    },
+    {
+      "pictureId": "stay/stay_12_toridasu.webp",
+      "highlight": [
+        "取り出す"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The hands press folded clothes into the bag or lift clothing above it. The sentence specifies the direction of movement.",
+    "ko": "손으로 접은 옷을 가방 안에 누르거나 위로 들어 올린다. 이동 방향은 문장이 알려 준다.",
+    "ar": "تضغط اليدان الملابس المطوية داخل الحقيبة أو ترفعانها فوقها. وتحدد الجملة اتجاه الحركة.",
+    "zh": "双手把叠好的衣服压入包内，或把衣服举到包上方。句子说明移动方向。",
+    "cs": "Ruce tlačí složené šaty do tašky nebo oděv zvedají nad ni. Směr pohybu určuje věta.",
+    "nl": "De handen duwen gevouwen kleren in de tas of tillen kleding erboven. De zin geeft de bewegingsrichting aan.",
+    "fi": "Kädet painavat viikattuja vaatteita laukkuun tai nostavat vaatteen sen ylle. Lause kertoo liikkeen suunnan.",
+    "fr": "Les mains tassent les vêtements pliés dans le sac ou soulèvent un vêtement au-dessus. La phrase précise le sens du mouvement.",
+    "he": "הידיים דוחסות בגדים מקופלים לתיק או מרימות בגד מעליו. המשפט קובע את כיוון התנועה.",
+    "hi": "हाथ मुड़े कपड़ों को बैग में दबाते हैं या कपड़ा ऊपर उठाते हैं। वाक्य गति की दिशा बताता है।",
+    "hu": "A kezek összehajtott ruhát nyomnak a táskába vagy ruhadarabot emelnek fölé. A mondat jelzi a mozgás irányát.",
+    "id": "Tangan menekan pakaian terlipat ke dalam tas atau mengangkat pakaian di atasnya. Kalimat menunjukkan arah gerakan.",
+    "it": "Le mani comprimono i vestiti piegati nella borsa o sollevano un indumento sopra di essa. La frase precisa la direzione del movimento.",
+    "ja": "手でたたんだ服をかばんの中に押し込むか、服を上に持ち上げる。動きの方向は文で示される。",
+    "nb": "Hendene presser brettede klær ned i bagen eller løfter et plagg over den. Setningen angir bevegelsesretningen.",
+    "pl": "Dłonie wciskają złożone ubrania do torby lub unoszą ubranie nad nią. Zdanie określa kierunek ruchu.",
+    "pt": "As mãos comprimem roupa dobrada na mala ou levantam uma peça acima dela. A frase indica a direção do movimento.",
+    "ro": "Mâinile apasă hainele împăturite în geantă sau ridică un articol deasupra ei. Propoziția precizează direcția mișcării.",
+    "ru": "Руки утрамбовывают сложенную одежду в сумку или поднимают вещь над ней. Направление движения уточняет предложение.",
+    "sk": "Ruky tlačia poskladané oblečenie do tašky alebo ho dvíhajú nad ňu. Smer pohybu určuje veta.",
+    "es": "Las manos presionan ropa doblada dentro de la maleta o levantan una prenda encima. La frase indica la dirección del movimiento.",
+    "th": "มือกดเสื้อผ้าที่พับแล้วลงในกระเป๋าหรือยกเสื้อขึ้นเหนือกระเป๋า ประโยคบอกทิศทางการเคลื่อนไหว",
+    "tr": "Eller katlı giysileri çantaya bastırır veya bir giysiyi yukarı kaldırır. Hareketin yönünü cümle belirtir.",
+    "uk": "Руки притискають складений одяг у сумці або піднімають річ над нею. Напрям руху уточнює речення.",
+    "vi": "Tay ấn quần áo gấp vào túi hoặc nhấc áo lên trên túi. Câu văn xác định hướng chuyển động."
+  },
+  "mode": "explain"
+}

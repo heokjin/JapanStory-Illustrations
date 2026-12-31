@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-shopping-packing-receipt",
+  "topicId": "shopping",
+  "compare": "packing-receipt",
+  "title": {
+    "en": "Put vegetables in a bag / Receive a receipt",
+    "ko": "봉투에 채소를 넣다 / 영수증을 받다",
+    "ar": "وضع الخضروات في كيس / استلام إيصال",
+    "zh": "把蔬菜装进袋子里 / 接过收据",
+    "cs": "Dát zeleninu do tašky / Převzít účtenku",
+    "nl": "Groenten in een tas doen / Een kassabon aannemen",
+    "fi": "Laittaa vihanneksia pussiin / Ottaa kuitti vastaan",
+    "fr": "Mettre des légumes dans un sac / Recevoir un ticket de caisse",
+    "he": "להכניס ירקות לשקית / לקבל קבלה",
+    "hi": "थैले में सब्ज़ियाँ रखना / रसीद लेना",
+    "hu": "Zöldséget tenni a zacskóba / Átvenni a nyugtát",
+    "id": "Memasukkan sayuran ke kantong / Menerima struk",
+    "it": "Mettere le verdure in un sacchetto / Ricevere lo scontrino",
+    "ja": "袋に野菜を入れる / レシートを受け取る",
+    "nb": "Legge grønnsaker i en pose / Ta imot en kvittering",
+    "pl": "Włożyć warzywa do torby / Odebrać paragon",
+    "pt": "Colocar legumes num saco / Receber um recibo",
+    "ro": "A pune legume într-o pungă / A primi bonul",
+    "ru": "Класть овощи в пакет / Получать чек",
+    "sk": "Vložiť zeleninu do tašky / Prevziať účtenku",
+    "es": "Poner verduras en una bolsa / Recibir un recibo",
+    "th": "ใส่ผักลงในถุง / รับใบเสร็จ",
+    "tr": "Sebzeleri poşete koymak / Fişi almak",
+    "uk": "Класти овочі в пакет / Отримувати чек",
+    "vi": "Cho rau vào túi / Nhận biên lai"
+  },
+  "pictureRefs": [
+    "shopping/shopping_11_fukuro.webp",
+    "shopping/shopping_12_reshiito.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "shopping/shopping_11_fukuro.webp",
+      "highlight": [
+        "袋"
+      ]
+    },
+    {
+      "pictureId": "shopping/shopping_12_reshiito.webp",
+      "highlight": [
+        "レシート"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A bag holds vegetables; a receipt is handed over at checkout as proof of purchase.",
+    "ko": "봉투에는 채소를 담고 영수증은 계산할 때 구매 증빙으로 받는다.",
+    "ar": "يوضع الخضار في الكيس، ويُسلَّم الإيصال عند الدفع إثباتًا للشراء.",
+    "zh": "袋子装蔬菜；结账时接过收据作为购买凭证。",
+    "cs": "Do tašky se ukládá zelenina, účtenka se předává při placení jako doklad o nákupu.",
+    "nl": "De tas bevat groenten; bij de kassa ontvang je een bon als aankoopbewijs.",
+    "fi": "Pussiin laitetaan vihanneksia; kuitti annetaan kassalla ostoksen todisteeksi.",
+    "fr": "Le sac contient des légumes ; le ticket remis à la caisse sert de preuve d'achat.",
+    "he": "בשקית שמים ירקות, ואת הקבלה מקבלים בקופה כהוכחת קנייה.",
+    "hi": "थैले में सब्ज़ियाँ रखी जाती हैं; खरीद के प्रमाण के रूप में रसीद मिलती है।",
+    "hu": "A zacskóba zöldség kerül; a pénztárnál a nyugta igazolja a vásárlást.",
+    "id": "Kantong berisi sayuran; struk diterima di kasir sebagai bukti pembelian.",
+    "it": "Il sacchetto contiene verdure; lo scontrino viene consegnato alla cassa come prova d'acquisto.",
+    "ja": "袋には野菜を入れ、会計では購入の証明としてレシートを受け取る。",
+    "nb": "Grønnsaker legges i posen; kvitteringen gis i kassen som kjøpsbevis.",
+    "pl": "Do torby wkłada się warzywa; przy kasie otrzymuje się paragon jako dowód zakupu.",
+    "pt": "O saco contém legumes; o recibo é entregue na caixa como comprovativo da compra.",
+    "ro": "În pungă se pun legume; la casă se primește bonul ca dovadă a cumpărăturii.",
+    "ru": "В пакет кладут овощи; чек получают на кассе как подтверждение покупки.",
+    "sk": "Do tašky sa vkladá zelenina; pri pokladni sa preberá účtenka ako doklad o nákupe.",
+    "es": "La bolsa contiene verduras; el recibo se entrega en la caja como justificante de compra.",
+    "th": "ถุงใช้ใส่ผัก ส่วนใบเสร็จได้รับที่จุดชำระเงินเพื่อเป็นหลักฐานการซื้อ",
+    "tr": "Torbaya sebze konur; fiş kasada alışverişin kanıtı olarak alınır.",
+    "uk": "У пакет кладуть овочі; чек отримують на касі як підтвердження покупки.",
+    "vi": "Túi đựng rau củ; biên lai được nhận ở quầy thanh toán làm bằng chứng mua hàng."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "shopping-packing-receipt-identify",
+    "options": [
+      "shopping/shopping_11_fukuro.webp",
+      "shopping/shopping_12_reshiito.webp"
+    ],
+    "answerId": "shopping/shopping_12_reshiito.webp"
+  }
+}

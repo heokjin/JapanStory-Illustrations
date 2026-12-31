@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-shopping-choose-compare",
+  "topicId": "shopping",
+  "compare": "choose-compare",
+  "title": {
+    "en": "Choose a red hat / Compare two hats",
+    "ko": "빨간 모자를 고르다 / 모자 두 개를 비교하다",
+    "ar": "اختيار قبعة حمراء / مقارنة قبعتين",
+    "zh": "挑选红帽子 / 比较两顶帽子",
+    "cs": "Vybrat červený klobouk / Porovnat dva klobouky",
+    "nl": "Een rode hoed kiezen / Twee hoeden vergelijken",
+    "fi": "Valita punainen hattu / Verrata kahta hattua",
+    "fr": "Choisir un chapeau rouge / Comparer deux chapeaux",
+    "he": "לבחור כובע אדום / להשוות בין שני כובעים",
+    "hi": "लाल टोपी चुनना / दो टोपियों की तुलना करना",
+    "hu": "Piros kalapot választani / Két kalapot összehasonlítani",
+    "id": "Memilih topi merah / Membandingkan dua topi",
+    "it": "Scegliere un cappello rosso / Confrontare due cappelli",
+    "ja": "赤い帽子を選ぶ / 二つの帽子を比べる",
+    "nb": "Velge en rød hatt / Sammenligne to hatter",
+    "pl": "Wybrać czerwony kapelusz / Porównać dwa kapelusze",
+    "pt": "Escolher um chapéu vermelho / Comparar dois chapéus",
+    "ro": "A alege o pălărie roșie / A compara două pălării",
+    "ru": "Выбирать красную шляпу / Сравнивать две шляпы",
+    "sk": "Vybrať červený klobúk / Porovnať dva klobúky",
+    "es": "Elegir un sombrero rojo / Comparar dos sombreros",
+    "th": "เลือกหมวกสีแดง / เปรียบเทียบหมวกสองใบ",
+    "tr": "Kırmızı bir şapka seçmek / İki şapkayı karşılaştırmak",
+    "uk": "Вибирати червоний капелюх / Порівнювати два капелюхи",
+    "vi": "Chọn mũ đỏ / So sánh hai chiếc mũ"
+  },
+  "pictureRefs": [
+    "shopping/shopping_07_erabu.webp",
+    "shopping/shopping_08_kuraberu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "shopping/shopping_07_erabu.webp",
+      "highlight": [
+        "選ぶ"
+      ]
+    },
+    {
+      "pictureId": "shopping/shopping_08_kuraberu.webp",
+      "highlight": [
+        "比べる"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Picking up one red hat shows a choice; holding two hats lets the customer compare them.",
+    "ko": "빨간 모자 하나를 집는 것은 선택이고 두 모자를 들고 보는 것은 비교이다.",
+    "ar": "التقاط قبعة حمراء واحدة اختيار، وحمل قبعتين يتيح المقارنة بينهما.",
+    "zh": "拿起一顶红帽子表示选择，手持两顶帽子表示比较。",
+    "cs": "Zvednutí červeného klobouku ukazuje výběr, držení dvou umožňuje porovnání.",
+    "nl": "Een rode hoed pakken is kiezen; twee hoeden vasthouden maakt vergelijken mogelijk.",
+    "fi": "Punaisen hatun poimiminen osoittaa valintaa, kahden hatun pitäminen vertailua.",
+    "fr": "Prendre un chapeau rouge montre le choix ; tenir deux chapeaux permet de les comparer.",
+    "he": "הרמת כובע אדום אחד מראה בחירה, והחזקת שני כובעים מאפשרת להשוות ביניהם.",
+    "hi": "एक लाल टोपी उठाना चुनाव दिखाता है; दो टोपियाँ पकड़ना तुलना दिखाता है।",
+    "hu": "Egy piros kalap felvétele választást jelez, két kalap kézben tartása összehasonlítást tesz lehetővé.",
+    "id": "Mengambil satu topi merah menunjukkan pilihan; memegang dua topi memungkinkan perbandingan.",
+    "it": "Prendere un cappello rosso mostra una scelta; tenerne due permette di confrontarli.",
+    "ja": "赤い帽子を一つ取るのは選ぶこと、二つの帽子を手に取って見るのは比べること。",
+    "nb": "Å ta en rød hatt viser et valg; å holde to hatter gjør det mulig å sammenligne dem.",
+    "pl": "Podniesienie jednego czerwonego kapelusza oznacza wybór, a trzymanie dwóch umożliwia porównanie.",
+    "pt": "Pegar num chapéu vermelho mostra uma escolha; segurar dois permite compará-los.",
+    "ro": "Ridicarea unei pălării roșii arată o alegere; ținerea a două permite compararea lor.",
+    "ru": "Взять одну красную шляпу — значит выбрать её; две шляпы в руках можно сравнить.",
+    "sk": "Zdvihnutie jedného červeného klobúka ukazuje výber, držanie dvoch umožňuje porovnanie.",
+    "es": "Coger un sombrero rojo muestra una elección; sostener dos permite compararlos.",
+    "th": "หยิบหมวกแดงหนึ่งใบแสดงการเลือก ถือหมวกสองใบเพื่อเปรียบเทียบ",
+    "tr": "Bir kırmızı şapkayı almak seçimdir; iki şapkayı tutmak karşılaştırmayı sağlar.",
+    "uk": "Взяти один червоний капелюх означає вибрати його; тримання двох дає змогу порівняти їх.",
+    "vi": "Cầm một chiếc mũ đỏ thể hiện sự lựa chọn; cầm hai chiếc để so sánh."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "shopping-choose-compare-identify",
+    "options": [
+      "shopping/shopping_07_erabu.webp",
+      "shopping/shopping_08_kuraberu.webp"
+    ],
+    "answerId": "shopping/shopping_08_kuraberu.webp"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-wear-sleeve-length",
+  "topicId": "wear",
+  "compare": "sleeve-length",
+  "title": {
+    "en": "He is wearing a short-sleeved T-shirt / He is wearing a long-sleeved T-shirt",
+    "ko": "그는 반소매 티셔츠를 입고 있다 / 그는 긴소매 티셔츠를 입고 있다",
+    "ar": "يرتدي قميصاً قصير الأكمام / يرتدي قميصاً طويل الأكمام",
+    "zh": "他穿着短袖T恤 / 他穿着长袖T恤",
+    "cs": "Má na sobě tričko s krátkým rukávem / Má na sobě tričko s dlouhým rukávem",
+    "nl": "Hij draagt een T-shirt met korte mouwen / Hij draagt een T-shirt met lange mouwen",
+    "fi": "Hänellä on lyhythihainen T-paita / Hänellä on pitkähihainen T-paita",
+    "fr": "Il porte un T-shirt à manches courtes / Il porte un T-shirt à manches longues",
+    "he": "הוא לובש חולצת טי עם שרוולים קצרים / הוא לובש חולצת טי עם שרוולים ארוכים",
+    "hi": "वह छोटी बाँहों वाली टी-शर्ट पहने है / वह लंबी बाँहों वाली टी-शर्ट पहने है",
+    "hu": "Rövid ujjú pólót visel / Hosszú ujjú pólót visel",
+    "id": "Dia memakai kaus lengan pendek / Dia memakai kaus lengan panjang",
+    "it": "Indossa una maglietta a maniche corte / Indossa una maglietta a maniche lunghe",
+    "ja": "半袖 / 長袖",
+    "nb": "Han har på seg en kortermet T-skjorte / Han har på seg en langermet T-skjorte",
+    "pl": "Ma na sobie T-shirt z krótkim rękawem / Ma na sobie T-shirt z długim rękawem",
+    "pt": "Ele está usando uma camiseta de manga curta / Ele está usando uma camiseta de manga longa",
+    "ro": "Poartă un tricou cu mâneci scurte / Poartă un tricou cu mâneci lungi",
+    "ru": "На нём футболка с короткими рукавами / На нём футболка с длинными рукавами",
+    "sk": "Má na sebe tričko s krátkym rukávom / Má na sebe tričko s dlhým rukávom",
+    "es": "Lleva una camiseta de manga corta / Lleva una camiseta de manga larga",
+    "th": "เขาสวมเสื้อยืดแขนสั้น / เขาสวมเสื้อยืดแขนยาว",
+    "tr": "Kısa kollu bir tişört giyiyor / Uzun kollu bir tişört giyiyor",
+    "uk": "На ньому футболка з короткими рукавами / На ньому футболка з довгими рукавами",
+    "vi": "Anh ấy đang mặc áo thun tay ngắn / Anh ấy đang mặc áo thun tay dài"
+  },
+  "pictureRefs": [
+    "wear/wear_07_hansode.webp",
+    "wear/wear_08_nagasode.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "wear/wear_07_hansode.webp",
+      "highlight": [
+        "半袖"
+      ]
+    },
+    {
+      "pictureId": "wear/wear_08_nagasode.webp",
+      "highlight": [
+        "長袖"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Short sleeves expose the forearms; long sleeves reach the wrists.",
+    "ko": "반소매는 팔뚝이 드러나고 긴소매는 손목까지 닿는다.",
+    "ar": "تكشف الأكمام القصيرة الساعدين وتصل الطويلة إلى الرسغين.",
+    "zh": "短袖露出前臂，长袖到达手腕。",
+    "cs": "Krátké rukávy odhalují předloktí, dlouhé sahají k zápěstí.",
+    "nl": "Korte mouwen laten de onderarmen vrij, lange mouwen reiken tot de polsen.",
+    "fi": "Lyhyet hihat jättävät kyynärvarret paljaiksi, pitkät ulottuvat ranteisiin.",
+    "fr": "Les manches courtes découvrent les avant-bras, les longues atteignent les poignets.",
+    "he": "שרוולים קצרים חושפים את האמות, ארוכים מגיעים לפרקי הידיים.",
+    "hi": "छोटी बाँहें अग्रबाहु खुली छोड़ती हैं, लंबी बाँहें कलाई तक पहुँचती हैं।",
+    "hu": "A rövid ujj szabadon hagyja az alkart, a hosszú csuklóig ér.",
+    "id": "Lengan pendek memperlihatkan lengan bawah, lengan panjang mencapai pergelangan.",
+    "it": "Le maniche corte scoprono gli avambracci, quelle lunghe arrivano ai polsi.",
+    "ja": "半袖は前腕が見え、長袖は手首まで届く。",
+    "nb": "Korte ermer viser underarmene, lange ermer når håndleddene.",
+    "pl": "Krótkie rękawy odsłaniają przedramiona, długie sięgają nadgarstków.",
+    "pt": "As mangas curtas deixam os antebraços à vista, as longas chegam aos pulsos.",
+    "ro": "Mânecile scurte lasă antebrațele libere, cele lungi ajung la încheieturi.",
+    "ru": "Короткие рукава открывают предплечья, длинные доходят до запястий.",
+    "sk": "Krátke rukávy odhaľujú predlaktia, dlhé siahajú po zápästia.",
+    "es": "Las mangas cortas dejan los antebrazos al descubierto, las largas llegan a las muñecas.",
+    "th": "แขนสั้นเผยให้เห็นแขนท่อนล่าง แขนยาวคลุมถึงข้อมือ",
+    "tr": "Kısa kollar ön kolları açık bırakır, uzun kollar bileklere ulaşır.",
+    "uk": "Короткі рукави відкривають передпліччя, довгі сягають зап’ясть.",
+    "vi": "Tay áo ngắn để lộ cẳng tay, tay áo dài tới cổ tay."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "wear-sleeve-length-identify",
+    "options": [
+      "wear/wear_07_hansode.webp",
+      "wear/wear_08_nagasode.webp"
+    ],
+    "answerId": "wear/wear_08_nagasode.webp"
+  }
+}

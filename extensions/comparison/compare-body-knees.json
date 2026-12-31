@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-body-knees",
+  "topicId": "body",
+  "compare": "knees",
+  "title": {
+    "en": "Bend your knees / Straighten your knees",
+    "ko": "무릎을 굽힌다 / 무릎을 편다",
+    "ar": "يثني ركبتيه / يمد ركبتيه",
+    "zh": "弯曲膝盖 / 伸直膝盖",
+    "cs": "Pokrčit kolena / Narovnat kolena",
+    "nl": "De knieën buigen / De knieën strekken",
+    "fi": "Koukistaa polvet / Suoristaa polvet",
+    "fr": "Plier les genoux / Tendre les genoux",
+    "he": "לכופף את הברכיים / ליישר את הברכיים",
+    "hi": "घुटने मोड़ना / घुटने सीधे करना",
+    "hu": "Behajlítani a térdeket / Kinyújtani a térdeket",
+    "id": "Menekuk lutut / Meluruskan lutut",
+    "it": "Piegare le ginocchia / Distendere le ginocchia",
+    "ja": "曲げる / 伸ばす",
+    "nb": "Bøye knærne / Strekke ut knærne",
+    "pl": "Zgiąć kolana / Wyprostować kolana",
+    "pt": "Dobrar os joelhos / Estender os joelhos",
+    "ro": "A îndoi genunchii / A îndrepta genunchii",
+    "ru": "Согнуть колени / Выпрямить колени",
+    "sk": "Pokrčiť kolená / Vystrieť kolená",
+    "es": "Doblar las rodillas / Estirar las rodillas",
+    "th": "งอเข่า / เหยียดเข่า",
+    "tr": "Dizlerini bükmek / Dizlerini düzleştirmek",
+    "uk": "Зігнути коліна / Випрямити коліна",
+    "vi": "Gập đầu gối / Duỗi thẳng đầu gối"
+  },
+  "pictureRefs": [
+    "body/body_05_mageru.webp",
+    "body/body_06_nobasu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "body/body_05_mageru.webp",
+      "highlight": [
+        "膝を曲げる"
+      ]
+    },
+    {
+      "pictureId": "body/body_06_nobasu.webp",
+      "highlight": [
+        "膝を伸ばす"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The knees form angles in 曲げる and are straight in 伸ばす. Both people are exercising on a mat.",
+    "ko": "曲げる는 무릎에 각이 생기고 伸ばす는 무릎이 곧게 펴진다. 두 사람 모두 매트 위에서 운동한다.",
+    "ar": "في 曲げる تتشكل زاوية عند الركبتين، وفي 伸ばす تستقيمان. كلاهما يتمرن على بساط.",
+    "zh": "曲げる 时双膝呈弯曲角度，伸ばす 时双膝伸直。两人都在垫子上锻炼。",
+    "cs": "Při 曲げる jsou kolena pokrčená, při 伸ばす narovnaná. Obě osoby cvičí na podložce.",
+    "nl": "Bij 曲げる zijn de knieën gebogen en bij 伸ばす recht. Beiden oefenen op een mat.",
+    "fi": "曲げる-asennossa polvet ovat koukussa, 伸ばす-asennossa suorina. Molemmat harjoittelevat matolla.",
+    "fr": "Les genoux sont pliés dans 曲げる et droits dans 伸ばす. Les deux personnes font des exercices sur un tapis.",
+    "he": "ב־曲げる הברכיים כפופות, וב־伸ばす הן ישרות. בשתי התמונות מתאמנים על מזרן.",
+    "hi": "曲げる में घुटने मुड़े हैं और 伸ばす में सीधे हैं। दोनों व्यक्ति चटाई पर व्यायाम कर रहे हैं।",
+    "hu": "曲げる esetén a térdek hajlítottak, 伸ばす esetén egyenesek. Mindketten matracon tornáznak.",
+    "id": "Pada 曲げる lutut ditekuk, sedangkan pada 伸ばす lutut lurus. Keduanya berolahraga di atas matras.",
+    "it": "In 曲げる le ginocchia sono piegate, in 伸ばす sono distese. Entrambe le persone si esercitano sul tappetino.",
+    "ja": "膝が曲がって角度がつくのが「曲げる」、まっすぐになるのが「伸ばす」です。どちらもマットの上で運動しています。",
+    "nb": "Knærne er bøyde ved 曲げる og rette ved 伸ばす. Begge trener på en matte.",
+    "pl": "Przy 曲げる kolana są zgięte, przy 伸ばす wyprostowane. Obie osoby ćwiczą na macie.",
+    "pt": "Os joelhos estão dobrados em 曲げる e estendidos em 伸ばす. Ambas as pessoas se exercitam num tapete.",
+    "ro": "Genunchii sunt îndoiți în 曲げる și drepți în 伸ばす. Ambele persoane fac exerciții pe saltea.",
+    "ru": "В 曲げる колени согнуты, в 伸ばす выпрямлены. Оба человека упражняются на коврике.",
+    "sk": "Pri 曲げる sú kolená pokrčené, pri 伸ばす vystreté. Obe osoby cvičia na podložke.",
+    "es": "En 曲げる las rodillas están dobladas y en 伸ばす están rectas. Ambas personas hacen ejercicio sobre una colchoneta.",
+    "th": "ใน 曲げる เข่างอเป็นมุม ส่วนใน 伸ばす เข่าเหยียดตรง ทั้งสองกำลังออกกำลังกายบนเสื่อ",
+    "tr": "曲げる sırasında dizler bükülür, 伸ばす sırasında düzleşir. İkisi de mat üzerinde egzersiz yapar.",
+    "uk": "У 曲げる коліна зігнуті, у 伸ばす випрямлені. Обидві людини вправляються на килимку.",
+    "vi": "Khi 曲げる, đầu gối gập lại; khi 伸ばす, đầu gối duỗi thẳng. Cả hai đều đang tập luyện trên thảm."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "body-knees-identify",
+    "options": [
+      "body/body_05_mageru.webp",
+      "body/body_06_nobasu.webp"
+    ],
+    "answerId": "body/body_05_mageru.webp"
+  }
+}

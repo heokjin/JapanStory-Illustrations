@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-counting-plates",
+  "topicId": "counting",
+  "compare": "plates",
+  "title": {
+    "en": "One plate / Two plates",
+    "ko": "접시 한 개와 두 개",
+    "ar": "طبق واحد وطبقان",
+    "zh": "一个盘子和两个盘子",
+    "cs": "Jeden a dva talíře",
+    "nl": "Eén en twee borden",
+    "fi": "Yksi ja kaksi lautasta",
+    "fr": "Une et deux assiettes",
+    "he": "צלחת אחת ושתי צלחות",
+    "hi": "एक और दो प्लेटें",
+    "hu": "Egy és két tányér",
+    "id": "Satu dan dua piring",
+    "it": "Un piatto e due piatti",
+    "ja": "皿の数（一枚・二枚）",
+    "nb": "Én og to tallerkener",
+    "pl": "Jeden i dwa talerze",
+    "pt": "Um e dois pratos",
+    "ro": "O farfurie și două farfurii",
+    "ru": "Одна и две тарелки",
+    "sk": "Jeden a dva taniere",
+    "es": "Un plato y dos platos",
+    "th": "จานหนึ่งใบและสองใบ",
+    "tr": "Bir ve iki tabak",
+    "uk": "Одна і дві тарілки",
+    "vi": "Một và hai cái đĩa"
+  },
+  "pictureRefs": [
+    "counting/counting_05_ichimai.webp",
+    "counting/counting_06_nimai.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "counting/counting_05_ichimai.webp",
+      "highlight": [
+        "一枚"
+      ]
+    },
+    {
+      "pictureId": "counting/counting_06_nimai.webp",
+      "highlight": [
+        "二枚"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Flat objects such as plates use 枚. 一枚 is read いちまい and 二枚 is read にまい.",
+    "ko": "한국어로 접시는 한 개, 두 개라고 세지만 일본어에서는 납작한 물건을 세는 枚를 씁니다. 一枚는 いちまい, 二枚는 にまい로 읽습니다.",
+    "ar": "تُعدّ الأشياء المسطحة مثل الأطباق باستخدام 枚. تُقرأ 一枚 هكذا いちまい وتُقرأ 二枚 هكذا にまい.",
+    "zh": "盘子等扁平物品用枚来计数。一枚读作いちまい，二枚读作にまい。",
+    "cs": "Ploché předměty jako talíře se počítají pomocí 枚. 一枚 se čte いちまい a 二枚 にまい.",
+    "nl": "Platte voorwerpen zoals borden tel je met 枚. 一枚 spreek je uit als いちまい en 二枚 als にまい.",
+    "fi": "Litteät esineet, kuten lautaset, lasketaan käyttäen sanaa 枚. 一枚 luetaan いちまい ja 二枚 にまい.",
+    "fr": "Les objets plats comme les assiettes se comptent avec 枚. 一枚 se lit いちまい et 二枚 se lit にまい.",
+    "he": "עצמים שטוחים כמו צלחות סופרים בעזרת 枚. את 一枚 קוראים いちまい ואת 二枚 קוראים にまい.",
+    "hi": "प्लेट जैसी चपटी चीज़ों के लिए 枚 का प्रयोग होता है। 一枚 को いちまい और 二枚 को にまい पढ़ते हैं।",
+    "hu": "A lapos tárgyakat, például a tányérokat 枚 segítségével számoljuk. 一枚 olvasata いちまい, 二枚 olvasata にまい.",
+    "id": "Benda pipih seperti piring dihitung dengan 枚. 一枚 dibaca いちまい dan 二枚 dibaca にまい.",
+    "it": "Gli oggetti piatti come i piatti si contano con 枚. 一枚 si legge いちまい e 二枚 si legge にまい.",
+    "ja": "皿のような平たい物は「枚」で数えます。一枚は「いちまい」、二枚は「にまい」と読みます。",
+    "nb": "Flate ting som tallerkener telles med 枚. 一枚 leses いちまい og 二枚 leses にまい.",
+    "pl": "Płaskie przedmioty, takie jak talerze, liczy się za pomocą 枚. 一枚 czyta się いちまい, a 二枚 にまい.",
+    "pt": "Objetos planos, como pratos, contam-se com 枚. 一枚 lê-se いちまい e 二枚 lê-se にまい.",
+    "ro": "Obiectele plate precum farfuriile se numără cu 枚. 一枚 se citește いちまい, iar 二枚 にまい.",
+    "ru": "Плоские предметы, например тарелки, считают с 枚. 一枚 читается いちまい, а 二枚 — にまい.",
+    "sk": "Ploché predmety, napríklad taniere, sa počítajú pomocou 枚. 一枚 sa číta いちまい a 二枚 にまい.",
+    "es": "Los objetos planos como los platos se cuentan con 枚. 一枚 se lee いちまい y 二枚 se lee にまい.",
+    "th": "สิ่งของแบนอย่างจานใช้ 枚 ในการนับ 一枚 อ่านว่า いちまい และ 二枚 อ่านว่า にまい",
+    "tr": "Tabak gibi yassı nesneler 枚 ile sayılır. 一枚, いちまい; 二枚, にまい diye okunur.",
+    "uk": "Пласкі предмети, наприклад тарілки, лічать за допомогою 枚. 一枚 читається いちまい, а 二枚 — にまい.",
+    "vi": "Vật phẳng như đĩa được đếm bằng 枚. 一枚 đọc là いちまい, 二枚 đọc là にまい."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "counting-plates-identify",
+    "options": [
+      "counting/counting_05_ichimai.webp",
+      "counting/counting_06_nimai.webp"
+    ],
+    "answerId": "counting/counting_05_ichimai.webp"
+  }
+}

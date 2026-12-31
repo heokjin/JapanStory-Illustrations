@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-transit-station-facilities",
+  "topicId": "transit",
+  "compare": "station-facilities",
+  "title": {
+    "en": "Buy a ticket from a ticket machine / Pass through the ticket gate",
+    "ko": "발매기에서 승차권을 사다 / 개찰구를 통과하다",
+    "ar": "شراء تذكرة من آلة بيع التذاكر / المرور عبر بوابة التذاكر",
+    "zh": "在自动售票机买票 / 通过检票口",
+    "cs": "Koupit jízdenku v automatu / Projít turniketem",
+    "nl": "Een kaartje kopen bij de kaartautomaat / Door het toegangspoortje gaan",
+    "fi": "Ostaa lippu automaatista / Kulkea lippuportin läpi",
+    "fr": "Acheter un billet à un distributeur / Franchir le portillon de contrôle",
+    "he": "לקנות כרטיס במכונת הכרטיסים / לעבור בשער הכרטיסים",
+    "hi": "टिकट मशीन से टिकट खरीदना / टिकट गेट से होकर जाना",
+    "hu": "Jegyet venni a jegyautomatából / Áthaladni a beléptetőkapun",
+    "id": "Membeli tiket di mesin tiket / Melewati gerbang tiket",
+    "it": "Comprare un biglietto alla biglietteria automatica / Passare attraverso il varco di controllo",
+    "ja": "券売機で切符を買う / 改札口を通る",
+    "nb": "Kjøpe billett i en billettautomat / Gå gjennom billettsperren",
+    "pl": "Kupić bilet w automacie biletowym / Przejść przez bramkę biletową",
+    "pt": "Comprar uma passagem na máquina de bilhetes / Passar pela catraca",
+    "ro": "A cumpăra un bilet de la automat / A trece de poarta de acces",
+    "ru": "Купить билет в билетном автомате / Пройти через турникет",
+    "sk": "Kúpiť lístok v automate / Prejsť cez turniket",
+    "es": "Comprar un billete en la máquina expendedora / Pasar por el torno de acceso",
+    "th": "ซื้อตั๋วจากเครื่องขายตั๋ว / ผ่านประตูตรวจตั๋ว",
+    "tr": "Bilet makinesinden bilet almak / Bilet turnikesinden geçmek",
+    "uk": "Купити квиток у квитковому автоматі / Пройти через турнікет",
+    "vi": "Mua vé ở máy bán vé / Đi qua cổng soát vé"
+  },
+  "pictureRefs": [
+    "transit/transit_03_kenbaiki.webp",
+    "transit/transit_04_kaisatsuguchi.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "transit/transit_03_kenbaiki.webp",
+      "highlight": [
+        "券売機"
+      ]
+    },
+    {
+      "pictureId": "transit/transit_04_kaisatsuguchi.webp",
+      "highlight": [
+        "改札口"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A ticket machine sells tickets; a gate controls passage into the station.",
+    "ko": "발매기는 표를 파는 기계이고 개찰구는 역의 출입을 확인하는 시설이다.",
+    "ar": "تبيع آلة التذاكر التذاكر، وتتحكم البوابة في المرور إلى المحطة.",
+    "zh": "售票机出售车票，检票口控制车站通行。",
+    "cs": "Automat prodává jízdenky, turniket řídí průchod do stanice.",
+    "nl": "Een automaat verkoopt kaartjes en een poortje controleert de doorgang.",
+    "fi": "Lippuautomaatti myy lippuja, lippuportti valvoo kulkua asemalle.",
+    "fr": "Le distributeur vend des billets et le portillon contrôle le passage en gare.",
+    "he": "מכונת הכרטיסים מוכרת כרטיסים, ושער הכרטיסים מווסת את המעבר לתחנה.",
+    "hi": "मशीन टिकट बेचती है और गेट स्टेशन में आने-जाने का मार्ग नियंत्रित करता है।",
+    "hu": "A jegyautomata jegyet ad el, a kapu szabályozza a belépést.",
+    "id": "Mesin tiket menjual tiket, gerbang mengatur akses ke stasiun.",
+    "it": "La biglietteria automatica vende biglietti; il varco controlla l’accesso alla stazione.",
+    "ja": "券売機は切符を売る機械で、改札口は通行を確認する場所だ。",
+    "nb": "Billettautomaten selger billetter, sperren kontrollerer passasjen inn på stasjonen.",
+    "pl": "Automat sprzedaje bilety, bramka kontroluje przejście na stację.",
+    "pt": "A máquina vende passagens, e a catraca controla o acesso à estação.",
+    "ro": "Automatul vinde bilete, iar poarta controlează accesul în stație.",
+    "ru": "Билетный автомат продаёт билеты, турникет контролирует проход на станцию.",
+    "sk": "Automat predáva lístky, turniket kontroluje prechod do stanice.",
+    "es": "La máquina vende billetes y el torno controla el paso a la estación.",
+    "th": "เครื่องขายตั๋วใช้ซื้อตั๋ว ส่วนประตูตรวจตั๋วควบคุมการผ่านเข้าสถานี",
+    "tr": "Bilet makinesi bilet satar, turnike istasyona geçişi denetler.",
+    "uk": "Автомат продає квитки, турнікет контролює прохід на станцію.",
+    "vi": "Máy bán vé dùng để mua vé, cổng soát vé kiểm soát lối vào ga."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "transit-station-facilities-identify",
+    "options": [
+      "transit/transit_03_kenbaiki.webp",
+      "transit/transit_04_kaisatsuguchi.webp"
+    ],
+    "answerId": "transit/transit_04_kaisatsuguchi.webp"
+  }
+}

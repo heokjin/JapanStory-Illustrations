@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-stay-arrival-departure",
+  "topicId": "stay",
+  "compare": "arrival-departure",
+  "title": {
+    "en": "Check in at a hotel / Check out of a hotel",
+    "ko": "호텔에 체크인하다 / 호텔에서 체크아웃하다",
+    "ar": "أسجّل الوصول إلى الفندق / أسجّل المغادرة من الفندق",
+    "zh": "在酒店办理入住 / 办理酒店退房",
+    "cs": "Přihlásit se v hotelu / Odhlásit se z hotelu",
+    "nl": "Inchecken bij een hotel / Uitchecken bij een hotel",
+    "fi": "Kirjautua sisään hotelliin / Kirjautua ulos hotellista",
+    "fr": "S'enregistrer à l'hôtel / Faire le check-out de l'hôtel",
+    "he": "לבצע צ׳ק־אין במלון / לבצע צ׳ק־אאוט מהמלון",
+    "hi": "होटल में चेक इन करना / होटल से चेक आउट करना",
+    "hu": "Bejelentkezni a szállodába / Kijelentkezni a szállodából",
+    "id": "Check-in di hotel / Check-out dari hotel",
+    "it": "Fare il check-in in hotel / Fare il check-out dall'hotel",
+    "ja": "ホテルにチェックインする / ホテルをチェックアウトする",
+    "nb": "Sjekke inn på hotellet / Sjekke ut av hotellet",
+    "pl": "Zameldować się w hotelu / Wymeldować się z hotelu",
+    "pt": "Fazer o check-in no hotel / Fazer o check-out do hotel",
+    "ro": "A face check-in la hotel / A face check-out de la hotel",
+    "ru": "Заселиться в гостиницу / Выселиться из гостиницы",
+    "sk": "Ubytovať sa v hoteli / Odhlásiť sa z hotela",
+    "es": "Registrarse en el hotel / Registrar la salida del hotel",
+    "th": "เช็กอินที่โรงแรม / เช็กเอาต์จากโรงแรม",
+    "tr": "Otele giriş yapmak / Otelden çıkış yapmak",
+    "uk": "Заселитися в готель / Виселитися з готелю",
+    "vi": "Làm thủ tục nhận phòng khách sạn / Làm thủ tục trả phòng khách sạn"
+  },
+  "pictureRefs": [
+    "stay/stay_03_chekkuin.webp",
+    "stay/stay_04_chekkuauto.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "stay/stay_03_chekkuin.webp",
+      "highlight": [
+        "ホテルに"
+      ]
+    },
+    {
+      "pictureId": "stay/stay_04_chekkuauto.webp",
+      "highlight": [
+        "ホテルを"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The clerk hands over the key on arrival; the guest returns it on departure.",
+    "ko": "도착할 때 직원이 열쇠를 건네고, 떠날 때 손님이 반납한다.",
+    "ar": "تناول الموظفة المفتاح عند الوصول ويعيده الضيف عند المغادرة.",
+    "zh": "入住时工作人员递钥匙，退房时客人归还钥匙。",
+    "cs": "Při příjezdu recepční předává klíč, při odjezdu ho host vrací.",
+    "nl": "Bij aankomst geeft de receptionist de sleutel, bij vertrek geeft de gast hem terug.",
+    "fi": "Saapuessa virkailija antaa avaimen, lähtiessä vieras palauttaa sen.",
+    "fr": "À l'arrivée, l'employée remet la clé ; au départ, la cliente la rend.",
+    "he": "בהגעה הפקידה מוסרת את המפתח, ובעזיבה האורחת מחזירה אותו.",
+    "hi": "आने पर कर्मचारी चाबी देती है, जाते समय मेहमान उसे लौटाती है।",
+    "hu": "Érkezéskor a recepciós átadja a kulcsot, távozáskor a vendég visszaadja.",
+    "id": "Saat tiba petugas menyerahkan kunci, saat berangkat tamu mengembalikannya.",
+    "it": "All'arrivo l'addetta consegna la chiave, alla partenza l'ospite la restituisce.",
+    "ja": "到着時にはスタッフが鍵を渡し、出発時には客が鍵を返す。",
+    "nb": "Ved ankomst gir resepsjonisten nøkkelen, ved avreise leverer gjesten den tilbake.",
+    "pl": "Przy przyjeździe pracownica podaje klucz, przy wyjeździe gość go oddaje.",
+    "pt": "À chegada, a funcionária entrega a chave; à saída, a hóspede devolve-a.",
+    "ro": "La sosire, recepționera oferă cheia, la plecare oaspetele o returnează.",
+    "ru": "При заселении сотрудница вручает ключ, при выезде гостья возвращает его.",
+    "sk": "Pri príchode recepčná podáva kľúč, pri odchode ho hosť vracia.",
+    "es": "Al llegar la empleada entrega la llave, al salir la huésped la devuelve.",
+    "th": "เมื่อมาถึงพนักงานส่งกุญแจให้ เมื่อออกจากโรงแรมแขกคืนกุญแจ",
+    "tr": "Varışta görevli anahtarı verir, ayrılırken konuk iade eder.",
+    "uk": "Під час заселення працівниця передає ключ, під час виїзду гостя повертає його.",
+    "vi": "Khi đến, nhân viên đưa chìa khóa; khi rời đi, khách trả lại chìa khóa."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "stay-arrival-departure-identify",
+    "options": [
+      "stay/stay_03_chekkuin.webp",
+      "stay/stay_04_chekkuauto.webp"
+    ],
+    "answerId": "stay/stay_04_chekkuauto.webp"
+  }
+}

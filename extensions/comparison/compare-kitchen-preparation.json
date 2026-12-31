@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-kitchen-preparation",
+  "topicId": "kitchen",
+  "compare": "preparation",
+  "title": {
+    "en": "Peel a mandarin / Crack an egg",
+    "ko": "귤 껍질을 벗긴다 / 계란을 깬다",
+    "ar": "قشّر حبة يوسفي / اكسر بيضة",
+    "zh": "剥橘子皮 / 打鸡蛋",
+    "cs": "Oloupat mandarinku / Rozklepnout vejce",
+    "nl": "Een mandarijn pellen / Een ei breken",
+    "fi": "Kuoria mandariini / Rikkoa kananmuna",
+    "fr": "Éplucher une mandarine / Casser un œuf",
+    "he": "לקלף מנדרינה / לשבור ביצה",
+    "hi": "संतरे का छिलका उतारना / अंडा फोड़ना",
+    "hu": "Meghámozni egy mandarint / Feltörni egy tojást",
+    "id": "Mengupas jeruk mandarin / Memecahkan telur",
+    "it": "Sbucciare un mandarino / Rompere un uovo",
+    "ja": "むく / 割る",
+    "nb": "Skrelle en mandarin / Knekke et egg",
+    "pl": "Obrać mandarynkę / Rozbić jajko",
+    "pt": "Descascar uma tangerina / Partir um ovo",
+    "ro": "A decoji o mandarină / A sparge un ou",
+    "ru": "Очистить мандарин от кожуры / Разбить яйцо",
+    "sk": "Ošúpať mandarínku / Rozbiť vajce",
+    "es": "Pelar una mandarina / Cascar un huevo",
+    "th": "ปอกเปลือกส้มแมนดาริน / ตอกไข่",
+    "tr": "Mandalina soymak / Yumurta kırmak",
+    "uk": "Почистити мандарин / Розбити яйце",
+    "vi": "Bóc vỏ quýt / Đập trứng"
+  },
+  "pictureRefs": [
+    "kitchen/kitchen_05_muku.webp",
+    "kitchen/kitchen_06_waru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "kitchen/kitchen_05_muku.webp",
+      "highlight": [
+        "むく"
+      ]
+    },
+    {
+      "pictureId": "kitchen/kitchen_06_waru.webp",
+      "highlight": [
+        "割る"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The mandarin rind is peeled away; the eggshell is cracked open.",
+    "ko": "귤 껍질을 벗기고, 달걀 껍데기는 깨서 연다.",
+    "ar": "تُزال قشرة اليوسفي، وتُكسر قشرة البيضة لتُفتح.",
+    "zh": "橘子皮被剥开；蛋壳被打破。",
+    "cs": "Slupka mandarinky se loupe, skořápka vejce se rozklepne.",
+    "nl": "De mandarijnschil wordt afgepeld; de eierschaal wordt opengebroken.",
+    "fi": "Mandariinin kuori irrotetaan, munankuori rikotaan.",
+    "fr": "La peau de mandarine se retire ; la coquille d’œuf se casse.",
+    "he": "קליפת המנדרינה מוסרת, וקליפת הביצה נשברת.",
+    "hi": "संतरे का छिलका उतारा जाता है, अंडे का खोल तोड़ा जाता है।",
+    "hu": "A mandarin héját lehúzzák, a tojáshéjat feltörik.",
+    "id": "Kulit jeruk dikupas; cangkang telur dipecahkan.",
+    "it": "La buccia del mandarino viene rimossa; il guscio dell’uovo si rompe.",
+    "ja": "みかんは皮をむき、卵は殻を割ります。",
+    "nb": "Mandarinskallet fjernes, eggeskallet knekkes.",
+    "pl": "Skórkę mandarynki się zdejmuje, skorupkę jajka się rozbija.",
+    "pt": "A casca da tangerina é retirada; a do ovo é partida.",
+    "ro": "Coaja mandarinei este îndepărtată, iar coaja oului este spartă.",
+    "ru": "Кожуру мандарина снимают, скорлупу яйца разбивают.",
+    "sk": "Šupka mandarínky sa odstráni, škrupina vajca sa rozbije.",
+    "es": "Se retira la piel de la mandarina y se rompe la cáscara del huevo.",
+    "th": "เปลือกส้มถูกลอกออก ส่วนเปลือกไข่ถูกตอกแตก",
+    "tr": "Mandalinanın kabuğu soyulur, yumurtanın kabuğu kırılır.",
+    "uk": "Шкірку мандарина знімають, шкаралупу яйця розбивають.",
+    "vi": "Vỏ quýt được bóc ra; vỏ trứng được đập vỡ."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "kitchen-preparation-identify",
+    "options": [
+      "kitchen/kitchen_05_muku.webp",
+      "kitchen/kitchen_06_waru.webp"
+    ],
+    "answerId": "kitchen/kitchen_05_muku.webp"
+  }
+}

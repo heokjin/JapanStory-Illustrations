@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-counting-people",
+  "topicId": "counting",
+  "compare": "people",
+  "title": {
+    "en": "One person / Two people",
+    "ko": "한 명과 두 명",
+    "ar": "شخص واحد وشخصان",
+    "zh": "一个人和两个人",
+    "cs": "Jeden člověk a dva lidé",
+    "nl": "Eén en twee personen",
+    "fi": "Yksi ja kaksi ihmistä",
+    "fr": "Une et deux personnes",
+    "he": "אדם אחד ושני אנשים",
+    "hi": "एक व्यक्ति और दो लोग",
+    "hu": "Egy és két ember",
+    "id": "Satu dan dua orang",
+    "it": "Una persona e due persone",
+    "ja": "一人と二人",
+    "nb": "Én og to personer",
+    "pl": "Jedna i dwie osoby",
+    "pt": "Uma e duas pessoas",
+    "ro": "O persoană și două persoane",
+    "ru": "Один и два человека",
+    "sk": "Jeden človek a dvaja ľudia",
+    "es": "Una persona y dos personas",
+    "th": "คนหนึ่งคนและสองคน",
+    "tr": "Bir ve iki kişi",
+    "uk": "Одна і дві людини",
+    "vi": "Một và hai người"
+  },
+  "pictureRefs": [
+    "counting/counting_01_hitori.webp",
+    "counting/counting_02_futari.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "counting/counting_01_hitori.webp",
+      "highlight": [
+        "一人"
+      ]
+    },
+    {
+      "pictureId": "counting/counting_02_futari.webp",
+      "highlight": [
+        "二人"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The bench has one or two people. The special readings are 一人（ひとり） and 二人（ふたり）; use いる for people.",
+    "ko": "벤치에 사람이 한 명 또는 두 명 있습니다. 一人（ひとり）와 二人（ふたり）는 특별한 읽기이며 사람의 존재는 いる로 나타냅니다.",
+    "ar": "على المقعد شخص واحد أو شخصان. لـ 一人（ひとり） و二人（ふたり） قراءتان خاصتان، ويُستخدم いる لوجود الأشخاص.",
+    "zh": "长椅上有一个人或两个人。一人读作ひとり，二人读作ふたり，都是特殊读法；表示人的存在用いる。",
+    "cs": "Na lavičce sedí jeden nebo dva lidé. 一人（ひとり） a 二人（ふたり） mají zvláštní čtení; pro přítomnost lidí se používá いる.",
+    "nl": "Op de bank zitten één of twee personen. 一人（ひとり） en 二人（ふたり） hebben een bijzondere uitspraak; gebruik いる voor personen.",
+    "fi": "Penkillä on yksi tai kaksi ihmistä. 一人（ひとり） ja 二人（ふたり） luetaan poikkeuksellisesti; ihmisten läsnäolosta käytetään verbiä いる.",
+    "fr": "Il y a une ou deux personnes sur le banc. 一人（ひとり） et 二人（ふたり） ont une lecture particulière ; いる exprime la présence de personnes.",
+    "he": "על הספסל יש אדם אחד או שניים. ל־一人（ひとり） ול־二人（ふたり） יש קריאה מיוחדת; לנוכחות אנשים משתמשים ב־いる.",
+    "hi": "बेंच पर एक या दो लोग हैं। 一人（ひとり） और 二人（ふたり） के विशेष उच्चारण हैं; लोगों की मौजूदगी के लिए いる का प्रयोग होता है।",
+    "hu": "A padon egy vagy két ember ül. 一人（ひとり） és 二人（ふたり） rendhagyó olvasatú; emberek jelenlétére az いる igét használjuk.",
+    "id": "Di bangku ada satu atau dua orang. 一人（ひとり） dan 二人（ふたり） memiliki bacaan khusus; gunakan いる untuk keberadaan orang.",
+    "it": "Sulla panchina ci sono una o due persone. 一人（ひとり） e 二人（ふたり） hanno una lettura particolare; usa いる per la presenza di persone.",
+    "ja": "ベンチに人が一人または二人います。一人（ひとり）と二人（ふたり）は特別な読み方で、人の存在には「いる」を使います。",
+    "nb": "På benken sitter én eller to personer. 一人（ひとり） og 二人（ふたり） har spesiell uttale; bruk いる om personer.",
+    "pl": "Na ławce siedzi jedna osoba lub dwie osoby. 一人（ひとり） i 二人（ふたり） mają szczególną wymowę; obecność ludzi wyraża się przez いる.",
+    "pt": "No banco há uma ou duas pessoas. 一人（ひとり） e 二人（ふたり） têm leituras especiais; usa-se いる para a presença de pessoas.",
+    "ro": "Pe bancă se află una sau două persoane. 一人（ひとり） și 二人（ふたり） au lecturi speciale; pentru prezența persoanelor se folosește いる.",
+    "ru": "На скамейке сидят один или два человека. 一人（ひとり） и 二人（ふたり） имеют особое чтение; для присутствия людей используется いる.",
+    "sk": "Na lavičke sedí jeden človek alebo dvaja ľudia. 一人（ひとり） a 二人（ふたり） majú osobitné čítanie; na vyjadrenie prítomnosti ľudí sa používa いる.",
+    "es": "En el banco hay una o dos personas. 一人（ひとり） y 二人（ふたり） tienen lecturas especiales; se usa いる para la presencia de personas.",
+    "th": "บนม้านั่งมีคนนั่งหนึ่งหรือสองคน 一人（ひとり） และ 二人（ふたり） มีคำอ่านพิเศษ และใช้ いる กับการมีอยู่ของคน",
+    "tr": "Bankta bir veya iki kişi var. 一人（ひとり） ve 二人（ふたり） özel okunuşlara sahiptir; insanların varlığı için いる kullanılır.",
+    "uk": "На лавці сидить одна або дві людини. 一人（ひとり） та 二人（ふたり） мають особливе читання; для присутності людей уживають いる.",
+    "vi": "Trên ghế có một hoặc hai người. 一人（ひとり） và 二人（ふたり） có cách đọc đặc biệt; dùng いる để nói về sự hiện diện của người."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "counting-people-identify",
+    "options": [
+      "counting/counting_01_hitori.webp",
+      "counting/counting_02_futari.webp"
+    ],
+    "answerId": "counting/counting_01_hitori.webp"
+  }
+}

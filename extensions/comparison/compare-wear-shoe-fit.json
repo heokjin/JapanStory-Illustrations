@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-wear-shoe-fit",
+  "topicId": "wear",
+  "compare": "shoe-fit",
+  "title": {
+    "en": "This shoe is tight / This shoe is loose",
+    "ko": "이 신발은 꽉 낀다 / 이 신발은 헐겁다",
+    "ar": "هذا الحذاء ضيق / هذا الحذاء واسع",
+    "zh": "这只鞋太紧 / 这只鞋太松",
+    "cs": "Tato bota je těsná / Tato bota je volná",
+    "nl": "Deze schoen zit krap / Deze schoen zit los",
+    "fi": "Tämä kenkä on tiukka / Tämä kenkä on väljä",
+    "fr": "Cette chaussure est trop serrée / Cette chaussure est trop large",
+    "he": "הנעל הזאת לוחצת / הנעל הזאת רפויה",
+    "hi": "यह जूता तंग है / यह जूता ढीला है",
+    "hu": "Ez a cipő szoros / Ez a cipő laza",
+    "id": "Sepatu ini sempit / Sepatu ini longgar",
+    "it": "Questa scarpa è stretta / Questa scarpa è larga",
+    "ja": "きつい / ゆるい",
+    "nb": "Denne skoen er trang / Denne skoen er løs",
+    "pl": "Ten but jest ciasny / Ten but jest luźny",
+    "pt": "Este sapato está apertado / Este sapato está folgado",
+    "ro": "Acest pantof este strâmt / Acest pantof este larg",
+    "ru": "Этот ботинок тесный / Этот ботинок свободный",
+    "sk": "Táto topánka je tesná / Táto topánka je voľná",
+    "es": "Este zapato aprieta / Este zapato queda holgado",
+    "th": "รองเท้าข้างนี้คับ / รองเท้าข้างนี้หลวม",
+    "tr": "Bu ayakkabı sıkıyor / Bu ayakkabı bol",
+    "uk": "Цей черевик тісний / Цей черевик завеликий",
+    "vi": "Chiếc giày này chật / Chiếc giày này rộng"
+  },
+  "pictureRefs": [
+    "wear/wear_11_kitsui.webp",
+    "wear/wear_12_yurui.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "wear/wear_11_kitsui.webp",
+      "highlight": [
+        "きつい"
+      ]
+    },
+    {
+      "pictureId": "wear/wear_12_yurui.webp",
+      "highlight": [
+        "ゆるい"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Pressure at the toes suggests a tight shoe; space behind the heel suggests a loose shoe.",
+    "ko": "발끝의 압박은 꽉 끼는 신발, 뒤꿈치의 틈은 헐거운 신발의 단서다.",
+    "ar": "ضغط الأصابع يدل على حذاء ضيق، والفراغ خلف الكعب يدل على حذاء واسع.",
+    "zh": "脚趾受压表示鞋紧，脚跟后的空隙表示鞋松。",
+    "cs": "Tlak u prstů značí těsnou botu, mezera za patou volnou.",
+    "nl": "Druk bij de tenen wijst op een krappe schoen, ruimte achter de hiel op een losse.",
+    "fi": "Varpaisiin kohdistuva paine viittaa tiukkaan kenkään, kantapään takainen väli väljään.",
+    "fr": "La pression sur les orteils indique une chaussure serrée, l’espace derrière le talon une chaussure large.",
+    "he": "לחץ על הבהונות מסמן נעל לוחצת, מרווח מאחורי העקב מסמן נעל רפויה.",
+    "hi": "पैर की उँगलियों पर दबाव तंग जूते का और एड़ी के पीछे जगह ढीले जूते का संकेत है।",
+    "hu": "A lábujjak nyomása szoros cipőre, a sarok mögötti rés laza cipőre utal.",
+    "id": "Tekanan pada jari kaki menandakan sepatu sempit, celah di belakang tumit menandakan sepatu longgar.",
+    "it": "La pressione sulle dita indica una scarpa stretta, lo spazio dietro il tallone una larga.",
+    "ja": "つま先の圧迫はきつさ、かかとの隙間はゆるさの手がかりだ。",
+    "nb": "Trykk på tærne tyder på en trang sko, plass bak hælen på en løs sko.",
+    "pl": "Ucisk palców wskazuje na ciasny but, odstęp za piętą na luźny.",
+    "pt": "A pressão nos dedos indica um sapato apertado, o espaço atrás do calcanhar indica folga.",
+    "ro": "Presiunea la degete indică un pantof strâmt, spațiul din spatele călcâiului unul larg.",
+    "ru": "Давление на пальцы указывает на тесную обувь, зазор за пяткой — на свободную.",
+    "sk": "Tlak na prsty znamená tesnú topánku, medzera za pätou voľnú.",
+    "es": "La presión en los dedos sugiere un zapato apretado, el hueco detrás del talón uno holgado.",
+    "th": "แรงกดที่นิ้วเท้าบ่งบอกว่ารองเท้าคับ ช่องว่างหลังส้นเท้าบ่งบอกว่าหลวม",
+    "tr": "Ayak parmaklarındaki baskı dar ayakkabıyı, topuk arkasındaki boşluk bol ayakkabıyı gösterir.",
+    "uk": "Тиск на пальці свідчить про тісне взуття, проміжок за п’ятою — про завелике.",
+    "vi": "Áp lực ở ngón chân báo hiệu giày chật, khoảng trống sau gót báo hiệu giày rộng."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "wear-shoe-fit-identify",
+    "options": [
+      "wear/wear_11_kitsui.webp",
+      "wear/wear_12_yurui.webp"
+    ],
+    "answerId": "wear/wear_12_yurui.webp"
+  }
+}

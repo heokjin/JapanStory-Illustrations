@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-transit-queue-transfer",
+  "topicId": "transit",
+  "compare": "queue-transfer",
+  "title": {
+    "en": "People are lining up on the platform / Change from the train on the left to the one on the right",
+    "ko": "사람들이 승강장에 줄을 서고 있다 / 왼쪽 전철에서 오른쪽 전철로 갈아타다",
+    "ar": "يصطف الناس على الرصيف / الانتقال من القطار على اليسار إلى القطار على اليمين",
+    "zh": "人们正在站台上排队 / 从左边的电车换乘到右边的电车",
+    "cs": "Lidé stojí ve frontě na nástupišti / Přestoupit z vlaku vlevo do vlaku vpravo",
+    "nl": "Mensen staan in de rij op het perron / Overstappen van de linker trein op de rechter trein",
+    "fi": "Ihmiset jonottavat laiturilla / Vaihda vasemmalla olevasta junasta oikealla olevaan junaan",
+    "fr": "Les gens font la queue sur le quai / Changer du train de gauche à celui de droite",
+    "he": "אנשים עומדים בתור ברציף / לעבור מהרכבת שמשמאל לרכבת שמימין",
+    "hi": "लोग प्लेटफ़ॉर्म पर कतार में खड़े हैं / बाईं ओर वाली ट्रेन से दाईं ओर वाली ट्रेन में बदलना।",
+    "hu": "Az emberek sorban állnak a peronon / Átszállni a bal oldali vonatról a jobb oldalira",
+    "id": "Orang-orang sedang mengantre di peron / Berpindah dari kereta di sebelah kiri ke kereta di sebelah kanan",
+    "it": "Le persone fanno la fila sul binario / Passare dal treno a sinistra a quello a destra",
+    "ja": "人々がホームに並んでいる / 左の電車から右の電車に乗り換える",
+    "nb": "Folk står i kø på perrongen / Bytte fra toget til venstre til toget til høyre",
+    "pl": "Ludzie stoją w kolejce na peronie / Przesiąść się z pociągu po lewej do pociągu po prawej",
+    "pt": "As pessoas estão na fila na plataforma / Mudar do comboio da esquerda para o da direita",
+    "ro": "Oamenii stau la coadă pe peron / A schimba trenul din stânga cu cel din dreapta",
+    "ru": "Люди стоят в очереди на платформе / Пересесть с поезда слева на поезд справа",
+    "sk": "Ľudia stoja v rade na nástupišti / Prestúpiť z vlaku vľavo do vlaku vpravo",
+    "es": "La gente está haciendo fila en el andén / Cambiar del tren de la izquierda al de la derecha",
+    "th": "ผู้คนกำลังเข้าแถวบนชานชาลา / เปลี่ยนจากรถไฟทางซ้ายไปยังรถไฟทางขวา",
+    "tr": "İnsanlar peronda sıraya giriyor / Soldaki trenden sağdaki trene aktarma yapmak",
+    "uk": "Люди стоять у черзі на платформі / Пересісти з потяга ліворуч на потяг праворуч",
+    "vi": "Mọi người đang xếp hàng trên sân ga / Chuyển từ tàu bên trái sang tàu bên phải"
+  },
+  "pictureRefs": [
+    "transit/transit_11_narabu.webp",
+    "transit/transit_12_norikaeru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "transit/transit_11_narabu.webp",
+      "highlight": [
+        "並んでいる"
+      ]
+    },
+    {
+      "pictureId": "transit/transit_12_norikaeru.webp",
+      "highlight": [
+        "乗り換える"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Four people stand in a line; the woman between two trains is changing trains in the example. Her previous journey is given by the sentence.",
+    "ko": "네 사람이 줄을 서 있고 두 전철 사이의 여성은 예문에서 환승한다. 이전 이동은 문장이 알려 준다.",
+    "ar": "يصطف أربعة أشخاص، والمرأة بين القطارين تبدّل القطار في المثال. وتوضح الجملة رحلتها السابقة.",
+    "zh": "四个人正在排队。例句中的女子在两列电车之间换乘，先前的行程由句子说明。",
+    "cs": "Čtyři lidé stojí ve frontě. Žena mezi vlaky v příkladu přestupuje; předchozí cestu určuje věta.",
+    "nl": "Vier mensen staan in de rij. De vrouw tussen twee treinen stapt in de voorbeeldzin over; haar eerdere reis blijkt uit de zin.",
+    "fi": "Neljä ihmistä jonottaa. Kahden junan välissä oleva nainen vaihtaa junaa esimerkkilauseessa, joka kertoo aiemman lähtökohdan.",
+    "fr": "Quatre personnes font la queue. La femme entre deux trains change de train dans l’exemple; la phrase précise le trajet précédent.",
+    "he": "ארבעה אנשים עומדים בתור. האישה בין הרכבות מחליפה רכבת בדוגמה, והמשפט מציין מאין הגיעה.",
+    "hi": "चार लोग कतार में हैं। उदाहरण में दो ट्रेनों के बीच की महिला ट्रेन बदलती है; पिछली यात्रा वाक्य से पता चलती है।",
+    "hu": "Négy ember sorban áll. A két vonat közötti nő átszáll a példában; előző útját a mondat adja meg.",
+    "id": "Empat orang mengantre. Perempuan di antara dua kereta berpindah kereta dalam contoh; perjalanan sebelumnya dijelaskan kalimat.",
+    "it": "Quattro persone fanno la fila. Nel testo la donna tra i due treni cambia treno; la frase indica da dove proviene.",
+    "ja": "四人は一列に並ぶ。二つの電車の間の女性は例文では乗り換える。前の移動は文で示される。",
+    "nb": "Fire personer står i kø. Kvinnen mellom togene bytter tog i eksemplet; setningen forteller hvor hun kom fra.",
+    "pl": "Cztery osoby stoją w kolejce. Kobieta między pociągami przesiada się w przykładzie; zdanie wskazuje jej wcześniejszy pociąg.",
+    "pt": "Quatro pessoas estão na fila. A mulher entre os trens faz uma transferência no exemplo; a frase indica a viagem anterior.",
+    "ro": "Patru oameni stau la coadă. Femeia dintre trenuri schimbă trenul în exemplu; propoziția precizează călătoria anterioară.",
+    "ru": "Четыре человека стоят в очереди. Женщина между поездами пересаживается по примеру; о предыдущем поезде сообщает предложение.",
+    "sk": "Štyria ľudia stoja v rade. Žena medzi vlakmi v príklade prestupuje; predchádzajúci vlak určuje veta.",
+    "es": "Cuatro personas hacen fila. La mujer entre dos trenes cambia de tren en el ejemplo; la frase indica su trayecto anterior.",
+    "th": "คนสี่คนยืนต่อแถว หญิงระหว่างรถไฟกำลังเปลี่ยนขบวนตามตัวอย่าง ส่วนขบวนที่นั่งมาก่อนระบุในประโยค",
+    "tr": "Dört kişi sırada bekliyor. İki tren arasındaki kadın örnekte aktarma yapıyor; önceki yolculuğu cümle belirtiyor.",
+    "uk": "Четверо людей стоять у черзі. Жінка між потягами пересідає за прикладом; попередній потяг зазначено в реченні.",
+    "vi": "Bốn người xếp hàng. Theo câu ví dụ, người phụ nữ giữa hai tàu đang chuyển tàu; chuyến trước được nêu trong câu."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "transit-queue-transfer-identify",
+    "options": [
+      "transit/transit_11_narabu.webp",
+      "transit/transit_12_norikaeru.webp"
+    ],
+    "answerId": "transit/transit_12_norikaeru.webp"
+  }
+}

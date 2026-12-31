@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-chores-plants",
+  "topicId": "chores",
+  "compare": "plants",
+  "title": {
+    "en": "Water the flowers / Plant a seedling in a pot",
+    "ko": "꽃에 물을 주다 / 화분에 모종을 심다",
+    "ar": "اسقِ الأزهار / ازرع شتلة في أصيص",
+    "zh": "给花浇水 / 把幼苗种进花盆",
+    "cs": "Zalít květiny / Zasadit sazenici do květináče",
+    "nl": "Geef de bloemen water / Plant een zaailing in een pot",
+    "fi": "Kastele kukat / Istuta taimi ruukkuun",
+    "fr": "Arroser les fleurs / Planter un jeune plant dans un pot",
+    "he": "להשקות את הפרחים / לשתול שתיל בעציץ",
+    "hi": "फूलों को पानी देना / गमले में पौधा लगाना",
+    "hu": "Megöntözni a virágokat / Palántát ültetni cserépbe",
+    "id": "Menyiram bunga / Menanam bibit di pot",
+    "it": "Annaffiare i fiori / Piantare una piantina in un vaso",
+    "ja": "水やり / 植える",
+    "nb": "Vanne blomstene / Plante en spire i en potte",
+    "pl": "Podlać kwiaty / Posadzić sadzonkę w doniczce",
+    "pt": "Regar as flores / Plantar uma muda num vaso",
+    "ro": "A uda florile / A planta un răsad în ghiveci",
+    "ru": "Поливать цветы / Сажать саженец в горшок",
+    "sk": "Poliať kvety / Zasadiť sadenicu do kvetináča",
+    "es": "Regar las flores / Plantar una plántula en una maceta",
+    "th": "รดน้ำดอกไม้ / ปลูกต้นกล้าในกระถาง",
+    "tr": "Çiçekleri sulamak / Saksıya fide dikmek",
+    "uk": "Поливати квіти / Посадити саджанець у горщик",
+    "vi": "Tưới nước cho hoa / Trồng cây con trong chậu"
+  },
+  "pictureRefs": [
+    "chores/chores_07_mizuyari.webp",
+    "chores/chores_08_ueru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "chores/chores_07_mizuyari.webp",
+      "highlight": [
+        "水やり"
+      ]
+    },
+    {
+      "pictureId": "chores/chores_08_ueru.webp",
+      "highlight": [
+        "苗を植える"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Water falls onto soil; a seedling with roots is lowered into a pot.",
+    "ko": "흙에 물줄기가 떨어지고, 모종은 뿌리째 화분에 들어간다.",
+    "ar": "يسقط الماء على التربة، وتوضع الشتلة بجذورها في الأصيص.",
+    "zh": "水流到土里，带根的幼苗被放进花盆。",
+    "cs": "Voda dopadá na zeminu, sazenice s kořeny míří do květináče.",
+    "nl": "Water valt op aarde, een zaailing met wortels gaat in de pot.",
+    "fi": "Vesi valuu multaan, juurellinen taimi lasketaan ruukkuun.",
+    "fr": "L’eau tombe sur la terre, le plant et ses racines entrent dans le pot.",
+    "he": "מים יורדים אל האדמה ושתיל עם שורשים מוכנס לעציץ.",
+    "hi": "पानी मिट्टी पर गिरता है और जड़ वाला पौधा गमले में जाता है।",
+    "hu": "A víz a földre hullik, a gyökeres palánta a cserépbe kerül.",
+    "id": "Air jatuh ke tanah, bibit beserta akar dimasukkan ke pot.",
+    "it": "L’acqua cade sul terriccio, la piantina con le radici entra nel vaso.",
+    "ja": "土に水を注ぎ、根の付いた苗を鉢に入れる。",
+    "nb": "Vannet renner på jorden, spiren med røtter settes i potten.",
+    "pl": "Woda spada na ziemię, sadzonka z korzeniami trafia do doniczki.",
+    "pt": "A água cai na terra, a muda com raízes entra no vaso.",
+    "ro": "Apa cade pe pământ, răsadul cu rădăcini intră în ghiveci.",
+    "ru": "Вода льётся на землю, саженец с корнями помещают в горшок.",
+    "sk": "Voda padá na zeminu, sadenica s koreňmi sa vkladá do kvetináča.",
+    "es": "El agua cae sobre la tierra y la plántula con raíces se introduce en la maceta.",
+    "th": "น้ำไหลลงดิน ส่วนต้นกล้าพร้อมรากถูกวางลงกระถาง",
+    "tr": "Su toprağa akar, köklü fide saksıya yerleştirilir.",
+    "uk": "Вода падає на ґрунт, саджанець із корінням ставлять у горщик.",
+    "vi": "Nước chảy xuống đất, cây con có rễ được đặt vào chậu."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "chores-plants-identify",
+    "options": [
+      "chores/chores_07_mizuyari.webp",
+      "chores/chores_08_ueru.webp"
+    ],
+    "answerId": "chores/chores_08_ueru.webp"
+  }
+}

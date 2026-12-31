@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-wear-neck-hand",
+  "topicId": "wear",
+  "compare": "neck-hand",
+  "title": {
+    "en": "Wrap a scarf around your neck / Put on a glove",
+    "ko": "목에 목도리를 두른다 / 장갑을 낀다",
+    "ar": "لف وشاحاً حول عنقك / ارتدِ قفازاً",
+    "zh": "把围巾围在脖子上 / 戴手套",
+    "cs": "Oviňte si šálu kolem krku / Nasaďte si rukavici",
+    "nl": "Wikkel een sjaal om je nek / Trek een handschoen aan",
+    "fi": "Kiedo huivi kaulaan / Pue käsine käteen",
+    "fr": "Enrouler une écharpe autour du cou / Enfiler un gant",
+    "he": "לכרוך צעיף סביב הצוואר / לעטות כפפה",
+    "hi": "गले में मफलर लपेटना / दस्ताना पहनना",
+    "hu": "Tekerd a sálat a nyakad köré / Húzz fel egy kesztyűt",
+    "id": "Lilitkan syal di leher / Kenakan sarung tangan",
+    "it": "Avvolgere una sciarpa intorno al collo / Infilare un guanto",
+    "ja": "巻く / はめる",
+    "nb": "Surr et skjerf rundt halsen / Ta på en hanske",
+    "pl": "Owiń szalik wokół szyi / Załóż rękawiczkę",
+    "pt": "Enrolar um cachecol no pescoço / Calçar uma luva",
+    "ro": "Înfășoară un fular în jurul gâtului / Pune-ți o mănușă",
+    "ru": "Обмотать шарф вокруг шеи / Надеть перчатку",
+    "sk": "Oviň si šál okolo krku / Nasaď si rukavicu",
+    "es": "Enrollarse una bufanda alrededor del cuello / Ponerse un guante",
+    "th": "พันผ้าพันคอรอบคอ / สวมถุงมือ",
+    "tr": "Atkıyı boynuna dola / Eldiven tak",
+    "uk": "Обгорнути шарф навколо шиї / Одягнути рукавичку",
+    "vi": "Quấn khăn quanh cổ / Đeo găng tay"
+  },
+  "pictureRefs": [
+    "wear/wear_03_maku.webp",
+    "wear/wear_04_hameru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "wear/wear_03_maku.webp",
+      "highlight": [
+        "巻く"
+      ]
+    },
+    {
+      "pictureId": "wear/wear_04_hameru.webp",
+      "highlight": [
+        "はめる"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A scarf goes around the neck (巻く); a glove fits over the hand (はめる).",
+    "ko": "목도리는 목에 두르는 巻く, 장갑은 손에 끼우는 はめる를 쓴다.",
+    "ar": "يلف الوشاح حول العنق «巻く» وتدخل اليد في القفاز «はめる».",
+    "zh": "围巾绕在脖子上用巻く，手套套在手上用はめる。",
+    "cs": "Šála se ovíjí kolem krku (巻く), rukavice se nasazuje na ruku (はめる).",
+    "nl": "Een sjaal gaat om de nek (巻く), een handschoen over de hand (はめる).",
+    "fi": "Huivi kiedotaan kaulaan (巻く), käsine pujotetaan käteen (はめる).",
+    "fr": "On enroule l’écharpe autour du cou (巻く) et on enfile le gant (はめる).",
+    "he": "כורכים צעיף סביב הצוואר (巻く), ועוטים כפפה על היד (はめる).",
+    "hi": "मफलर गले में लपेटते हैं (巻く), दस्ताना हाथ में पहनते हैं (はめる)।",
+    "hu": "A sálat a nyak köré tekerjük (巻く), a kesztyűt a kézre húzzuk (はめる).",
+    "id": "Syal dililitkan di leher (巻く), sarung tangan dipasang pada tangan (はめる).",
+    "it": "La sciarpa si avvolge al collo (巻く), il guanto si infila sulla mano (はめる).",
+    "ja": "マフラーは首に巻き、手袋は手にはめる。",
+    "nb": "Skjerfet surres rundt halsen (巻く), hansken trekkes på hånden (はめる).",
+    "pl": "Szalik owija się wokół szyi (巻く), rękawiczkę zakłada się na dłoń (はめる).",
+    "pt": "O cachecol enrola-se no pescoço (巻く), a luva encaixa-se na mão (はめる).",
+    "ro": "Fularul se înfășoară în jurul gâtului (巻く), mănușa se pune pe mână (はめる).",
+    "ru": "Шарф обматывают вокруг шеи (巻く), перчатку надевают на руку (はめる).",
+    "sk": "Šál sa ovíja okolo krku (巻く), rukavica sa nasadzuje na ruku (はめる).",
+    "es": "La bufanda se enrolla en el cuello (巻く), el guante se pone en la mano (はめる).",
+    "th": "พันผ้าพันคอรอบคอ (巻く) และสวมถุงมือที่มือ (はめる)",
+    "tr": "Atkı boyna dolanır (巻く), eldiven ele geçirilir (はめる).",
+    "uk": "Шарф обгортають навколо шиї (巻く), рукавичку надягають на руку (はめる).",
+    "vi": "Khăn được quấn quanh cổ (巻く), găng tay được đeo vào tay (はめる)."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "wear-neck-hand-identify",
+    "options": [
+      "wear/wear_03_maku.webp",
+      "wear/wear_04_hameru.webp"
+    ],
+    "answerId": "wear/wear_04_hameru.webp"
+  }
+}

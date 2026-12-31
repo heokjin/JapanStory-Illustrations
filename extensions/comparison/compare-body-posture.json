@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-body-posture",
+  "topicId": "body",
+  "compare": "posture",
+  "title": {
+    "en": "Stand beside the chair / Sit on the chair",
+    "ko": "의자 옆에 선다 / 의자에 앉는다",
+    "ar": "يقف بجانب الكرسي / يجلس على الكرسي",
+    "zh": "站在椅子旁边 / 坐在椅子上",
+    "cs": "Stát vedle židle / Sednout si na židli",
+    "nl": "Naast de stoel staan / Op de stoel zitten",
+    "fi": "Seistä tuolin vieressä / Istua tuolille",
+    "fr": "Se tenir debout à côté de la chaise / S’asseoir sur la chaise",
+    "he": "לעמוד ליד הכיסא / לשבת על הכיסא",
+    "hi": "कुर्सी के बगल में खड़ा होना / कुर्सी पर बैठना",
+    "hu": "A szék mellé állni / Leülni a székre",
+    "id": "Berdiri di samping kursi / Duduk di kursi",
+    "it": "Stare in piedi accanto alla sedia / Sedersi sulla sedia",
+    "ja": "立つ / 座る",
+    "nb": "Stå ved siden av stolen / Sette seg på stolen",
+    "pl": "Stać obok krzesła / Usiąść na krześle",
+    "pt": "Ficar de pé ao lado da cadeira / Sentar-se na cadeira",
+    "ro": "A sta în picioare lângă scaun / A se așeza pe scaun",
+    "ru": "Встать рядом со стулом / Сесть на стул",
+    "sk": "Stáť vedľa stoličky / Sadnúť si na stoličku",
+    "es": "Estar de pie junto a la silla / Sentarse en la silla",
+    "th": "ยืนข้างเก้าอี้ / นั่งบนเก้าอี้",
+    "tr": "Sandalyenin yanında ayakta durmak / Sandalyeye oturmak",
+    "uk": "Стати біля стільця / Сісти на стілець",
+    "vi": "Đứng cạnh ghế / Ngồi lên ghế"
+  },
+  "pictureRefs": [
+    "body/body_01_tatsu.webp",
+    "body/body_02_suwaru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "body/body_01_tatsu.webp",
+      "highlight": [
+        "立つ"
+      ]
+    },
+    {
+      "pictureId": "body/body_02_suwaru.webp",
+      "highlight": [
+        "座る"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The empty chair beside the standing person contrasts with the body resting on its seat. 立つ is to stand; 座る is to sit.",
+    "ko": "빈 의자 옆에 서 있는 사람과 의자에 몸을 싣고 있는 사람을 비교한다. 立つ는 서다, 座る는 앉다이다.",
+    "ar": "قارن الكرسي الفارغ بجانب الشخص الواقف مع الجسم المستند إلى مقعده. 立つ يعني الوقوف و座る يعني الجلوس.",
+    "zh": "比较空椅旁站着的人和身体坐在椅面上的人。立つ 是站立，座る 是坐下。",
+    "cs": "Srovnejte prázdnou židli vedle stojící osoby a tělo spočívající na sedáku. 立つ znamená stát, 座る sedět.",
+    "nl": "Vergelijk de lege stoel naast de staande persoon met het lichaam dat op de zitting rust. 立つ betekent staan en 座る zitten.",
+    "fi": "Vertaa seisojan vieressä olevaa tyhjää tuolia istujaan, jonka paino on istuimella. 立つ tarkoittaa seisomista ja 座る istumista.",
+    "fr": "Comparez la chaise vide près de la personne debout et le corps qui repose sur l’assise. 立つ signifie être debout et 座る s’asseoir.",
+    "he": "השוו בין הכיסא הריק שליד האדם העומד לבין הגוף הנשען על המושב. 立つ פירושו לעמוד ו־座る פירושו לשבת.",
+    "hi": "खड़े व्यक्ति के पास खाली कुर्सी और कुर्सी की सीट पर टिके शरीर की तुलना करें। 立つ का अर्थ खड़ा होना और 座る का अर्थ बैठना है।",
+    "hu": "Hasonlítsd össze az álló személy melletti üres széket a széken nyugvó testtel. 立つ állást, 座る ülést jelent.",
+    "id": "Bandingkan kursi kosong di samping orang yang berdiri dengan tubuh yang bertumpu pada dudukan. 立つ berarti berdiri, 座る berarti duduk.",
+    "it": "Confronta la sedia vuota accanto alla persona in piedi con il corpo appoggiato al sedile. 立つ significa stare in piedi, 座る sedersi.",
+    "ja": "立つ場面では椅子の座面は空いています。座る場面では体が座面に乗っています。",
+    "nb": "Sammenlign den tomme stolen ved den stående personen med kroppen som hviler på setet. 立つ betyr å stå, 座る å sitte.",
+    "pl": "Porównaj puste krzesło obok stojącej osoby z ciałem opartym na siedzisku. 立つ oznacza stać, a 座る siedzieć.",
+    "pt": "Compare a cadeira vazia ao lado da pessoa de pé com o corpo apoiado no assento. 立つ significa ficar de pé e 座る sentar-se.",
+    "ro": "Compară scaunul gol de lângă persoana în picioare cu corpul sprijinit pe șezut. 立つ înseamnă a sta în picioare, iar 座る a se așeza.",
+    "ru": "Сравните пустой стул рядом со стоящим человеком и тело, опирающееся на сиденье. 立つ означает стоять, 座る — сидеть.",
+    "sk": "Porovnaj prázdnu stoličku vedľa stojacej osoby a telo opreté o sedadlo. 立つ znamená stáť, 座る sedieť.",
+    "es": "Compara la silla vacía junto a la persona de pie con el cuerpo apoyado en el asiento. 立つ significa estar de pie y 座る sentarse.",
+    "th": "เปรียบเทียบเก้าอี้ว่างข้างคนที่ยืนกับร่างกายที่วางน้ำหนักบนที่นั่ง 立つ หมายถึงยืน ส่วน 座る หมายถึงนั่ง",
+    "tr": "Ayakta duran kişinin yanındaki boş sandalyeyi, oturağa yaslanan bedenle karşılaştır. 立つ ayakta durmak, 座る oturmak demektir.",
+    "uk": "Порівняй порожній стілець біля людини, що стоїть, і тіло, яке спирається на сидіння. 立つ означає стояти, 座る — сидіти.",
+    "vi": "So sánh chiếc ghế trống cạnh người đứng với cơ thể đang tựa trên mặt ghế. 立つ nghĩa là đứng, còn 座る là ngồi."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "body-posture-identify",
+    "options": [
+      "body/body_01_tatsu.webp",
+      "body/body_02_suwaru.webp"
+    ],
+    "answerId": "body/body_01_tatsu.webp"
+  }
+}

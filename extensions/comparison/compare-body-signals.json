@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-body-signals",
+  "topicId": "body",
+  "compare": "signals",
+  "title": {
+    "en": "Point at the window / Wave to a friend",
+    "ko": "창문을 가리킨다 / 친구에게 손을 흔든다",
+    "ar": "يشير إلى النافذة / يلوّح لصديق بيده",
+    "zh": "指向窗户 / 向朋友挥手",
+    "cs": "Ukázat na okno / Zamávat kamarádovi",
+    "nl": "Naar het raam wijzen / Naar een vriend zwaaien",
+    "fi": "Osoittaa ikkunaa / Vilkuttaa ystävälle",
+    "fr": "Montrer la fenêtre du doigt / Faire signe de la main à un ami",
+    "he": "להצביע על החלון / לנופף לשלום לחבר",
+    "hi": "खिड़की की ओर इशारा करना / दोस्त की ओर हाथ हिलाना",
+    "hu": "Az ablakra mutatni / Integetni egy barátnak",
+    "id": "Menunjuk jendela / Melambaikan tangan kepada teman",
+    "it": "Indicare la finestra / Salutare un amico con la mano",
+    "ja": "指さす / 手を振る",
+    "nb": "Peke på vinduet / Vinke til en venn",
+    "pl": "Wskazać okno / Pomachać do przyjaciela",
+    "pt": "Apontar para a janela / Acenar para um amigo",
+    "ro": "A arăta spre fereastră / A face cu mâna unui prieten",
+    "ru": "Указать на окно / Помахать другу рукой",
+    "sk": "Ukázať na okno / Zamávať kamarátovi",
+    "es": "Señalar la ventana / Saludar a un amigo con la mano",
+    "th": "ชี้ไปที่หน้าต่าง / โบกมือให้เพื่อน",
+    "tr": "Pencereyi işaret etmek / Arkadaşına el sallamak",
+    "uk": "Вказати на вікно / Помахати другові рукою",
+    "vi": "Chỉ vào cửa sổ / Vẫy tay với bạn"
+  },
+  "pictureRefs": [
+    "body/body_09_yubisasu.webp",
+    "body/body_10_tewofuru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "body/body_09_yubisasu.webp",
+      "highlight": [
+        "指さす"
+      ]
+    },
+    {
+      "pictureId": "body/body_10_tewofuru.webp",
+      "highlight": [
+        "手を振る"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The index finger shows the direction of the window in 指さす; the open palm facing a friend suggests the greeting 手を振る.",
+    "ko": "指さす는 검지로 창문 방향을 가리킨다. 친구를 향한 편 손바닥은 手を振る라는 인사 동작의 단서다.",
+    "ar": "تدل السبابة على اتجاه النافذة في 指さす، وكف اليد المفتوحة نحو الصديق توحي بالتحية 手を振る.",
+    "zh": "指さす 用食指指向窗户，而 手を振る 的线索是朝朋友张开的手掌。",
+    "cs": "Při 指さす ukazováček míří k oknu. Otevřená dlaň směrem ke kamarádovi naznačuje pozdrav 手を振る.",
+    "nl": "Bij 指さす wijst de wijsvinger naar het raam; de open handpalm naar een vriend wijst op de begroeting 手を振る.",
+    "fi": "指さす-kuvassa etusormi osoittaa ikkunaa; ystävää kohti avattu kämmen viittaa tervehdykseen 手を振る.",
+    "fr": "Dans 指さす, l’index désigne la fenêtre ; la paume ouverte vers un ami suggère le salut 手を振る.",
+    "he": "ב־指さす האצבע המורה מכוונת אל החלון. כף היד הפתוחה כלפי החבר רומזת לברכת 手を振る.",
+    "hi": "指さす में तर्जनी खिड़की की ओर है। दोस्त की ओर खुली हथेली 手を振る वाले अभिवादन का संकेत देती है।",
+    "hu": "指さす esetén a mutatóujj az ablakra irányul, a barát felé fordított nyitott tenyér pedig a 手を振る köszönést jelzi.",
+    "id": "Pada 指さす telunjuk mengarah ke jendela; telapak tangan terbuka ke arah teman menandakan sapaan 手を振る.",
+    "it": "In 指さす l’indice indica la finestra, mentre il palmo aperto verso un amico suggerisce il saluto 手を振る.",
+    "ja": "指さす場面では人差し指が窓に向きます。友達に向けた開いた手のひらは、手を振るあいさつの手がかりです。",
+    "nb": "Ved 指さす peker pekefingeren mot vinduet. En åpen håndflate mot en venn antyder hilsenen 手を振る.",
+    "pl": "Przy 指さす palec wskazujący kieruje się ku oknu; otwarta dłoń ku przyjacielowi sugeruje powitanie 手を振る.",
+    "pt": "Em 指さす, o indicador aponta para a janela; a palma aberta voltada para um amigo sugere a saudação 手を振る.",
+    "ro": "În 指さす degetul arătător indică fereastra; palma deschisă spre un prieten sugerează salutul 手を振る.",
+    "ru": "В 指さす указательный палец направлен на окно; открытая ладонь в сторону друга подсказывает приветствие 手を振る.",
+    "sk": "Pri 指さす ukazovák smeruje k oknu; otvorená dlaň otočená ku kamarátovi naznačuje pozdrav 手を振る.",
+    "es": "En 指さす el índice señala la ventana; la palma abierta hacia un amigo sugiere el saludo 手を振る.",
+    "th": "ใน 指さす นิ้วชี้หันไปทางหน้าต่าง ส่วนฝ่ามือที่เปิดไปทางเพื่อนเป็นเบาะแสของการทักทาย 手を振る",
+    "tr": "指さす sırasında işaret parmağı pencereye yönelir; arkadaşa dönük açık avuç 手を振る selamını düşündürür.",
+    "uk": "У 指さす вказівний палець спрямований на вікно; відкрита долоня до друга підказує привітання 手を振る.",
+    "vi": "Trong 指さす, ngón trỏ hướng vào cửa sổ; lòng bàn tay mở hướng về bạn là dấu hiệu của lời chào 手を振る."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "body-signals-identify",
+    "options": [
+      "body/body_09_yubisasu.webp",
+      "body/body_10_tewofuru.webp"
+    ],
+    "answerId": "body/body_09_yubisasu.webp"
+  }
+}

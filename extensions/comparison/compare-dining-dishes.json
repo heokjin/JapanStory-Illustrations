@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-dining-dishes",
+  "title": {
+    "en": "Place fish on a plate / Serve rice in a rice bowl",
+    "ko": "접시에 생선을 올리다 / 밥그릇에 밥을 담다",
+    "ar": "يضع السمك على طبق / يضع الأرز في وعاء الأرز",
+    "zh": "把鱼放到盘子上 / 把米饭盛进饭碗",
+    "cs": "Položit rybu na talíř / Nabrat rýži do misky",
+    "nl": "Vis op een bord leggen / Rijst in een rijstkom scheppen",
+    "fi": "Asettaa kala lautaselle / Annostella riisiä riisikulhoon",
+    "fr": "Déposer du poisson sur une assiette / Servir du riz dans un bol",
+    "he": "להניח דג על צלחת / להגיש אורז בקערת אורז",
+    "hi": "मछली प्लेट पर रखना / कटोरी में चावल परोसना",
+    "hu": "Halat tenni a tányérra / Rizst szedni egy rizses tálkába",
+    "id": "Menaruh ikan di piring / Menyajikan nasi dalam mangkuk nasi",
+    "it": "Mettere il pesce su un piatto / Servire il riso in una ciotola",
+    "ja": "皿に魚をのせる / 茶碗にご飯をよそう",
+    "nb": "Legge fisk på en tallerken / Legge ris i en risbolle",
+    "pl": "Położyć rybę na talerzu / Nałożyć ryż do miseczki",
+    "pt": "Colocar peixe num prato / Servir arroz numa tigela de arroz",
+    "ro": "A pune peștele pe farfurie / A pune orez în bolul de orez",
+    "ru": "Положить рыбу на тарелку / Наложить рис в пиалу",
+    "sk": "Položiť rybu na tanier / Nabrať ryžu do misky",
+    "es": "Poner pescado en un plato / Servir arroz en un cuenco",
+    "th": "วางปลาบนจาน / ตักข้าวใส่ชามข้าว",
+    "tr": "Balığı tabağa koymak / Pirinci pirinç kâsesine koymak",
+    "uk": "Покласти рибу на тарілку / Накласти рис у миску",
+    "vi": "Đặt cá lên đĩa / Xới cơm vào bát cơm"
+  },
+  "topicId": "dining",
+  "compare": "dishes",
+  "pictureRefs": [
+    "dining/dining_05_sara.webp",
+    "dining/dining_06_chawan.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "dining/dining_05_sara.webp",
+      "highlight": [
+        "皿"
+      ]
+    },
+    {
+      "pictureId": "dining/dining_06_chawan.webp",
+      "highlight": [
+        "茶碗"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A plate is wide and shallow; a rice bowl is deep.",
+    "ko": "접시는 넓고 얕고, 밥그릇은 깊다.",
+    "ar": "الطبق عريض وضحل، أما وعاء الأرز فعميق.",
+    "zh": "盘子又宽又浅，饭碗较深。",
+    "cs": "Talíř je široký a mělký, miska na rýži hluboká.",
+    "nl": "Een bord is breed en ondiep, een rijstkom is diep.",
+    "fi": "Lautanen on leveä ja matala, riisikulho syvä.",
+    "fr": "L’assiette est large et peu profonde, le bol à riz est profond.",
+    "he": "הצלחת רחבה ורדודה, וקערת האורז עמוקה.",
+    "hi": "प्लेट चौड़ी और उथली है, चावल की कटोरी गहरी है।",
+    "hu": "A tányér széles és lapos, a rizses tálka mély.",
+    "id": "Piring lebar dan dangkal, mangkuk nasi dalam.",
+    "it": "Il piatto è largo e poco profondo, la ciotola del riso è profonda.",
+    "ja": "皿は広く浅く、茶碗は深い形です。",
+    "nb": "En tallerken er bred og grunn, en risbolle er dyp.",
+    "pl": "Talerz jest szeroki i płytki, miseczka na ryż głęboka.",
+    "pt": "O prato é largo e raso, a tigela de arroz é funda.",
+    "ro": "Farfuria este lată și puțin adâncă, bolul de orez este adânc.",
+    "ru": "Тарелка широкая и неглубокая, пиала для риса глубокая.",
+    "sk": "Tanier je široký a plytký, miska na ryžu hlboká.",
+    "es": "El plato es ancho y poco profundo; el cuenco de arroz es hondo.",
+    "th": "จานกว้างและตื้น ส่วนชามข้าวลึก",
+    "tr": "Tabak geniş ve sığ, pirinç kâsesi derindir.",
+    "uk": "Тарілка широка й неглибока, миска для рису глибока.",
+    "vi": "Đĩa rộng và nông, bát cơm sâu."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "dining-dishes-identify",
+    "options": [
+      "dining/dining_05_sara.webp",
+      "dining/dining_06_chawan.webp"
+    ],
+    "answerId": "dining/dining_05_sara.webp"
+  }
+}

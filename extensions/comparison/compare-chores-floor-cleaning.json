@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-chores-floor-cleaning",
+  "topicId": "chores",
+  "compare": "floor-cleaning",
+  "title": {
+    "en": "Sweep the floor with a broom / Vacuum the floor",
+    "ko": "빗자루로 바닥을 쓸다 / 청소기를 돌리다",
+    "ar": "اكنس الأرض بالمكنسة اليدوية / نظّف الأرض بالمكنسة الكهربائية",
+    "zh": "用扫帚扫地 / 用吸尘器清扫",
+    "cs": "Zamést podlahu koštětem / Vysát podlahu",
+    "nl": "Veeg de vloer met een bezem / Stofzuig de vloer",
+    "fi": "Lakaise lattia luudalla / Imuroi lattia",
+    "fr": "Balayer le sol avec un balai / Passer l’aspirateur",
+    "he": "לטאטא את הרצפה במטאטא / לשאוב אבק",
+    "hi": "झाड़ू से फ़र्श बुहारना / वैक्यूम क्लीनर चलाना",
+    "hu": "Seprűvel felsöpörni a padlót / Porszívózni",
+    "id": "Menyapu lantai dengan sapu / Membersihkan lantai dengan penyedot debu",
+    "it": "Spazzare il pavimento con la scopa / Passare l’aspirapolvere",
+    "ja": "掃く / 掃除機",
+    "nb": "Feie gulvet med en kost / Støvsuge gulvet",
+    "pl": "Zamiatać podłogę miotłą / Odkurzać podłogę",
+    "pt": "Varrer o chão com uma vassoura / Passar o aspirador",
+    "ro": "A mătura podeaua cu mătura / A aspira podeaua",
+    "ru": "Подметать пол метлой / Пылесосить",
+    "sk": "Pozametať podlahu metlou / Povysávať podlahu",
+    "es": "Barrer el suelo con una escoba / Pasar la aspiradora",
+    "th": "กวาดพื้นด้วยไม้กวาด / ใช้เครื่องดูดฝุ่น",
+    "tr": "Yeri süpürgeyle süpürmek / Elektrikli süpürgeyle temizlik yapmak",
+    "uk": "Підмітати підлогу віником / Пилососити",
+    "vi": "Quét sàn bằng chổi / Dùng máy hút bụi"
+  },
+  "pictureRefs": [
+    "chores/chores_01_haku.webp",
+    "chores/chores_02_soujiki.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "chores/chores_01_haku.webp",
+      "highlight": [
+        "床を掃く"
+      ]
+    },
+    {
+      "pictureId": "chores/chores_02_soujiki.webp",
+      "highlight": [
+        "掃除機"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A broom gathers leaves; a vacuum head cleans the carpet. 掃く (sweep) and 履く (put on shoes) sound alike; listen for 床 or 靴.",
+    "ko": "빗자루는 잎을 모으고 청소기 흡입구는 카펫을 청소한다. 掃く(쓸다)와 履く(신다)는 발음이 같으므로 床와 靴를 듣고 구분한다.",
+    "ar": "تجمع المكنسة اليدوية الأوراق، وتنظف الكهربائية السجادة. 掃く و履く متشابهان في النطق؛ استمع إلى 床 أو 靴.",
+    "zh": "扫帚把落叶扫拢，吸尘器清洁地毯。掃く和履く同音；听清床或靴。",
+    "cs": "Koště shrnuje listí, vysavač čistí koberec. 掃く a 履く znějí stejně; rozlišujte 床 a 靴.",
+    "nl": "Een bezem verzamelt bladeren, een stofzuiger reinigt het tapijt. 掃く en 履く klinken gelijk; luister naar 床 of 靴.",
+    "fi": "Luuta kokoaa lehdet, imuri puhdistaa maton. 掃く ja 履く kuulostavat samoilta; kuuntele sanoja 床 ja 靴.",
+    "fr": "Le balai rassemble les feuilles, l’aspirateur nettoie le tapis. 掃く et 履く se prononcent pareil ; écoutez 床 ou 靴.",
+    "he": "המטאטא אוסף עלים והשואב מנקה את השטיח. ההגייה של 掃く ושל 履く זהה, ולכן הקשיבו ל־床 או ל־靴.",
+    "hi": "झाड़ू पत्ते समेटती है और वैक्यूम कालीन साफ़ करता है। 掃く और 履く का उच्चारण समान है; 床 या 靴 सुनें।",
+    "hu": "A seprű összegyűjti a leveleket, a porszívó tisztítja a szőnyeget. 掃く és 履く ugyanúgy hangzik; figyelj a 床 vagy 靴 szóra.",
+    "id": "Sapu mengumpulkan daun, penyedot debu membersihkan karpet. 掃く dan 履く berbunyi sama; dengarkan 床 atau 靴.",
+    "it": "La scopa raccoglie le foglie, l’aspirapolvere pulisce il tappeto. 掃く e 履く hanno lo stesso suono; ascolta 床 o 靴.",
+    "ja": "ほうきは葉を集め、掃除機はじゅうたんを掃除する。掃くと履くは同音なので、床か靴かを聞き分ける。",
+    "nb": "Kosten samler bladene, støvsugeren renser teppet. 掃く og 履く låter likt; lytt etter 床 eller 靴.",
+    "pl": "Miotła zgarnia liście, odkurzacz czyści dywan. 掃く i 履く brzmią tak samo; słuchaj 床 lub 靴.",
+    "pt": "A vassoura junta as folhas e o aspirador limpa o tapete. 掃く e 履く soam iguais; ouça 床 ou 靴.",
+    "ro": "Mătura adună frunzele, aspiratorul curăță covorul. 掃く și 履く sună la fel; ascultă 床 sau 靴.",
+    "ru": "Метла собирает листья, пылесос чистит ковёр. 掃く и 履く звучат одинаково; различайте 床 и 靴.",
+    "sk": "Metla zhŕňa lístie, vysávač čistí koberec. 掃く a 履く znejú rovnako; počúvajte 床 alebo 靴.",
+    "es": "La escoba reúne hojas y la aspiradora limpia la alfombra. 掃く y 履く suenan igual; escucha 床 o 靴.",
+    "th": "ไม้กวาดรวบใบไม้ เครื่องดูดฝุ่นทำความสะอาดพรม คำว่า 掃く และ 履く ออกเสียงเหมือนกัน ให้ฟัง 床 หรือ 靴",
+    "tr": "Süpürge yaprakları toplar, elektrikli süpürge halıyı temizler. 掃く ve 履く aynı okunur; 床 veya 靴 sözcüğünü dinle.",
+    "uk": "Віник змітає листя, пилосос чистить килим. 掃く і 履く звучать однаково; слухайте 床 або 靴.",
+    "vi": "Chổi gom lá, máy hút bụi làm sạch thảm. 掃く và 履く phát âm giống nhau; hãy nghe 床 hoặc 靴."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "chores-floor-cleaning-identify",
+    "options": [
+      "chores/chores_01_haku.webp",
+      "chores/chores_02_soujiki.webp"
+    ],
+    "answerId": "chores/chores_01_haku.webp"
+  }
+}

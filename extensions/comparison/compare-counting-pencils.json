@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-counting-pencils",
+  "topicId": "counting",
+  "compare": "pencils",
+  "title": {
+    "en": "One pencil / Three pencils",
+    "ko": "연필 한 자루와 세 자루",
+    "ar": "قلم رصاص واحد وثلاثة أقلام",
+    "zh": "一支铅笔和三支铅笔",
+    "cs": "Jedna a tři tužky",
+    "nl": "Eén en drie potloden",
+    "fi": "Yksi ja kolme lyijykynää",
+    "fr": "Un et trois crayons",
+    "he": "עיפרון אחד ושלושה עפרונות",
+    "hi": "एक और तीन पेंसिलें",
+    "hu": "Egy és három ceruza",
+    "id": "Satu dan tiga pensil",
+    "it": "Una matita e tre matite",
+    "ja": "鉛筆の数（一本・三本）",
+    "nb": "Én og tre blyanter",
+    "pl": "Jeden i trzy ołówki",
+    "pt": "Um e três lápis",
+    "ro": "Un creion și trei creioane",
+    "ru": "Один и три карандаша",
+    "sk": "Jedna a tri ceruzky",
+    "es": "Un lápiz y tres lápices",
+    "th": "ดินสอหนึ่งแท่งและสามแท่ง",
+    "tr": "Bir ve üç kurşun kalem",
+    "uk": "Один і три олівці",
+    "vi": "Một và ba cây bút chì"
+  },
+  "pictureRefs": [
+    "counting/counting_03_ippon.webp",
+    "counting/counting_04_sanbon.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "counting/counting_03_ippon.webp",
+      "highlight": [
+        "一本"
+      ]
+    },
+    {
+      "pictureId": "counting/counting_04_sanbon.webp",
+      "highlight": [
+        "三本"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Long thin objects such as pencils use 本. 一本 is read いっぽん and 三本 is read さんぼん.",
+    "ko": "연필처럼 길고 가는 물건은 本으로 셉니다. 一本은 いっぽん, 三本은 さんぼん으로 읽습니다.",
+    "ar": "تُعدّ الأشياء الطويلة الرفيعة مثل أقلام الرصاص باستخدام 本. تُقرأ 一本 هكذا いっぽん وتُقرأ 三本 هكذا さんぼん.",
+    "zh": "铅笔等细长物品用本来计数。一本读作いっぽん，三本读作さんぼん。",
+    "cs": "Dlouhé tenké předměty jako tužky se počítají pomocí 本. 一本 se čte いっぽん a 三本 さんぼん.",
+    "nl": "Lange dunne voorwerpen zoals potloden tel je met 本. 一本 spreek je uit als いっぽん en 三本 als さんぼん.",
+    "fi": "Pitkät ohuet esineet, kuten kynät, lasketaan käyttäen sanaa 本. 一本 luetaan いっぽん ja 三本 さんぼん.",
+    "fr": "Les objets longs et fins comme les crayons se comptent avec 本. 一本 se lit いっぽん et 三本 se lit さんぼん.",
+    "he": "עצמים ארוכים ודקים כמו עפרונות סופרים בעזרת 本. את 一本 קוראים いっぽん ואת 三本 קוראים さんぼん.",
+    "hi": "पेंसिल जैसी लंबी पतली चीज़ों के लिए 本 का प्रयोग होता है। 一本 को いっぽん और 三本 को さんぼん पढ़ते हैं।",
+    "hu": "A hosszú, vékony tárgyakat, például a ceruzákat 本 segítségével számoljuk. 一本 olvasata いっぽん, 三本 olvasata さんぼん.",
+    "id": "Benda panjang dan tipis seperti pensil dihitung dengan 本. 一本 dibaca いっぽん dan 三本 dibaca さんぼん.",
+    "it": "Gli oggetti lunghi e sottili come le matite si contano con 本. 一本 si legge いっぽん e 三本 si legge さんぼん.",
+    "ja": "鉛筆のような細長い物は「本」で数えます。一本は「いっぽん」、三本は「さんぼん」と読みます。",
+    "nb": "Lange, tynne ting som blyanter telles med 本. 一本 leses いっぽん og 三本 leses さんぼん.",
+    "pl": "Długie, cienkie przedmioty, takie jak ołówki, liczy się za pomocą 本. 一本 czyta się いっぽん, a 三本 さんぼん.",
+    "pt": "Objetos compridos e finos, como lápis, contam-se com 本. 一本 lê-se いっぽん e 三本 lê-se さんぼん.",
+    "ro": "Obiectele lungi și subțiri, precum creioanele, se numără cu 本. 一本 se citește いっぽん, iar 三本 さんぼん.",
+    "ru": "Длинные тонкие предметы, например карандаши, считают с 本. 一本 читается いっぽん, а 三本 — さんぼん.",
+    "sk": "Dlhé tenké predmety, napríklad ceruzky, sa počítajú pomocou 本. 一本 sa číta いっぽん a 三本 さんぼん.",
+    "es": "Los objetos largos y delgados como los lápices se cuentan con 本. 一本 se lee いっぽん y 三本 se lee さんぼん.",
+    "th": "สิ่งของยาวเรียวอย่างดินสอใช้ 本 ในการนับ 一本 อ่านว่า いっぽん และ 三本 อ่านว่า さんぼん",
+    "tr": "Kalem gibi uzun ince eşyalar 本 ile sayılır. 一本, いっぽん; 三本, さんぼん diye okunur.",
+    "uk": "Довгі тонкі предмети, наприклад олівці, лічать за допомогою 本. 一本 читається いっぽん, а 三本 — さんぼん.",
+    "vi": "Vật dài và mảnh như bút chì được đếm bằng 本. 一本 đọc là いっぽん, 三本 đọc là さんぼん."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "counting-pencils-identify",
+    "options": [
+      "counting/counting_03_ippon.webp",
+      "counting/counting_04_sanbon.webp"
+    ],
+    "answerId": "counting/counting_04_sanbon.webp"
+  }
+}

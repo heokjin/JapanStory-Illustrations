@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-weather-sky-phenomena",
+  "topicId": "weather",
+  "compare": "sky-phenomena",
+  "title": {
+    "en": "A rainbow appears in the sky / Lightning flashes",
+    "ko": "하늘에 무지개가 뜬다 / 번개가 번쩍인다",
+    "ar": "يظهر قوس قزح في السماء / يومض البرق",
+    "zh": "天空中出现彩虹 / 闪电划过天空",
+    "cs": "Na obloze se objeví duha / Blesk se zableskne",
+    "nl": "Er verschijnt een regenboog aan de hemel / De bliksem flitst",
+    "fi": "Taivaalle ilmestyy sateenkaari / Salama välähtää",
+    "fr": "Un arc-en-ciel apparaît dans le ciel / Un éclair jaillit",
+    "he": "קשת בענן מופיעה בשמיים / ברק מבזיק",
+    "hi": "आसमान में इंद्रधनुष निकलता है / बिजली चमकती है",
+    "hu": "Szivárvány jelenik meg az égen / Felvillan a villám",
+    "id": "Pelangi muncul di langit / Kilat menyambar",
+    "it": "Nel cielo appare un arcobaleno / Lampeggia un fulmine",
+    "ja": "空に虹が出る / 雷が光る",
+    "nb": "En regnbue viser seg på himmelen / Lynet blinker",
+    "pl": "Na niebie pojawia się tęcza / Błyska piorun",
+    "pt": "Aparece um arco-íris no céu / Um relâmpago ilumina o céu",
+    "ro": "Pe cer apare un curcubeu / Fulgerul luminează cerul",
+    "ru": "На небе появляется радуга / Сверкает молния",
+    "sk": "Na oblohe sa objaví dúha / Blýska sa",
+    "es": "Aparece un arcoíris en el cielo / Brilla un relámpago",
+    "th": "สายรุ้งปรากฏบนท้องฟ้า / ฟ้าแลบ",
+    "tr": "Gökyüzünde gökkuşağı beliriyor / Şimşek çakıyor",
+    "uk": "На небі з'являється веселка / Блискавка спалахує",
+    "vi": "Cầu vồng xuất hiện trên bầu trời / Tia chớp lóe sáng"
+  },
+  "pictureRefs": [
+    "weather/weather_07_niji.webp",
+    "weather/weather_08_kaminari.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "weather/weather_07_niji.webp",
+      "highlight": [
+        "虹"
+      ]
+    },
+    {
+      "pictureId": "weather/weather_08_kaminari.webp",
+      "highlight": [
+        "雷"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The colored arc is 虹; the branching flash is 雷.",
+    "ko": "여러 색의 아치는 虹, 가지처럼 갈라진 빛은 雷다.",
+    "ar": "القوس الملون هو «虹»، والوميض المتفرع هو «雷».",
+    "zh": "彩色拱形是虹，分叉的闪光是雷。",
+    "cs": "Barevný oblouk je 虹; rozvětvený záblesk je 雷.",
+    "nl": "De gekleurde boog is 虹; de vertakte lichtflits is 雷.",
+    "fi": "Värikäs kaari on 虹; haarautuva välähdys on 雷.",
+    "fr": "L'arc coloré est 虹; l'éclair ramifié est 雷.",
+    "he": "הקשת הצבעונית היא 虹, והבזק האור המסועף הוא 雷.",
+    "hi": "रंगीन मेहराब 虹 है और शाखाओं जैसी चमक 雷 है।",
+    "hu": "A színes ív a 虹, az elágazó villanás a 雷.",
+    "id": "Busur berwarna adalah 虹; kilatan bercabang adalah 雷.",
+    "it": "L'arco colorato è 虹; il lampo ramificato è 雷.",
+    "ja": "色のついた弧は虹、枝分かれした光は雷です。",
+    "nb": "Den fargede buen er 虹; det forgrenede lysglimtet er 雷.",
+    "pl": "Kolorowy łuk to 虹; rozgałęziony błysk to 雷.",
+    "pt": "O arco colorido é 虹; o clarão ramificado é 雷.",
+    "ro": "Arcul colorat este 虹; lumina ramificată este 雷.",
+    "ru": "Цветная дуга — 虹, разветвлённая вспышка — 雷.",
+    "sk": "Farebný oblúk je 虹; rozvetvený záblesk je 雷.",
+    "es": "El arco de colores es 虹; el destello ramificado es 雷.",
+    "th": "ส่วนโค้งหลากสีคือ 虹 ส่วนแสงที่แตกแขนงคือ 雷",
+    "tr": "Renkli yay 虹, dallanan parıltı 雷 demektir.",
+    "uk": "Кольорова дуга — 虹, розгалужений спалах — 雷.",
+    "vi": "Cung nhiều màu là 虹; tia sáng phân nhánh là 雷."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "weather-sky-phenomena-identify",
+    "options": [
+      "weather/weather_07_niji.webp",
+      "weather/weather_08_kaminari.webp"
+    ],
+    "answerId": "weather/weather_08_kaminari.webp"
+  }
+}

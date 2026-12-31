@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-kitchen-cooking-methods",
+  "topicId": "kitchen",
+  "compare": "cooking-methods",
+  "title": {
+    "en": "Simmer vegetables in a pot / Stir-fry vegetables in a frying pan",
+    "ko": "냄비에서 채소를 끓인다 / 프라이팬에 채소를 볶는다",
+    "ar": "اطه الخضار في قدر / قلّب الخضار في مقلاة على النار",
+    "zh": "用锅煮蔬菜 / 用平底锅炒蔬菜",
+    "cs": "Povařit zeleninu v hrnci / Orestovat zeleninu na pánvi",
+    "nl": "Groenten in een pan laten sudderen / Groenten in een koekenpan roerbakken",
+    "fi": "Hauduttaa vihanneksia kattilassa / Paistaa vihanneksia pannulla sekoittaen",
+    "fr": "Faire mijoter des légumes dans une casserole / Faire sauter des légumes à la poêle",
+    "he": "לבשל ירקות בסיר / להקפיץ ירקות במחבת",
+    "hi": "बर्तन में सब्ज़ियाँ उबालना / कड़ाही में सब्ज़ियाँ भूनना",
+    "hu": "Zöldséget főzni egy lábasban / Zöldséget pirítani serpenyőben",
+    "id": "Merebus sayuran dalam panci / Menumis sayuran di wajan",
+    "it": "Cuocere le verdure in una pentola / Saltare le verdure in padella",
+    "ja": "煮る / 炒める",
+    "nb": "Koke grønnsaker i en gryte / Steke grønnsaker under omrøring i en panne",
+    "pl": "Gotować warzywa w garnku / Podsmażać warzywa na patelni",
+    "pt": "Cozinhar legumes numa panela / Saltear legumes numa frigideira",
+    "ro": "A fierbe legumele într-o oală / A sota legumele în tigaie",
+    "ru": "Сварить овощи в кастрюле / Обжарить овощи на сковороде",
+    "sk": "Povariť zeleninu v hrnci / Orestovať zeleninu na panvici",
+    "es": "Cocer verduras en una olla / Saltear verduras en una sartén",
+    "th": "ต้มผักในหม้อ / ผัดผักในกระทะ",
+    "tr": "Tencerede sebze haşlamak / Tavada sebze sotelemek",
+    "uk": "Варити овочі в каструлі / Обсмажити овочі на пательні",
+    "vi": "Nấu rau củ trong nồi / Xào rau củ trong chảo"
+  },
+  "pictureRefs": [
+    "kitchen/kitchen_03_niru.webp",
+    "kitchen/kitchen_04_itameru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "kitchen/kitchen_03_niru.webp",
+      "highlight": [
+        "煮る"
+      ]
+    },
+    {
+      "pictureId": "kitchen/kitchen_04_itameru.webp",
+      "highlight": [
+        "炒める"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Vegetables simmer in broth in the pot; they are fried with little oil in the pan.",
+    "ko": "냄비에서는 국물에 채소를 끓이고, 팬에서는 적은 기름으로 볶는다.",
+    "ar": "تُطهى الخضار في مرق داخل قدر، وتُقلى مع قليل من الزيت في مقلاة.",
+    "zh": "蔬菜在锅里的汤汁中煮；在平底锅里用少量油炒。",
+    "cs": "Zelenina se vaří ve vývaru v hrnci, na pánvi se restuje s trochou oleje.",
+    "nl": "Groenten sudderen in bouillon in de pan; in de koekenpan worden ze in weinig olie gebakken.",
+    "fi": "Vihanneksia haudutetaan liemessä kattilassa ja paistetaan pannulla tilkassa öljyä.",
+    "fr": "Les légumes mijotent dans le bouillon de la casserole et sautent dans un peu d’huile à la poêle.",
+    "he": "הירקות מתבשלים בציר בסיר ומוקפצים במחבת במעט שמן.",
+    "hi": "बर्तन में सब्ज़ियाँ रस में पकती हैं, पैन में थोड़े तेल में भुनती हैं।",
+    "hu": "A zöldség a lábasban lében fő, a serpenyőben kevés olajban pirul.",
+    "id": "Sayuran direbus dalam kuah di panci, dan ditumis dengan sedikit minyak di wajan.",
+    "it": "Le verdure cuociono nel brodo in pentola e saltano con poco olio in padella.",
+    "ja": "鍋では汁の中で煮て、フライパンでは少量の油で炒めます。",
+    "nb": "Grønnsakene kokes i kraft i gryta og stekes i litt olje i panna.",
+    "pl": "Warzywa gotują się w bulionie w garnku i smażą w niewielkiej ilości oleju na patelni.",
+    "pt": "Os legumes cozem no caldo da panela e salteiam-se com pouco óleo na frigideira.",
+    "ro": "Legumele fierb în zeamă în oală și se sotează cu puțin ulei în tigaie.",
+    "ru": "В кастрюле овощи варятся в бульоне, а на сковороде жарятся в небольшом количестве масла.",
+    "sk": "Zelenina sa varí vo vývare v hrnci a restuje na troche oleja na panvici.",
+    "es": "Las verduras se cuecen en caldo en la olla y se saltean con poco aceite en la sartén.",
+    "th": "ผักต้มในน้ำซุปในหม้อ ส่วนในกระทะใช้น้ำมันเล็กน้อยผัด",
+    "tr": "Sebzeler tencerede suda pişer, tavada az yağla sotelenir.",
+    "uk": "Овочі варяться в бульйоні в каструлі й обсмажуються в невеликій кількості олії на пательні.",
+    "vi": "Rau củ được nấu trong nước dùng trong nồi, còn trên chảo được xào với ít dầu."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "kitchen-cooking-methods-identify",
+    "options": [
+      "kitchen/kitchen_03_niru.webp",
+      "kitchen/kitchen_04_itameru.webp"
+    ],
+    "answerId": "kitchen/kitchen_04_itameru.webp"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-wear-removal",
+  "topicId": "wear",
+  "compare": "removal",
+  "title": {
+    "en": "Take off your shoes at the entrance / Take off your glasses",
+    "ko": "현관에서 신발을 벗는다 / 안경을 벗는다",
+    "ar": "اخلع حذاءك عند المدخل / انزع نظارتك",
+    "zh": "在玄关脱鞋 / 摘下眼镜",
+    "cs": "Zujte si boty u vchodu / Sundejte si brýle",
+    "nl": "Trek je schoenen uit bij de ingang / Zet je bril af",
+    "fi": "Riisu kengät eteisessä / Ota silmälasit pois",
+    "fr": "Enlever ses chaussures à l’entrée / Enlever ses lunettes",
+    "he": "לחלוץ נעליים בכניסה / להסיר את המשקפיים",
+    "hi": "प्रवेश द्वार पर जूते उतारना / चश्मा उतारना",
+    "hu": "Vedd le a cipődet a bejáratnál / Vedd le a szemüvegedet",
+    "id": "Lepas sepatu di pintu masuk / Lepas kacamata",
+    "it": "Togliersi le scarpe all’ingresso / Togliersi gli occhiali",
+    "ja": "脱ぐ / 外す",
+    "nb": "Ta av skoene i gangen / Ta av brillene",
+    "pl": "Zdejmij buty przy wejściu / Zdejmij okulary",
+    "pt": "Tirar os sapatos na entrada / Tirar os óculos",
+    "ro": "Descalță-te la intrare / Scoate-ți ochelarii",
+    "ru": "Снять обувь у входа / Снять очки",
+    "sk": "Vyzuj si topánky pri vchode / Daj si dole okuliare",
+    "es": "Quitarse los zapatos en la entrada / Quitarse las gafas",
+    "th": "ถอดรองเท้าที่ทางเข้า / ถอดแว่นตา",
+    "tr": "Girişte ayakkabılarını çıkar / Gözlüğünü çıkar",
+    "uk": "Зняти взуття біля входу / Зняти окуляри",
+    "vi": "Cởi giày ở lối vào / Tháo kính"
+  },
+  "pictureRefs": [
+    "wear/wear_01_nugu.webp",
+    "wear/wear_02_hazusu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "wear/wear_01_nugu.webp",
+      "highlight": [
+        "脱ぐ"
+      ]
+    },
+    {
+      "pictureId": "wear/wear_02_hazusu.webp",
+      "highlight": [
+        "外す"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Shoes come off the feet with 脱ぐ; glasses come away from the face with 外す.",
+    "ko": "발에서 신발을 벗으면 脱ぐ, 얼굴에서 안경을 떼면 外す를 쓴다.",
+    "ar": "يُستخدم «脱ぐ» لخلع الحذاء عن القدم و«外す» لنزع النظارة عن الوجه.",
+    "zh": "从脚上脱鞋用脱ぐ，从脸上摘眼镜用外す。",
+    "cs": "Zutí bot označuje 脱ぐ, sundání brýlí 外す.",
+    "nl": "脱ぐ betekent schoenen uittrekken, 外す een bril afzetten.",
+    "fi": "Kengät riisutaan (脱ぐ), silmälasit otetaan pois (外す).",
+    "fr": "脱ぐ sert à enlever les chaussures, 外す à retirer les lunettes.",
+    "he": "脱ぐ משמש לחליצת נעליים, 外す להסרת משקפיים.",
+    "hi": "जूते उतारने के लिए 脱ぐ और चश्मा हटाने के लिए 外す कहते हैं।",
+    "hu": "A cipő levételére 脱ぐ, a szemüveg levételére 外す használatos.",
+    "id": "脱ぐ digunakan untuk melepas sepatu; 外す untuk melepas kacamata.",
+    "it": "脱ぐ si usa per togliere le scarpe, 外す per togliere gli occhiali.",
+    "ja": "靴を足から脱ぐときは「脱ぐ」、眼鏡を顔から取るときは「外す」を使う。",
+    "nb": "脱ぐ brukes om å ta av sko, 外す om å ta av briller.",
+    "pl": "脱ぐ oznacza zdejmowanie butów, 外す zdejmowanie okularów.",
+    "pt": "脱ぐ usa-se para tirar os sapatos, 外す para retirar os óculos.",
+    "ro": "脱ぐ se folosește la descălțare, 外す la scoaterea ochelarilor.",
+    "ru": "Для снятия обуви используют 脱ぐ, для снятия очков — 外す.",
+    "sk": "Na vyzúvanie topánok sa používa 脱ぐ, na skladanie okuliarov 外す.",
+    "es": "脱ぐ se usa para quitarse los zapatos, 外す para quitarse las gafas.",
+    "th": "ใช้ 脱ぐ เมื่อถอดรองเท้า และ 外す เมื่อถอดแว่นตา",
+    "tr": "Ayakkabıyı çıkarmak için 脱ぐ, gözlüğü çıkarmak için 外す kullanılır.",
+    "uk": "Для зняття взуття вживають 脱ぐ, для зняття окулярів — 外す.",
+    "vi": "脱ぐ dùng khi cởi giày, 外す dùng khi tháo kính."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "wear-removal-identify",
+    "options": [
+      "wear/wear_01_nugu.webp",
+      "wear/wear_02_hazusu.webp"
+    ],
+    "answerId": "wear/wear_01_nugu.webp"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-shopping-try-on",
+  "topicId": "shopping",
+  "compare": "try-on",
+  "title": {
+    "en": "Try on a coat / Try on shoes",
+    "ko": "코트를 입어 보다 / 신발을 신어 보다",
+    "ar": "تجربة معطف / تجربة حذاء",
+    "zh": "试穿外套 / 试穿鞋子",
+    "cs": "Vyzkoušet si kabát / Vyzkoušet si boty",
+    "nl": "Een jas passen / Schoenen passen",
+    "fi": "Sovittaa takkia / Sovittaa kenkiä",
+    "fr": "Essayer un manteau / Essayer des chaussures",
+    "he": "למדוד מעיל / למדוד נעליים",
+    "hi": "कोट पहनकर देखना / जूते पहनकर देखना",
+    "hu": "Kabátot felpróbálni / Cipőt felpróbálni",
+    "id": "Mencoba mantel / Mencoba sepatu",
+    "it": "Provare un cappotto / Provare delle scarpe",
+    "ja": "コートを試着する / 靴の試し履きをする",
+    "nb": "Prøve en frakk / Prøve sko",
+    "pl": "Przymierzyć płaszcz / Przymierzyć buty",
+    "pt": "Experimentar um casaco / Experimentar sapatos",
+    "ro": "A proba un palton / A proba pantofi",
+    "ru": "Примерять пальто / Примерять обувь",
+    "sk": "Vyskúšať si kabát / Vyskúšať si topánky",
+    "es": "Probarse un abrigo / Probarse unos zapatos",
+    "th": "ลองสวมเสื้อโค้ต / ลองสวมรองเท้า",
+    "tr": "Palto denemek / Ayakkabı denemek",
+    "uk": "Приміряти пальто / Приміряти взуття",
+    "vi": "Thử áo khoác / Thử giày"
+  },
+  "pictureRefs": [
+    "shopping/shopping_09_shichaku.webp",
+    "shopping/shopping_10_tameshibaki.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "shopping/shopping_09_shichaku.webp",
+      "highlight": [
+        "試着する"
+      ]
+    },
+    {
+      "pictureId": "shopping/shopping_10_tameshibaki.webp",
+      "highlight": [
+        "試し履き"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A coat and shoes are both being tried on. 試し履き specifically refers to trying on footwear.",
+    "ko": "코트와 신발을 각각 시험 착용한다. 試し履き는 특히 신발을 신어 보는 것을 뜻한다.",
+    "ar": "يُجَرَّب المعطف والحذاء. تشير كلمة 試し履き تحديدًا إلى تجربة ارتداء الحذاء.",
+    "zh": "两幅图分别试穿外套和鞋。試し履き专指试穿鞋类。",
+    "cs": "Zkouší se kabát i boty. 試し履き označuje konkrétně zkoušení obuvi.",
+    "nl": "Een jas en schoenen worden gepast. 試し履き verwijst specifiek naar het passen van schoeisel.",
+    "fi": "Sekä takkia että kenkiä sovitetaan. 試し履き tarkoittaa erityisesti jalkineiden sovittamista.",
+    "fr": "On essaie un manteau et des chaussures. 試し履き désigne précisément l'essayage de chaussures.",
+    "he": "בשתי התמונות מודדים פריטים: מעיל ונעליים. הביטוי 試し履き מציין מדידת נעליים במיוחד.",
+    "hi": "कोट और जूते पहनकर देखे जा रहे हैं। 試し履き विशेष रूप से जूते आज़माने को कहते हैं।",
+    "hu": "Kabátot és cipőt próbálnak fel. A 試し履き kifejezetten lábbeli felpróbálását jelenti.",
+    "id": "Mantel dan sepatu sama-sama dicoba. 試し履き khusus berarti mencoba alas kaki.",
+    "it": "Si provano un cappotto e delle scarpe. 試し履き indica specificamente la prova delle calzature.",
+    "ja": "コートと靴をそれぞれ試している。試し履きは特に履物を試すことを表す。",
+    "nb": "Både frakk og sko prøves. 試し履き betyr spesielt å prøve fottøy.",
+    "pl": "Przymierzane są płaszcz i buty. 試し履き oznacza konkretnie przymierzanie obuwia.",
+    "pt": "Experimentam-se um casaco e sapatos. 試し履き refere-se especificamente a experimentar calçado.",
+    "ro": "Se probează un palton și pantofi. 試し履き desemnează în mod specific probarea încălțămintei.",
+    "ru": "Примеряют пальто и обувь. 試し履き означает именно примерку обуви.",
+    "sk": "Skúša sa kabát aj obuv. 試し履き označuje konkrétne skúšanie obuvi.",
+    "es": "Se prueban un abrigo y zapatos. 試し履き se refiere específicamente a probarse calzado.",
+    "th": "มีการลองเสื้อโค้ตและรองเท้า คำว่า 試し履き หมายถึงการลองรองเท้าโดยเฉพาะ",
+    "tr": "Palto ve ayakkabı deneniyor. 試し履き özellikle ayakkabı denemeyi ifade eder.",
+    "uk": "Приміряють пальто й взуття. 試し履き означає саме приміряння взуття.",
+    "vi": "Áo khoác và giày đều được thử. 試し履き chỉ riêng việc thử giày dép."
+  },
+  "mode": "explain"
+}

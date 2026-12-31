@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-feelings-surprise-trouble",
+  "topicId": "feelings",
+  "compare": "surprise-trouble",
+  "title": {
+    "en": "Surprise and difficulty",
+    "ko": "놀람과 곤란함",
+    "ar": "الفزع والمأزق",
+    "zh": "惊讶与困扰",
+    "cs": "Překvapení a potíže",
+    "nl": "Schrik en problemen",
+    "fi": "Säikähdys ja pulma",
+    "fr": "Surprise et difficulté",
+    "he": "הפתעה וקושי",
+    "hi": "चौंकना और परेशानी",
+    "hu": "Meglepetés és nehézség",
+    "id": "Terkejut dan kesulitan",
+    "it": "Sorpresa e difficoltà",
+    "ja": "驚く・困る",
+    "nb": "Forskrekkelse og vanskelighet",
+    "pl": "Zaskoczenie i kłopot",
+    "pt": "Susto e dificuldade",
+    "ro": "Surpriză și dificultate",
+    "ru": "Испуг и затруднение",
+    "sk": "Prekvapenie a ťažkosti",
+    "es": "Sorpresa y dificultad",
+    "th": "ความตกใจและความลำบาก",
+    "tr": "Şaşkınlık ve sıkıntı",
+    "uk": "Переляк і скрута",
+    "vi": "Giật mình và khó khăn"
+  },
+  "pictureRefs": [
+    "feelings/feelings_07_odoroku.webp",
+    "feelings/feelings_08_komaru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "feelings/feelings_07_odoroku.webp",
+      "highlight": [
+        "大きな音に"
+      ]
+    },
+    {
+      "pictureId": "feelings/feelings_08_komaru.webp",
+      "highlight": [
+        "雨で"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The fallen lid suggests a sudden sound; the rain and lack of an umbrella explain the difficulty.",
+    "ko": "떨어진 뚜껑은 갑작스러운 소리를, 비와 우산이 없는 상황은 곤란함을 설명한다.",
+    "ar": "الغطاء الساقط يوحي بصوت مفاجئ، والمطر وعدم وجود مظلة يوضحان سبب المأزق.",
+    "zh": "掉落的锅盖暗示突如其来的声响，雨天没伞则解释了困境。",
+    "cs": "Upadlá poklička naznačuje náhlý zvuk; déšť a chybějící deštník vysvětlují potíže.",
+    "nl": "Het gevallen deksel wijst op een plots geluid; regen zonder paraplu verklaart de problemen.",
+    "fi": "Pudonnut kansi viittaa äkilliseen ääneen; sade ja sateenvarjon puute selittävät pulman.",
+    "fr": "Le couvercle tombé évoque un bruit soudain; la pluie et l'absence de parapluie expliquent l'embarras.",
+    "he": "המכסה שנפל מרמז על רעש פתאומי; הגשם והיעדר מטרייה מסבירים את הקושי.",
+    "hi": "गिरा हुआ ढक्कन अचानक आवाज़ का संकेत देता है; बारिश और छाते की कमी परेशानी समझाती है।",
+    "hu": "A leesett fedő hirtelen zajra utal; az eső és az esernyő hiánya magyarázza a gondot.",
+    "id": "Tutup panci yang jatuh mengisyaratkan suara mendadak; hujan tanpa payung menjelaskan kesulitannya.",
+    "it": "Il coperchio caduto suggerisce un rumore improvviso; la pioggia senza ombrello spiega la difficoltà.",
+    "ja": "落ちたふたは突然の音を示唆し、雨と傘がないことは困る理由を示します。",
+    "nb": "Det falne lokket antyder en plutselig lyd; regnet og mangelen på paraply forklarer problemet.",
+    "pl": "Upuszczona pokrywka sugeruje nagły dźwięk; deszcz bez parasola wyjaśnia kłopot.",
+    "pt": "A tampa caída sugere um som repentino; a chuva e a falta de guarda-chuva explicam a dificuldade.",
+    "ro": "Capacul căzut sugerează un zgomot brusc; ploaia și lipsa umbrelei explică dificultatea.",
+    "ru": "Упавшая крышка намекает на внезапный звук; дождь и отсутствие зонта объясняют затруднение.",
+    "sk": "Spadnutá pokrievka naznačuje náhly zvuk; dážď a chýbajúci dáždnik vysvetľujú ťažkosti.",
+    "es": "La tapa caída sugiere un ruido repentino; la lluvia y la falta de paraguas explican el apuro.",
+    "th": "ฝาหม้อที่ตกสื่อถึงเสียงกะทันหัน ฝนและการไม่มีร่มอธิบายความลำบาก",
+    "tr": "Düşen kapak ani bir sesi düşündürür; yağmur ve şemsiye olmaması sıkıntıyı açıklar.",
+    "uk": "Кришка, що впала, натякає на раптовий звук; дощ і відсутність парасолі пояснюють труднощі.",
+    "vi": "Nắp nồi rơi gợi tiếng động bất ngờ; trời mưa và không có ô giải thích tình cảnh khó khăn."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "feelings-surprise-trouble-identify",
+    "options": [
+      "feelings/feelings_07_odoroku.webp",
+      "feelings/feelings_08_komaru.webp"
+    ],
+    "answerId": "feelings/feelings_08_komaru.webp"
+  }
+}

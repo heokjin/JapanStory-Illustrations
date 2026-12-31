@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-body-low",
+  "topicId": "body",
+  "compare": "low",
+  "title": {
+    "en": "Squat in front of the flowers / Lie down on the mat",
+    "ko": "꽃 앞에 쪼그려 앉는다 / 매트에 눕는다",
+    "ar": "يقرفص أمام الزهور / يستلقي على البساط",
+    "zh": "在花朵前蹲下 / 躺在垫子上",
+    "cs": "Dřepnout si před květinami / Lehnout si na podložku",
+    "nl": "Voor de bloemen hurken / Op de mat gaan liggen",
+    "fi": "Mennä kyykkyyn kukkien eteen / Asettua makuulle matolle",
+    "fr": "S’accroupir devant les fleurs / S’allonger sur le tapis",
+    "he": "לכרוע מול הפרחים / לשכב על המזרן",
+    "hi": "फूलों के सामने उकड़ूँ बैठना / चटाई पर लेटना",
+    "hu": "Leguggolni a virágok elé / Lefeküdni a matracra",
+    "id": "Berjongkok di depan bunga / Berbaring di atas matras",
+    "it": "Accovacciarsi davanti ai fiori / Sdraiarsi sul tappetino",
+    "ja": "しゃがむ / 横になる",
+    "nb": "Sette seg på huk foran blomstene / Legge seg på matten",
+    "pl": "Przykucnąć przed kwiatami / Położyć się na macie",
+    "pt": "Agachar-se diante das flores / Deitar-se no tapete",
+    "ro": "A se ghemui în fața florilor / A se întinde pe saltea",
+    "ru": "Присесть на корточки перед цветами / Лечь на коврик",
+    "sk": "Čupnúť si pred kvety / Ľahnúť si na podložku",
+    "es": "Ponerse en cuclillas delante de las flores / Acostarse sobre la colchoneta",
+    "th": "นั่งยอง ๆ หน้าดอกไม้ / นอนลงบนเสื่อ",
+    "tr": "Çiçeklerin önünde çömelmek / Matın üzerine uzanmak",
+    "uk": "Присісти навпочіпки перед квітами / Лягти на килимок",
+    "vi": "Ngồi xổm trước những bông hoa / Nằm xuống thảm"
+  },
+  "pictureRefs": [
+    "body/body_11_shagamu.webp",
+    "body/body_12_yokoninaru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "body/body_11_shagamu.webp",
+      "highlight": [
+        "しゃがむ"
+      ]
+    },
+    {
+      "pictureId": "body/body_12_yokoninaru.webp",
+      "highlight": [
+        "横になる"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "When しゃがむ, the hips are lowered above the feet; in 横になる, the body rests lengthwise on the mat.",
+    "ko": "しゃがむ는 발 위쪽으로 엉덩이를 낮추는 자세이고 横になる는 매트에 몸을 길게 눕히는 자세다.",
+    "ar": "في しゃがむ ينخفض الورك فوق القدمين، وفي 横になる يستلقي الجسم على امتداد البساط.",
+    "zh": "しゃがむ 时臀部降低但在双脚上方，横になる 时身体沿垫子躺下。",
+    "cs": "Při しゃがむ klesají boky nad chodidla, při 横になる tělo leží podélně na podložce.",
+    "nl": "Bij しゃがむ zakken de heupen boven de voeten, bij 横になる ligt het lichaam languit op de mat.",
+    "fi": "しゃがむ-asennossa lantio laskeutuu jalkojen yläpuolelle, 横になる-asennossa vartalo lepää pitkällään matolla.",
+    "fr": "Dans しゃがむ, les hanches s’abaissent au-dessus des pieds ; dans 横になる, le corps est allongé sur le tapis.",
+    "he": "ב־しゃがむ האגן יורד מעל כפות הרגליים, וב־横になる הגוף שוכב לאורכו של המזרן.",
+    "hi": "しゃがむ में कूल्हे पैरों के ऊपर नीचे आते हैं, जबकि 横になる में शरीर चटाई पर लंबा लेटता है।",
+    "hu": "しゃがむ esetén a csípő a lábak fölé süllyed, 横になる esetén a test elnyújtózik a matracon.",
+    "id": "Pada しゃがむ pinggul turun di atas kaki; pada 横になる tubuh berbaring memanjang di matras.",
+    "it": "In しゃがむ le anche si abbassano sopra i piedi; in 横になる il corpo è disteso sul tappetino.",
+    "ja": "しゃがむと腰は足の上で低くなります。横になると体全体がマットに沿って伸びます。",
+    "nb": "Ved しゃがむ senkes hoftene over føttene; ved 横になる ligger kroppen langs matten.",
+    "pl": "Przy しゃがむ biodra opadają nad stopami, a przy 横になる ciało leży wzdłuż maty.",
+    "pt": "Em しゃがむ, os quadris descem sobre os pés; em 横になる, o corpo fica deitado ao longo do tapete.",
+    "ro": "În しゃがむ șoldurile coboară deasupra picioarelor; în 横になる corpul stă întins pe saltea.",
+    "ru": "В しゃがむ таз опускается над стопами, а в 横になる тело лежит вдоль коврика.",
+    "sk": "Pri しゃがむ klesajú boky nad chodidlá, pri 横になる telo leží pozdĺž podložky.",
+    "es": "En しゃがむ las caderas bajan sobre los pies; en 横になる el cuerpo yace a lo largo de la colchoneta.",
+    "th": "しゃがむ คือย่อตัวให้สะโพกต่ำลงเหนือเท้า ส่วน 横になる คือนอนเหยียดยาวบนเสื่อ",
+    "tr": "しゃがむ sırasında kalçalar ayakların üzerinde alçalır; 横になる sırasında beden mat boyunca uzanır.",
+    "uk": "У しゃがむ таз опускається над стопами, у 横になる тіло лежить уздовж килимка.",
+    "vi": "Khi しゃがむ, hông hạ thấp phía trên bàn chân; khi 横になる, cơ thể nằm dọc trên thảm."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "body-low-identify",
+    "options": [
+      "body/body_11_shagamu.webp",
+      "body/body_12_yokoninaru.webp"
+    ],
+    "answerId": "body/body_12_yokoninaru.webp"
+  }
+}

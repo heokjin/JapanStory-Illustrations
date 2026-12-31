@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-feelings-cooking-skill",
+  "topicId": "feelings",
+  "compare": "cooking-skill",
+  "title": {
+    "en": "Good at cooking or not",
+    "ko": "요리를 잘함과 서툼",
+    "ar": "المهارة والصعوبة في الطبخ",
+    "zh": "擅长与不擅长做饭",
+    "cs": "Umět a neumět vařit",
+    "nl": "Goed en minder goed koken",
+    "fi": "Ruoanlaiton taito ja vaikeus",
+    "fr": "Aisance et difficulté en cuisine",
+    "he": "מיומנות וקושי בבישול",
+    "hi": "खाना बनाने की कुशलता और कठिनाई",
+    "hu": "Ügyesség és nehézség a főzésben",
+    "id": "Pandai dan kurang pandai memasak",
+    "it": "Abilità e difficoltà in cucina",
+    "ja": "料理が得意・苦手",
+    "nb": "Flink og mindre flink til å lage mat",
+    "pl": "Wprawa i trudności w gotowaniu",
+    "pt": "Habilidade e dificuldade na cozinha",
+    "ro": "Pricepere și dificultate la gătit",
+    "ru": "Умение и трудности в готовке",
+    "sk": "Zručnosť a ťažkosti pri varení",
+    "es": "Facilidad y dificultad para cocinar",
+    "th": "ความถนัดและไม่ถนัดทำอาหาร",
+    "tr": "Yemek yapma becerisi ve güçlüğü",
+    "uk": "Вправність і труднощі в готуванні",
+    "vi": "Giỏi và không giỏi nấu ăn"
+  },
+  "pictureRefs": [
+    "feelings/feelings_09_tokui.webp",
+    "feelings/feelings_10_nigate.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "feelings/feelings_09_tokui.webp",
+      "highlight": [
+        "料理が"
+      ]
+    },
+    {
+      "pictureId": "feelings/feelings_10_nigate.webp",
+      "highlight": [
+        "料理が"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The finished dishes and burnt omelet suggest skill and difficulty in cooking.",
+    "ko": "완성된 요리와 탄 달걀말이가 요리를 잘하는 상황과 어려워하는 상황을 암시한다.",
+    "ar": "الأطباق الجاهزة والعجة المحترقة يوحيان بالمهارة وصعوبة الطبخ.",
+    "zh": "做好的菜和烧焦的蛋卷暗示擅长或不擅长做饭。",
+    "cs": "Hotové pokrmy a připálená omeleta naznačují zručnost a obtíže při vaření.",
+    "nl": "De bereide gerechten en verbrande omelet suggereren kookvaardigheid en moeite met koken.",
+    "fi": "Valmiit annokset ja palanut munakas viittaavat ruoanlaittotaitoon ja hankaluuksiin.",
+    "fr": "Les plats réussis et l'omelette brûlée suggèrent l'aisance et la difficulté en cuisine.",
+    "he": "המנות המוכנות והחביתה השרופה מעידות על מיומנות ועל קושי בבישול.",
+    "hi": "तैयार व्यंजन और जला हुआ ऑमलेट खाना बनाने की कुशलता और कठिनाई के संकेत हैं।",
+    "hu": "Az elkészült ételek és a megégett omlett a főzésben való jártasságot és nehézséget jelzik.",
+    "id": "Hidangan yang rapi dan telur gulung yang gosong mengisyaratkan kemampuan dan kesulitan memasak.",
+    "it": "I piatti riusciti e la frittata bruciata suggeriscono abilità e difficoltà in cucina.",
+    "ja": "出来上がった料理と焦げた卵焼きが、料理が得意なことと苦手なことを示唆します。",
+    "nb": "De ferdige rettene og den brente omeletten antyder dyktighet og vansker med matlaging.",
+    "pl": "Gotowe potrawy i przypalony omlet sugerują wprawę i trudności w gotowaniu.",
+    "pt": "Os pratos prontos e a omelete queimada sugerem habilidade e dificuldade na cozinha.",
+    "ro": "Mâncărurile reușite și omleta arsă sugerează pricepere și dificultate la gătit.",
+    "ru": "Готовые блюда и подгоревший омлет намекают на умение и трудности в готовке.",
+    "sk": "Hotové jedlá a pripálená omeleta naznačujú zručnosť a ťažkosti pri varení.",
+    "es": "Los platos bien hechos y la tortilla quemada sugieren habilidad y dificultad para cocinar.",
+    "th": "อาหารที่ทำสำเร็จและไข่ม้วนไหม้สื่อถึงความถนัดและความไม่ถนัดในการทำอาหาร",
+    "tr": "Hazır yemekler ve yanmış omlet yemek yapma becerisini ve güçlüğünü düşündürür.",
+    "uk": "Готові страви й підгорілий омлет натякають на вправність і труднощі в готуванні.",
+    "vi": "Các món ăn hoàn chỉnh và trứng cuộn cháy gợi khả năng và khó khăn khi nấu ăn."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "feelings-cooking-skill-identify",
+    "options": [
+      "feelings/feelings_09_tokui.webp",
+      "feelings/feelings_10_nigate.webp"
+    ],
+    "answerId": "feelings/feelings_09_tokui.webp"
+  }
+}

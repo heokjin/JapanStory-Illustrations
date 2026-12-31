@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-counting-books",
+  "topicId": "counting",
+  "compare": "books",
+  "title": {
+    "en": "One book / Three books",
+    "ko": "책 한 권과 세 권",
+    "ar": "كتاب واحد وثلاثة كتب",
+    "zh": "一本书和三本书",
+    "cs": "Jedna a tři knihy",
+    "nl": "Eén en drie boeken",
+    "fi": "Yksi ja kolme kirjaa",
+    "fr": "Un et trois livres",
+    "he": "ספר אחד ושלושה ספרים",
+    "hi": "एक और तीन किताबें",
+    "hu": "Egy és három könyv",
+    "id": "Satu dan tiga buku",
+    "it": "Un libro e tre libri",
+    "ja": "本の数（一冊・三冊）",
+    "nb": "Én og tre bøker",
+    "pl": "Jedna i trzy książki",
+    "pt": "Um e três livros",
+    "ro": "O carte și trei cărți",
+    "ru": "Одна и три книги",
+    "sk": "Jedna a tri knihy",
+    "es": "Un libro y tres libros",
+    "th": "หนังสือหนึ่งเล่มและสามเล่ม",
+    "tr": "Bir ve üç kitap",
+    "uk": "Одна і три книжки",
+    "vi": "Một và ba quyển sách"
+  },
+  "pictureRefs": [
+    "counting/counting_07_issatsu.webp",
+    "counting/counting_08_sansatsu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "counting/counting_07_issatsu.webp",
+      "highlight": [
+        "一冊"
+      ]
+    },
+    {
+      "pictureId": "counting/counting_08_sansatsu.webp",
+      "highlight": [
+        "三冊"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Bound books use 冊. 一冊 is read いっさつ and 三冊 is read さんさつ.",
+    "ko": "제본된 책은 冊으로 셉니다. 一冊은 いっさつ, 三冊은 さんさつ로 읽습니다.",
+    "ar": "تُعدّ الكتب المجلدة باستخدام 冊. تُقرأ 一冊 هكذا いっさつ وتُقرأ 三冊 هكذا さんさつ.",
+    "zh": "装订成册的书用冊来计数。一冊读作いっさつ，三冊读作さんさつ。",
+    "cs": "Vázané knihy se počítají pomocí 冊. 一冊 se čte いっさつ a 三冊 さんさつ.",
+    "nl": "Gebonden boeken tel je met 冊. 一冊 spreek je uit als いっさつ en 三冊 als さんさつ.",
+    "fi": "Sidotut kirjat lasketaan käyttäen sanaa 冊. 一冊 luetaan いっさつ ja 三冊 さんさつ.",
+    "fr": "Les livres reliés se comptent avec 冊. 一冊 se lit いっさつ et 三冊 se lit さんさつ.",
+    "he": "ספרים כרוכים סופרים בעזרת 冊. את 一冊 קוראים いっさつ ואת 三冊 קוראים さんさつ.",
+    "hi": "बंधी हुई किताबों के लिए 冊 का प्रयोग होता है। 一冊 को いっさつ और 三冊 को さんさつ पढ़ते हैं।",
+    "hu": "Bekötött könyvekhez 冊 használatos. 一冊 olvasata いっさつ, 三冊 olvasata さんさつ.",
+    "id": "Buku berjilid dihitung dengan 冊. 一冊 dibaca いっさつ dan 三冊 dibaca さんさつ.",
+    "it": "I libri rilegati si contano con 冊. 一冊 si legge いっさつ e 三冊 si legge さんさつ.",
+    "ja": "とじた本は「冊」で数えます。一冊は「いっさつ」、三冊は「さんさつ」と読みます。",
+    "nb": "Innbundne bøker telles med 冊. 一冊 leses いっさつ og 三冊 leses さんさつ.",
+    "pl": "Oprawione książki liczy się za pomocą 冊. 一冊 czyta się いっさつ, a 三冊 さんさつ.",
+    "pt": "Livros encadernados contam-se com 冊. 一冊 lê-se いっさつ e 三冊 lê-se さんさつ.",
+    "ro": "Cărțile legate se numără cu 冊. 一冊 se citește いっさつ, iar 三冊 さんさつ.",
+    "ru": "Книги в переплёте считают с 冊. 一冊 читается いっさつ, а 三冊 — さんさつ.",
+    "sk": "Viazané knihy sa počítajú pomocou 冊. 一冊 sa číta いっさつ a 三冊 さんさつ.",
+    "es": "Los libros encuadernados se cuentan con 冊. 一冊 se lee いっさつ y 三冊 se lee さんさつ.",
+    "th": "หนังสือที่เข้าเล่มใช้ 冊 ในการนับ 一冊 อ่านว่า いっさつ และ 三冊 อ่านว่า さんさつ",
+    "tr": "Ciltli kitaplar 冊 ile sayılır. 一冊, いっさつ; 三冊, さんさつ diye okunur.",
+    "uk": "Книжки в оправі лічать за допомогою 冊. 一冊 читається いっさつ, а 三冊 — さんさつ.",
+    "vi": "Sách đóng thành quyển được đếm bằng 冊. 一冊 đọc là いっさつ, 三冊 đọc là さんさつ."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "counting-books-identify",
+    "options": [
+      "counting/counting_07_issatsu.webp",
+      "counting/counting_08_sansatsu.webp"
+    ],
+    "answerId": "counting/counting_08_sansatsu.webp"
+  }
+}

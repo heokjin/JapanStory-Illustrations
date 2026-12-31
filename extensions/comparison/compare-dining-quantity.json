@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-dining-quantity",
+  "title": {
+    "en": "There is a lot of rice / There is little rice",
+    "ko": "밥의 양이 많다 / 밥의 양이 적다",
+    "ar": "كمية الأرز كبيرة / كمية الأرز قليلة",
+    "zh": "米饭的量很多 / 米饭的量很少",
+    "cs": "Rýže je hodně / Rýže je málo",
+    "nl": "Er is veel rijst / Er is weinig rijst",
+    "fi": "Riisiä on paljon / Riisiä on vähän",
+    "fr": "Il y a beaucoup de riz / Il y a peu de riz",
+    "he": "יש הרבה אורז / יש מעט אורז",
+    "hi": "चावल की मात्रा ज़्यादा है / चावल की मात्रा कम है",
+    "hu": "Sok a rizs / Kevés a rizs",
+    "id": "Nasinya banyak / Nasinya sedikit",
+    "it": "C’è molto riso / C’è poco riso",
+    "ja": "ご飯の量が多い / ご飯の量が少ない",
+    "nb": "Det er mye ris / Det er lite ris",
+    "pl": "Ryżu jest dużo / Ryżu jest mało",
+    "pt": "Há muito arroz / Há pouco arroz",
+    "ro": "Este mult orez / Este puțin orez",
+    "ru": "Риса много / Риса мало",
+    "sk": "Ryže je veľa / Ryže je málo",
+    "es": "Hay mucho arroz / Hay poco arroz",
+    "th": "ข้าวมีปริมาณมาก / ข้าวมีปริมาณน้อย",
+    "tr": "Pirinç miktarı fazla / Pirinç miktarı az",
+    "uk": "Рису багато / Рису мало",
+    "vi": "Lượng cơm nhiều / Lượng cơm ít"
+  },
+  "topicId": "dining",
+  "compare": "quantity",
+  "pictureRefs": [
+    "dining/dining_09_ooi.webp",
+    "dining/dining_10_sukunai.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "dining/dining_09_ooi.webp",
+      "highlight": [
+        "多い"
+      ]
+    },
+    {
+      "pictureId": "dining/dining_10_sukunai.webp",
+      "highlight": [
+        "少ない"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Compare the amount of rice in identical bowls; 多い and 少ない describe quantity.",
+    "ko": "같은 밥그릇 속 밥의 양을 비교한다. 多い와 少ない는 양을 나타낸다.",
+    "ar": "قارن كمية الأرز في وعاءين متماثلين. 多い و少ない تصفان الكمية.",
+    "zh": "比较相同饭碗里的饭量。多い和少ない表示数量。",
+    "cs": "Porovnejte množství rýže ve stejných miskách. 多い a 少ない vyjadřují množství.",
+    "nl": "Vergelijk de hoeveelheid rijst in gelijke kommen. 多い en 少ない geven de hoeveelheid aan.",
+    "fi": "Vertaa riisin määrää samanlaisissa kulhoissa. 多い ja 少ない kuvaavat määrää.",
+    "fr": "Comparez la quantité de riz dans les mêmes bols. 多い et 少ない expriment la quantité.",
+    "he": "השוו את כמות האורז בקערות זהות. 多い ו־少ない מציינות כמות.",
+    "hi": "एक जैसी कटोरियों में चावल की मात्रा की तुलना करें। 多い और 少ない मात्रा बताते हैं।",
+    "hu": "Hasonlítsd össze a rizs mennyiségét azonos tálkákban. 多い és 少ない mennyiséget jelöl.",
+    "id": "Bandingkan jumlah nasi dalam mangkuk yang sama. 多い dan 少ない menyatakan jumlah.",
+    "it": "Confronta la quantità di riso in ciotole uguali. 多い e 少ない indicano quantità.",
+    "ja": "同じ茶碗に入ったご飯の量を比べます。多い・少ないは量を表します。",
+    "nb": "Sammenlign mengden ris i like boller. 多い og 少ない beskriver mengde.",
+    "pl": "Porównaj ilość ryżu w takich samych miseczkach. 多い i 少ない oznaczają ilość.",
+    "pt": "Compare a quantidade de arroz em tigelas iguais. 多い e 少ない descrevem a quantidade.",
+    "ro": "Compară cantitatea de orez din boluri identice. 多い și 少ない exprimă cantitatea.",
+    "ru": "Сравните количество риса в одинаковых пиалах. 多い и 少ない обозначают количество.",
+    "sk": "Porovnajte množstvo ryže v rovnakých miskách. 多い a 少ない vyjadrujú množstvo.",
+    "es": "Compara la cantidad de arroz en cuencos iguales. 多い y 少ない expresan cantidad.",
+    "th": "เปรียบเทียบปริมาณข้าวในชามที่เหมือนกัน 多い และ 少ない ใช้บอกปริมาณ",
+    "tr": "Aynı kâselerdeki pirinç miktarını karşılaştır. 多い ve 少ない miktar bildirir.",
+    "uk": "Порівняйте кількість рису в однакових мисках. 多い і 少ない позначають кількість.",
+    "vi": "So sánh lượng cơm trong hai bát giống nhau. 多い và 少ない chỉ số lượng."
+  },
+  "mode": "explain"
+}

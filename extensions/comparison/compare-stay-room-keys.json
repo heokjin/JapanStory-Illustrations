@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-stay-room-keys",
+  "topicId": "stay",
+  "compare": "room-keys",
+  "title": {
+    "en": "Insert a metal key into the keyhole / Hold a key card against the reader",
+    "ko": "금속 열쇠를 열쇠 구멍에 꽂다 / 카드키를 판독기에 대다",
+    "ar": "أدخل مفتاحًا معدنيًا في ثقب القفل / أقرّب بطاقة مفتاح من القارئ",
+    "zh": "把金属钥匙插进锁孔 / 把房卡靠近读卡器",
+    "cs": "Zasunout kovový klíč do klíčové dírky / Přiložit kartu od pokoje ke čtečce",
+    "nl": "Een metalen sleutel in het sleutelgat steken / Een sleutelkaart tegen de lezer houden",
+    "fi": "Työntää metalliavain avaimenreikään / Pitää avainkorttia lukijaa vasten",
+    "fr": "Insérer une clé métallique dans la serrure / Présenter une carte-clé au lecteur",
+    "he": "להכניס מפתח מתכת לחור המנעול / להצמיד כרטיס מפתח לקורא",
+    "hi": "धातु की चाबी ताले के छेद में डालना / की कार्ड रीडर के पास रखना",
+    "hu": "A fémkulcsot a kulcslyukba helyezni / A kulcskártyát az olvasóhoz tartani",
+    "id": "Memasukkan kunci logam ke lubang kunci / Mendekatkan kartu kunci ke pembaca",
+    "it": "Inserire una chiave metallica nella serratura / Avvicinare la tessera d'accesso al lettore",
+    "ja": "金属の鍵を鍵穴に差す / カードキーを読み取り機にかざす",
+    "nb": "Sette en metallnøkkel i nøkkelhullet / Holde nøkkelkortet mot leseren",
+    "pl": "Włożyć metalowy klucz do zamka / Przyłożyć kartę do czytnika",
+    "pt": "Inserir uma chave de metal na fechadura / Aproximar o cartão-chave do leitor",
+    "ro": "A introduce o cheie metalică în gaura cheii / A apropia cardul de acces de cititor",
+    "ru": "Вставить металлический ключ в замочную скважину / Поднести карту-ключ к считывателю",
+    "sk": "Vložiť kovový kľúč do kľúčovej dierky / Priložiť kartu od izby k čítačke",
+    "es": "Introducir una llave metálica en la cerradura / Acercar la tarjeta llave al lector",
+    "th": "เสียบกุญแจโลหะในรูกุญแจ / ทาบคีย์การ์ดกับเครื่องอ่าน",
+    "tr": "Metal anahtarı anahtar deliğine sokmak / Anahtar kartını okuyucuya tutmak",
+    "uk": "Вставити металевий ключ у замкову щілину / Піднести картку-ключ до зчитувача",
+    "vi": "Cắm chìa khóa kim loại vào ổ khóa / Đưa thẻ khóa sát đầu đọc"
+  },
+  "pictureRefs": [
+    "stay/stay_05_kagi.webp",
+    "stay/stay_06_kaadokii.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "stay/stay_05_kagi.webp",
+      "highlight": [
+        "金属の鍵"
+      ]
+    },
+    {
+      "pictureId": "stay/stay_06_kaadokii.webp",
+      "highlight": [
+        "カードキー"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The metal key fits into a keyhole; the plastic card is held against a reader.",
+    "ko": "금속 열쇠는 열쇠 구멍에 꽂고 플라스틱 카드키는 판독기에 댄다.",
+    "ar": "يدخل المفتاح المعدني في ثقب القفل وتوضع البطاقة البلاستيكية قرب القارئ.",
+    "zh": "金属钥匙插入锁孔，塑料房卡靠近读卡器。",
+    "cs": "Kovový klíč se zasouvá do zámku, plastová karta se přikládá ke čtečce.",
+    "nl": "De metalen sleutel past in het sleutelgat, de plastic kaart wordt tegen de lezer gehouden.",
+    "fi": "Metalliavain työnnetään avaimenreikään, muovikortti viedään lukijalle.",
+    "fr": "La clé métallique entre dans la serrure, la carte plastique est présentée au lecteur.",
+    "he": "מפתח מתכת נכנס לחור המנעול וכרטיס פלסטיק מוצמד לקורא.",
+    "hi": "धातु की चाबी ताले के छेद में लगती है और प्लास्टिक कार्ड रीडर के पास रखा जाता है।",
+    "hu": "A fémkulcs a kulcslyukba illik, a műanyag kártyát az olvasóhoz tartják.",
+    "id": "Kunci logam dimasukkan ke lubang kunci, kartu plastik didekatkan ke pembaca.",
+    "it": "La chiave metallica entra nella serratura, la tessera di plastica si avvicina al lettore.",
+    "ja": "金属の鍵は鍵穴に差し、プラスチックのカードキーは読み取り機にかざす。",
+    "nb": "Metallnøkkelen settes i nøkkelhullet, plastkortet holdes mot leseren.",
+    "pl": "Metalowy klucz wkłada się do zamka, plastikową kartę przykłada do czytnika.",
+    "pt": "A chave metálica entra na fechadura, o cartão de plástico aproxima-se do leitor.",
+    "ro": "Cheia metalică intră în broască, cardul de plastic se apropie de cititor.",
+    "ru": "Металлический ключ вставляют в скважину, пластиковую карту подносят к считывателю.",
+    "sk": "Kovový kľúč sa vkladá do zámku, plastová karta sa prikladá k čítačke.",
+    "es": "La llave metálica entra en la cerradura, la tarjeta de plástico se acerca al lector.",
+    "th": "กุญแจโลหะเสียบในรูกุญแจ ส่วนบัตรพลาสติกทาบกับเครื่องอ่าน",
+    "tr": "Metal anahtar deliğe sokulur, plastik kart okuyucuya tutulur.",
+    "uk": "Металевий ключ вставляють у замкову щілину, пластикову картку підносять до зчитувача.",
+    "vi": "Chìa khóa kim loại được cắm vào ổ, thẻ nhựa được đưa sát đầu đọc."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "stay-room-keys-identify",
+    "options": [
+      "stay/stay_05_kagi.webp",
+      "stay/stay_06_kaadokii.webp"
+    ],
+    "answerId": "stay/stay_05_kagi.webp"
+  }
+}

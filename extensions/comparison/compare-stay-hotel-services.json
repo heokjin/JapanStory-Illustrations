@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-stay-hotel-services",
+  "topicId": "stay",
+  "compare": "hotel-services",
+  "title": {
+    "en": "Ask for directions at reception / Wait for a friend in the lobby",
+    "ko": "프런트에서 길을 묻다 / 로비에서 친구를 기다리다",
+    "ar": "أسأل عن الطريق عند الاستقبال / أنتظر صديقًا في الردهة",
+    "zh": "在前台问路 / 在大厅等朋友",
+    "cs": "Zeptat se na cestu na recepci / Čekat na kamaráda v hale",
+    "nl": "De weg vragen bij de receptie / In de lobby op een vriend wachten",
+    "fi": "Kysyä tietä vastaanotossa / Odottaa ystävää aulassa",
+    "fr": "Demander son chemin à la réception / Attendre un ami dans le hall",
+    "he": "לשאול על הדרך בדלפק הקבלה / לחכות לחבר בלובי",
+    "hi": "रिसेप्शन पर रास्ता पूछना / लॉबी में दोस्त का इंतज़ार करना",
+    "hu": "Útbaigazítást kérni a recepción / A hallban várni egy barátra",
+    "id": "Menanyakan arah di resepsionis / Menunggu teman di lobi",
+    "it": "Chiedere indicazioni alla reception / Aspettare un amico nella hall",
+    "ja": "フロントで道を聞く / ロビーで友達を待つ",
+    "nb": "Spørre om veien i resepsjonen / Vente på en venn i lobbyen",
+    "pl": "Zapytać o drogę w recepcji / Czekać na przyjaciela w holu",
+    "pt": "Pedir indicações na receção / Esperar por um amigo no átrio",
+    "ro": "A întreba de drum la recepție / A aștepta un prieten în hol",
+    "ru": "Спросить дорогу на стойке регистрации / Ждать друга в холле",
+    "sk": "Opýtať sa na cestu na recepcii / Čakať na kamaráta v hale",
+    "es": "Preguntar por el camino en recepción / Esperar a un amigo en el vestíbulo",
+    "th": "ถามทางที่แผนกต้อนรับ / รอเพื่อนที่ล็อบบี้",
+    "tr": "Resepsiyonda yol sormak / Lobide bir arkadaşını beklemek",
+    "uk": "Запитати дорогу на стійці реєстрації / Чекати друга у вестибюлі",
+    "vi": "Hỏi đường tại quầy lễ tân / Đợi bạn ở sảnh"
+  },
+  "pictureRefs": [
+    "stay/stay_09_furonto.webp",
+    "stay/stay_10_robii.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "stay/stay_09_furonto.webp",
+      "highlight": [
+        "フロント"
+      ]
+    },
+    {
+      "pictureId": "stay/stay_10_robii.webp",
+      "highlight": [
+        "ロビー"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The reception desk is where the guest asks staff for directions; the lobby has seats for waiting.",
+    "ko": "프런트에서는 직원에게 길을 묻고, 로비에는 기다릴 수 있는 좌석이 있다.",
+    "ar": "يسأل الضيف الموظفة عن الطريق عند الاستقبال، وفي الردهة مقاعد للانتظار.",
+    "zh": "在前台向工作人员问路，大厅里有供等候的座位。",
+    "cs": "Na recepci se host ptá personálu na cestu, v hale jsou sedadla k čekání.",
+    "nl": "Bij de receptie vraagt de gast de weg, in de lobby zijn zitplaatsen om te wachten.",
+    "fi": "Vastaanotossa kysytään tietä henkilökunnalta, aulassa on odotustilan istuimia.",
+    "fr": "À la réception, la cliente demande son chemin ; le hall offre des sièges pour attendre.",
+    "he": "בדלפק הקבלה האורחת שואלת את הצוות על הדרך, ובלובי יש מושבים להמתנה.",
+    "hi": "रिसेप्शन पर कर्मचारी से रास्ता पूछा जाता है, लॉबी में इंतज़ार की सीटें हैं।",
+    "hu": "A recepción a vendég útbaigazítást kér, a hallban ülőhelyek vannak a várakozáshoz.",
+    "id": "Di resepsionis tamu menanyakan arah, di lobi ada tempat duduk untuk menunggu.",
+    "it": "Alla reception l'ospite chiede indicazioni, nella hall ci sono sedili per aspettare.",
+    "ja": "フロントではスタッフに道を聞き、ロビーには待つための席がある。",
+    "nb": "I resepsjonen spør gjesten om veien, i lobbyen finnes sitteplasser for venting.",
+    "pl": "W recepcji gość pyta o drogę, w holu są miejsca do siedzenia podczas oczekiwania.",
+    "pt": "Na receção a hóspede pede indicações; no átrio há lugares para esperar.",
+    "ro": "La recepție oaspetele cere indicații, în hol sunt locuri pentru așteptare.",
+    "ru": "На стойке гостья спрашивает дорогу, в холле есть места для ожидания.",
+    "sk": "Na recepcii sa hosť pýta na cestu, v hale sú miesta na čakanie.",
+    "es": "En recepción se pregunta al personal por el camino, en el vestíbulo hay asientos para esperar.",
+    "th": "แขกถามทางจากพนักงานที่แผนกต้อนรับ ส่วนล็อบบี้มีที่นั่งรอ",
+    "tr": "Resepsiyonda konuk görevliden yol tarifi ister, lobide bekleme koltukları vardır.",
+    "uk": "На стійці реєстрації гостя питає дорогу, у вестибюлі є місця для очікування.",
+    "vi": "Ở quầy lễ tân khách hỏi đường, sảnh có ghế để chờ."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "stay-hotel-services-identify",
+    "options": [
+      "stay/stay_09_furonto.webp",
+      "stay/stay_10_robii.webp"
+    ],
+    "answerId": "stay/stay_09_furonto.webp"
+  }
+}

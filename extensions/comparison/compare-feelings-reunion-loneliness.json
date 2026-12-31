@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-feelings-reunion-loneliness",
+  "topicId": "feelings",
+  "compare": "reunion-loneliness",
+  "title": {
+    "en": "Happiness and loneliness",
+    "ko": "기쁨과 외로움",
+    "ar": "الفرح والوحدة",
+    "zh": "高兴与寂寞",
+    "cs": "Radost a osamělost",
+    "nl": "Blijdschap en eenzaamheid",
+    "fi": "Ilo ja yksinäisyys",
+    "fr": "Joie et solitude",
+    "he": "שמחה ובדידות",
+    "hi": "खुशी और अकेलापन",
+    "hu": "Öröm és magány",
+    "id": "Kegembiraan dan kesepian",
+    "it": "Gioia e solitudine",
+    "ja": "うれしい・寂しい",
+    "nb": "Glede og ensomhet",
+    "pl": "Radość i samotność",
+    "pt": "Alegria e solidão",
+    "ro": "Bucurie și singurătate",
+    "ru": "Радость и одиночество",
+    "sk": "Radosť a osamelosť",
+    "es": "Alegría y soledad",
+    "th": "ความดีใจและความเหงา",
+    "tr": "Sevinç ve yalnızlık",
+    "uk": "Радість і самотність",
+    "vi": "Niềm vui và sự cô đơn"
+  },
+  "pictureRefs": [
+    "feelings/feelings_01_ureshii.webp",
+    "feelings/feelings_02_sabishii.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "feelings/feelings_01_ureshii.webp",
+      "highlight": [
+        "うれしい"
+      ]
+    },
+    {
+      "pictureId": "feelings/feelings_02_sabishii.webp",
+      "highlight": [
+        "寂しい"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The reunion and the empty bench suggest happiness and loneliness; the sentences name the feelings.",
+    "ko": "친구의 재회와 빈 벤치 자리가 기쁨과 외로움을 암시하고 문장이 감정을 명시한다.",
+    "ar": "اللقاء والمقعد الفارغ يوحيان بالفرح والوحدة، والجمل تسمي الشعورين.",
+    "zh": "重逢和空荡的长椅让人联想到喜悦与孤独，句子明确了心情。",
+    "cs": "Setkání a prázdné místo na lavičce naznačují radost a osamělost; věty pocity pojmenovávají.",
+    "nl": "De ontmoeting en de lege bank suggereren blijdschap en eenzaamheid; de zinnen benoemen de gevoelens.",
+    "fi": "Jälleennäkeminen ja tyhjä penkin paikka viittaavat iloon ja yksinäisyyteen; lauseet nimeävät tunteet.",
+    "fr": "Les retrouvailles et la place vide évoquent la joie et la solitude; les phrases nomment ces sentiments.",
+    "he": "המפגש והמקום הריק על הספסל מרמזים על שמחה ובדידות; המשפטים מציינים את הרגשות.",
+    "hi": "मुलाकात और बेंच की खाली जगह खुशी और अकेलेपन का संकेत देती हैं; वाक्य भावनाओं को नाम देते हैं।",
+    "hu": "A találkozás és a pad üres helye örömöt és magányt sejtet; a mondatok megnevezik az érzéseket.",
+    "id": "Pertemuan dan tempat kosong di bangku mengisyaratkan kegembiraan dan kesepian; kalimat menyebutkan perasaannya.",
+    "it": "L'incontro e il posto vuoto sulla panchina suggeriscono gioia e solitudine; le frasi nominano i sentimenti.",
+    "ja": "再会とベンチの空席が喜びと寂しさを示唆し、文が気持ちを明示します。",
+    "nb": "Gjenforeningen og den tomme plassen på benken antyder glede og ensomhet; setningene navngir følelsene.",
+    "pl": "Spotkanie i wolne miejsce na ławce sugerują radość i samotność; zdania nazywają te uczucia.",
+    "pt": "O reencontro e o lugar vazio no banco sugerem alegria e solidão; as frases nomeiam os sentimentos.",
+    "ro": "Revederea și locul gol de pe bancă sugerează bucurie și singurătate; enunțurile numesc sentimentele.",
+    "ru": "Встреча и пустое место на скамейке намекают на радость и одиночество; предложения называют чувства.",
+    "sk": "Stretnutie a prázdne miesto na lavičke naznačujú radosť a osamelosť; vety pomenúvajú pocity.",
+    "es": "El reencuentro y el asiento vacío sugieren alegría y soledad; las frases nombran esos sentimientos.",
+    "th": "การพบเพื่อนและที่นั่งว่างสื่อถึงความดีใจและความเหงา ประโยคระบุความรู้สึกเหล่านั้น",
+    "tr": "Buluşma ve banktaki boş yer sevinç ve yalnızlığı düşündürür; cümleler duyguları adlandırır.",
+    "uk": "Зустріч і порожнє місце на лавці навіюють радість і самотність; речення називають ці почуття.",
+    "vi": "Cuộc gặp lại và chỗ trống trên ghế gợi niềm vui và sự cô đơn; các câu nêu tên cảm xúc."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "feelings-reunion-loneliness-identify",
+    "options": [
+      "feelings/feelings_01_ureshii.webp",
+      "feelings/feelings_02_sabishii.webp"
+    ],
+    "answerId": "feelings/feelings_01_ureshii.webp"
+  }
+}

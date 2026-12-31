@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-chores-repairs",
+  "topicId": "chores",
+  "compare": "repairs",
+  "title": {
+    "en": "Replace the batteries / Repair a chair",
+    "ko": "건전지를 교체하다 / 의자를 고치다",
+    "ar": "استبدل البطاريات / أصلح الكرسي",
+    "zh": "更换电池 / 修理椅子",
+    "cs": "Vyměnit baterie / Opravit židli",
+    "nl": "Vervang de batterijen / Repareer een stoel",
+    "fi": "Vaihda paristot / Korjaa tuoli",
+    "fr": "Remplacer les piles / Réparer une chaise",
+    "he": "להחליף סוללות / לתקן כיסא",
+    "hi": "बैटरियाँ बदलना / कुर्सी ठीक करना",
+    "hu": "Kicserélni az elemeket / Megjavítani a széket",
+    "id": "Mengganti baterai / Memperbaiki kursi",
+    "it": "Sostituire le pile / Riparare una sedia",
+    "ja": "取り替える / 直す",
+    "nb": "Bytte batterier / Reparere en stol",
+    "pl": "Wymienić baterie / Naprawić krzesło",
+    "pt": "Trocar as pilhas / Consertar uma cadeira",
+    "ro": "A înlocui bateriile / A repara un scaun",
+    "ru": "Менять батарейки / Чинить стул",
+    "sk": "Vymeniť batérie / Opraviť stoličku",
+    "es": "Cambiar las pilas / Reparar una silla",
+    "th": "เปลี่ยนถ่าน / ซ่อมเก้าอี้",
+    "tr": "Pilleri değiştirmek / Sandalyeyi onarmak",
+    "uk": "Замінити батарейки / Полагодити стілець",
+    "vi": "Thay pin / Sửa ghế"
+  },
+  "pictureRefs": [
+    "chores/chores_11_torikaeru.webp",
+    "chores/chores_12_naosu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "chores/chores_11_torikaeru.webp",
+      "highlight": [
+        "電池を取り替える"
+      ]
+    },
+    {
+      "pictureId": "chores/chores_12_naosu.webp",
+      "highlight": [
+        "椅子を直す"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Fresh batteries replace old ones; a screwdriver fixes a chair joint.",
+    "ko": "새 건전지는 헌 것을 대신하고 드라이버는 의자 연결부를 고친다.",
+    "ar": "تحل البطاريات الجديدة محل القديمة، ويُصلح المفك وصلة الكرسي.",
+    "zh": "用新电池替换旧电池；用螺丝刀修理椅子的连接处。",
+    "cs": "Nové baterie nahradí staré, šroubovák opravuje spoj židle.",
+    "nl": "Nieuwe batterijen vervangen oude; een schroevendraaier herstelt de stoelverbinding.",
+    "fi": "Uudet paristot korvaavat vanhat, ruuvimeisseli korjaa tuolin liitoksen.",
+    "fr": "Les piles neuves remplacent les anciennes ; le tournevis répare un assemblage de chaise.",
+    "he": "סוללות חדשות מחליפות ישנות ומברג מתקן את חיבור הכיסא.",
+    "hi": "नई बैटरियाँ पुरानी की जगह लेती हैं और पेचकस कुर्सी का जोड़ ठीक करता है।",
+    "hu": "Az új elemek a régiek helyére kerülnek, a csavarhúzó a szék illesztését javítja.",
+    "id": "Baterai baru menggantikan yang lama; obeng memperbaiki sambungan kursi.",
+    "it": "Le pile nuove sostituiscono quelle vecchie; il cacciavite ripara la giunzione della sedia.",
+    "ja": "古い電池を新しい電池に替え、ドライバーで椅子の接合部を直す。",
+    "nb": "Nye batterier erstatter gamle; en skrutrekker reparerer stolens sammenføyning.",
+    "pl": "Nowe baterie zastępują stare; śrubokręt naprawia połączenie krzesła.",
+    "pt": "Pilhas novas substituem as antigas; a chave de fenda conserta a junção da cadeira.",
+    "ro": "Bateriile noi le înlocuiesc pe cele vechi, șurubelnița repară îmbinarea scaunului.",
+    "ru": "Новые батарейки заменяют старые; отвёрткой чинят соединение стула.",
+    "sk": "Nové batérie nahradia staré, skrutkovač opravuje spoj stoličky.",
+    "es": "Las pilas nuevas sustituyen a las viejas; el destornillador repara la unión de la silla.",
+    "th": "ถ่านใหม่แทนถ่านเก่า ไขควงซ่อมข้อต่อเก้าอี้",
+    "tr": "Yeni piller eskilerinin yerini alır; tornavida sandalye bağlantısını onarır.",
+    "uk": "Нові батарейки замінюють старі; викрутка ремонтує з’єднання стільця.",
+    "vi": "Pin mới thay pin cũ; tua vít sửa khớp nối của ghế."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "chores-repairs-identify",
+    "options": [
+      "chores/chores_11_torikaeru.webp",
+      "chores/chores_12_naosu.webp"
+    ],
+    "answerId": "chores/chores_12_naosu.webp"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-weather-road-moisture",
+  "topicId": "weather",
+  "compare": "road-moisture",
+  "title": {
+    "en": "The road gets wet from the rain / The road dries in the sunlight",
+    "ko": "비 때문에 길이 젖는다 / 햇빛에 길이 마른다",
+    "ar": "يبتل الطريق بسبب المطر / يجف الطريق بفعل أشعة الشمس",
+    "zh": "道路因下雨而变湿 / 道路在阳光下变干",
+    "cs": "Cesta od deště zvlhne / Cesta na slunci usychá",
+    "nl": "De weg wordt nat door de regen / De weg droogt op in de zon",
+    "fi": "Tie kastuu sateesta / Tie kuivuu auringonpaisteessa",
+    "fr": "La route se mouille à cause de la pluie / La route sèche au soleil",
+    "he": "הדרך נרטבת מהגשם / הדרך מתייבשת בשמש",
+    "hi": "बारिश से सड़क गीली हो जाती है / धूप से सड़क सूखती है",
+    "hu": "Az út nedves lesz az esőtől / Az út megszárad a napsütésben",
+    "id": "Jalan menjadi basah karena hujan / Jalan mengering karena sinar matahari",
+    "it": "La strada si bagna per la pioggia / La strada si asciuga al sole",
+    "ja": "雨で道がぬれる / 日差しで道が乾く",
+    "nb": "Veien blir våt av regnet / Veien tørker i solskinnet",
+    "pl": "Droga moknie od deszczu / Droga schnie na słońcu",
+    "pt": "A estrada fica molhada com a chuva / A estrada seca ao sol",
+    "ro": "Drumul se udă de la ploaie / Drumul se usucă la soare",
+    "ru": "Дорога намокает от дождя / Дорога высыхает на солнце",
+    "sk": "Cesta od dažďa zmokne / Cesta vysychá na slnku",
+    "es": "La calle se moja con la lluvia / La calle se seca al sol",
+    "th": "ถนนเปียกเพราะฝน / ถนนแห้งเพราะแสงแดด",
+    "tr": "Yol yağmurdan ıslanıyor / Yol güneşte kuruyor",
+    "uk": "Дорога намокає від дощу / Дорога висихає на сонці",
+    "vi": "Đường bị ướt vì mưa / Đường khô dần dưới nắng"
+  },
+  "pictureRefs": [
+    "weather/weather_09_nureru.webp",
+    "weather/weather_10_kawaku.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "weather/weather_09_nureru.webp",
+      "highlight": [
+        "ぬれる"
+      ]
+    },
+    {
+      "pictureId": "weather/weather_10_kawaku.webp",
+      "highlight": [
+        "乾く"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Reflections indicate a wet road (ぬれる); the pale matte surface suggests drying (乾く). A single picture shows the condition; the verb describes a change.",
+    "ko": "길의 반사는 젖은 상태(ぬれる), 밝고 반사가 없는 면은 마르는 상태(乾く)의 단서다. 정지 그림은 상태를 보여 주고 동사는 변화를 표현한다.",
+    "ar": "الانعكاسات دليل على ابتلال الطريق «ぬれる»، والسطح الفاتح غير اللامع دليل على الجفاف «乾く». الصورة تبين الحالة والفعل يصف تغيرها.",
+    "zh": "路面倒影表示变湿（ぬれる），浅色无光泽的路面表示变干（乾く）。静止画面显示状态，动词表达变化。",
+    "cs": "Odrazy ukazují mokrou cestu (ぬれる); světlý matný povrch naznačuje vysychání (乾く). Obrázek ukazuje stav, sloveso jeho změnu.",
+    "nl": "Weerspiegelingen wijzen op een natte weg (ぬれる); een bleek mat oppervlak op opdrogen (乾く). De afbeelding toont de toestand, het werkwoord de verandering.",
+    "fi": "Heijastukset kertovat märästä tiestä (ぬれる); vaalea himmeä pinta kuivumisesta (乾く). Kuva näyttää tilan, verbi muutoksen.",
+    "fr": "Les reflets signalent une route mouillée (ぬれる); la surface claire et mate suggère le séchage (乾く). L'image montre l'état, le verbe décrit le changement.",
+    "he": "השתקפויות מעידות על דרך רטובה (ぬれる), ומשטח בהיר ללא ברק מעיד על התייבשות (乾く). התמונה מציגה מצב והפועל מתאר שינוי.",
+    "hi": "परछाइयों का प्रतिबिंब गीली सड़क (ぬれる) बताता है; हल्की, बिना चमक वाली सतह सूखने (乾く) का संकेत है। चित्र स्थिति दिखाता है और क्रिया बदलाव बताती है।",
+    "hu": "A tükröződés nedves útra (ぬれる), a világos, matt felület száradásra (乾く) utal. A kép az állapotot, az ige a változást mutatja.",
+    "id": "Pantulan menunjukkan jalan basah (ぬれる); permukaan terang tanpa kilap menunjukkan pengeringan (乾く). Gambar memperlihatkan keadaan, kata kerja menyatakan perubahan.",
+    "it": "I riflessi indicano una strada bagnata (ぬれる); la superficie chiara e opaca suggerisce che si asciuga (乾く). L'immagine mostra lo stato, il verbo il cambiamento.",
+    "ja": "反射はぬれた道、明るく光沢のない部分は乾く途中の手がかりです。絵は状態を示し、動詞は変化を表します。",
+    "nb": "Speilinger tyder på våt vei (ぬれる); lys matt overflate på at veien tørker (乾く). Bildet viser tilstanden, verbet endringen.",
+    "pl": "Odbicia wskazują na mokrą drogę (ぬれる); jasna matowa powierzchnia na wysychanie (乾く). Obraz pokazuje stan, czasownik zmianę.",
+    "pt": "Os reflexos indicam uma estrada molhada (ぬれる); a superfície clara e baça sugere secagem (乾く). A imagem mostra o estado, o verbo descreve a mudança.",
+    "ro": "Reflexiile indică un drum ud (ぬれる); suprafața deschisă și mată sugerează uscarea (乾く). Imaginea arată starea, verbul schimbarea.",
+    "ru": "Отражения указывают на мокрую дорогу (ぬれる), светлая матовая поверхность — на высыхание (乾く). Картинка показывает состояние, глагол описывает изменение.",
+    "sk": "Odrazy naznačujú mokrú cestu (ぬれる); svetlý matný povrch naznačuje schnutie (乾く). Obrázok ukazuje stav, sloveso zmenu.",
+    "es": "Los reflejos indican una calle mojada (ぬれる); la superficie clara y mate sugiere que se seca (乾く). La imagen muestra el estado, el verbo describe el cambio.",
+    "th": "เงาสะท้อนบ่งบอกถึงถนนเปียก (ぬれる) ส่วนผิวที่สว่างและด้านบ่งบอกถึงการแห้ง (乾く) ภาพแสดงสภาพ ส่วนคำกริยาแสดงการเปลี่ยนแปลง",
+    "tr": "Yansımalar yolun ıslandığını (ぬれる), açık renkli mat yüzey kuruduğunu (乾く) gösterir. Resim durumu, fiil değişimi anlatır.",
+    "uk": "Відображення вказують на мокру дорогу (ぬれる), світла матова поверхня — на висихання (乾く). Малюнок показує стан, дієслово описує зміну.",
+    "vi": "Hình phản chiếu cho thấy đường ướt (ぬれる); bề mặt sáng và không bóng gợi ý đường đang khô (乾く). Hình ảnh cho thấy trạng thái, động từ diễn tả sự thay đổi."
+  },
+  "mode": "explain"
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-studyroom-page-bookmark",
+  "topicId": "studyroom",
+  "compare": "page-bookmark",
+  "title": {
+    "en": "Turn a page / Put a bookmark in a book",
+    "ko": "페이지를 넘긴다 / 책에 책갈피를 끼운다",
+    "ar": "يقلب صفحة / يضع علامة كتاب بين صفحات الكتاب",
+    "zh": "翻页 / 在书里夹书签",
+    "cs": "Otočit stránku / Vložit do knihy záložku",
+    "nl": "Een bladzijde omslaan / Een bladwijzer in een boek steken",
+    "fi": "Kääntää sivua / Laittaa kirjanmerkki kirjaan",
+    "fr": "Tourner une page / Glisser un marque-page dans un livre",
+    "he": "להפוך דף / להכניס סימנייה לספר",
+    "hi": "पन्ना पलटना / किताब में बुकमार्क लगाना",
+    "hu": "Lapozni egyet / Könyvjelzőt tenni a könyvbe",
+    "id": "Membalik halaman / Menyelipkan pembatas buku",
+    "it": "Voltare una pagina / Inserire un segnalibro nel libro",
+    "ja": "めくる / しおり",
+    "nb": "Bla om en side / Legge et bokmerke i en bok",
+    "pl": "Przewrócić stronę / Włożyć zakładkę do książki",
+    "pt": "Virar uma página / Colocar um marcador no livro",
+    "ro": "A întoarce o pagină / A pune un semn de carte în carte",
+    "ru": "Перелистывать страницу / Вставлять закладку в книгу",
+    "sk": "Otočiť stranu / Vložiť do knihy záložku",
+    "es": "Pasar una página / Poner un marcapáginas en un libro",
+    "th": "พลิกหน้าหนังสือ / สอดที่คั่นไว้ในหนังสือ",
+    "tr": "Bir sayfayı çevirmek / Kitaba ayraç koymak",
+    "uk": "Перегортати сторінку / Вставляти закладку в книжку",
+    "vi": "Lật trang sách / Kẹp dấu trang vào sách"
+  },
+  "pictureRefs": [
+    "studyroom/studyroom_11_mekuru.webp",
+    "studyroom/studyroom_12_shiori.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "studyroom/studyroom_11_mekuru.webp",
+      "highlight": [
+        "めくる"
+      ]
+    },
+    {
+      "pictureId": "studyroom/studyroom_12_shiori.webp",
+      "highlight": [
+        "しおり"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A page bends as it is turned; the narrow strip with a cord is a bookmark placed between pages.",
+    "ko": "종이 한 장이 휘면 페이지를 넘기는 동작이고, 끈 달린 좁은 종이는 책 사이에 끼우는 책갈피다.",
+    "ar": "تنحني الصفحة عند قلبها، والشريط الضيق ذو الخيط علامة توضع بين الصفحات.",
+    "zh": "翻动时纸页弯曲，带绳的窄纸片是夹在书页间的书签。",
+    "cs": "Stránka se při otáčení ohýbá; úzký proužek se šňůrkou je záložka mezi stránkami.",
+    "nl": "Bij het omslaan buigt een bladzijde; de smalle strook met koord is een bladwijzer tussen de pagina's.",
+    "fi": "Sivu taipuu käännettäessä, ja kapea narullinen liuska on sivujen väliin laitettava kirjanmerkki.",
+    "fr": "La page se courbe lorsqu'on la tourne ; la bande étroite à cordon est un marque-page glissé entre les pages.",
+    "he": "הדף מתכופף כשמדפדפים, והרצועה הצרה עם החוט היא סימנייה בין הדפים.",
+    "hi": "पलटते समय पन्ना मुड़ता है और डोरी वाली पतली पट्टी पन्नों के बीच रखने का बुकमार्क है।",
+    "hu": "A lap lapozáskor meghajlik; a zsinóros keskeny csík a lapok közé kerülő könyvjelző.",
+    "id": "Halaman melengkung saat dibalik; pita sempit bertali adalah pembatas yang diselipkan di antara halaman.",
+    "it": "La pagina si incurva quando viene voltata; la striscia con cordino è un segnalibro da inserire tra le pagine.",
+    "ja": "めくると紙が曲がり、ひもの付いた細い紙はページの間に挟むしおりだ。",
+    "nb": "Siden bøyes når den blas om; den smale stripen med snor er et bokmerke mellom sidene.",
+    "pl": "Kartka wygina się podczas przewracania; wąski pasek ze sznurkiem to zakładka wkładana między strony.",
+    "pt": "A página se curva ao ser virada; a tira estreita com cordão é um marcador colocado entre páginas.",
+    "ro": "Pagina se îndoaie când este întoarsă; fâșia îngustă cu șnur este un semn pus între pagini.",
+    "ru": "При перелистывании страница изгибается, узкая полоска со шнурком — закладка между страницами.",
+    "sk": "Strana sa pri otáčaní ohýba, úzky prúžok so šnúrkou je záložka medzi stranami.",
+    "es": "La página se curva al pasarla; la tira estrecha con cordón es un marcapáginas entre las hojas.",
+    "th": "กระดาษงอเมื่อพลิกหน้า แถบแคบที่มีเชือกคือที่คั่นระหว่างหน้าหนังสือ",
+    "tr": "Çevrilirken sayfa bükülür; ipli dar şerit sayfalar arasına konan ayraçtır.",
+    "uk": "Під час перегортання сторінка згинається, вузька смужка зі шнурком — закладка між сторінками.",
+    "vi": "Trang giấy cong khi được lật; dải giấy hẹp có dây là dấu trang kẹp giữa các trang."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "studyroom-page-bookmark-identify",
+    "options": [
+      "studyroom/studyroom_11_mekuru.webp",
+      "studyroom/studyroom_12_shiori.webp"
+    ],
+    "answerId": "studyroom/studyroom_12_shiori.webp"
+  }
+}

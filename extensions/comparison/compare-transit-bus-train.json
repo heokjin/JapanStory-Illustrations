@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-transit-bus-train",
+  "topicId": "transit",
+  "compare": "bus-train",
+  "title": {
+    "en": "Go to school by bus / Go to school by train",
+    "ko": "버스로 학교에 가다 / 전철로 학교에 가다",
+    "ar": "الذهاب إلى المدرسة بالحافلة / الذهاب إلى المدرسة بالقطار",
+    "zh": "坐公交车去学校 / 坐电车去学校",
+    "cs": "Jet do školy autobusem / Jet do školy vlakem",
+    "nl": "Met de bus naar school gaan / Met de trein naar school gaan",
+    "fi": "Mennä bussilla kouluun / Mennä junalla kouluun",
+    "fr": "Aller à l’école en bus / Aller à l’école en train",
+    "he": "לנסוע לבית הספר באוטובוס / לנסוע לבית הספר ברכבת",
+    "hi": "बस से स्कूल जाना / ट्रेन से स्कूल जाना",
+    "hu": "Busszal iskolába menni / Vonattal iskolába menni",
+    "id": "Pergi ke sekolah dengan bus / Pergi ke sekolah dengan kereta",
+    "it": "Andare a scuola in autobus / Andare a scuola in treno",
+    "ja": "バスで学校まで行く / 電車で学校に行く",
+    "nb": "Dra til skolen med buss / Dra til skolen med tog",
+    "pl": "Jechać do szkoły autobusem / Jechać do szkoły pociągiem",
+    "pt": "Ir para a escola de ônibus / Ir para a escola de trem",
+    "ro": "A merge la școală cu autobuzul / A merge la școală cu trenul",
+    "ru": "Ехать в школу на автобусе / Ехать в школу на поезде",
+    "sk": "Ísť do školy autobusom / Ísť do školy vlakom",
+    "es": "Ir a la escuela en autobús / Ir a la escuela en tren",
+    "th": "ไปโรงเรียนโดยรถบัส / ไปโรงเรียนโดยรถไฟ",
+    "tr": "Otobüsle okula gitmek / Trenle okula gitmek",
+    "uk": "Їхати до школи автобусом / Їхати до школи потягом",
+    "vi": "Đi học bằng xe buýt / Đi học bằng tàu điện"
+  },
+  "pictureRefs": [
+    "transit/transit_01_basu.webp",
+    "transit/transit_02_densha.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "transit/transit_01_basu.webp",
+      "highlight": [
+        "バス"
+      ]
+    },
+    {
+      "pictureId": "transit/transit_02_densha.webp",
+      "highlight": [
+        "電車"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The bus has road tyres; the train runs on rails. で marks the means of travel.",
+    "ko": "버스에는 도로용 바퀴가 있고 전철은 선로를 달린다. で는 이동 수단을 나타낸다.",
+    "ar": "للحافلة إطارات على الطريق، والقطار يسير على قضبان. تدل で على وسيلة التنقل.",
+    "zh": "公交车有公路轮胎，电车沿铁轨行驶。で表示交通方式。",
+    "cs": "Autobus má silniční pneumatiky, vlak jede po kolejích. で označuje dopravní prostředek.",
+    "nl": "De bus heeft wegbanden en de trein rijdt op rails. で geeft het vervoermiddel aan.",
+    "fi": "Bussissa on renkaat ja juna kulkee kiskoilla. で ilmaisee kulkuvälineen.",
+    "fr": "Le bus a des pneus et le train roule sur des rails. で indique le moyen de transport.",
+    "he": "לאוטובוס יש צמיגים והרכבת נוסעת על מסילות. ‏で מציינת אמצעי תחבורה.",
+    "hi": "बस के सड़क वाले टायर हैं, ट्रेन पटरी पर चलती है। で यात्रा का साधन बताता है।",
+    "hu": "A busznak gumiabroncsa van, a vonat sínen jár. A で a közlekedési eszközt jelöli.",
+    "id": "Bus memiliki ban jalan raya, kereta berjalan di rel. で menandai sarana perjalanan.",
+    "it": "L’autobus ha pneumatici, il treno corre sui binari. で indica il mezzo di trasporto.",
+    "ja": "バスはタイヤで道路を走り、電車は線路を走る。で は移動の手段を表す。",
+    "nb": "Bussen har dekk, mens toget går på skinner. で viser reisemiddelet.",
+    "pl": "Autobus ma opony, a pociąg jedzie po szynach. で oznacza środek transportu.",
+    "pt": "O ônibus tem pneus e o trem circula sobre trilhos. で indica o meio de transporte.",
+    "ro": "Autobuzul are pneuri, iar trenul circulă pe șine. で indică mijlocul de transport.",
+    "ru": "У автобуса дорожные шины, поезд идёт по рельсам. で обозначает средство передвижения.",
+    "sk": "Autobus má pneumatiky, vlak ide po koľajniciach. で označuje dopravný prostriedok.",
+    "es": "El autobús tiene neumáticos y el tren circula por raíles. で indica el medio de transporte.",
+    "th": "รถบัสมีล้อยางวิ่งบนถนน รถไฟวิ่งบนราง で บอกพาหนะที่ใช้เดินทาง",
+    "tr": "Otobüs lastiklerle yolda, tren raylarda ilerler. で ulaşım aracını belirtir.",
+    "uk": "Автобус має шини, а потяг рухається рейками. で позначає засіб пересування.",
+    "vi": "Xe buýt có lốp chạy trên đường, tàu chạy trên đường ray. で chỉ phương tiện di chuyển."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "transit-bus-train-identify",
+    "options": [
+      "transit/transit_01_basu.webp",
+      "transit/transit_02_densha.webp"
+    ],
+    "answerId": "transit/transit_01_basu.webp"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-kitchen-bread",
+  "topicId": "kitchen",
+  "compare": "bread",
+  "title": {
+    "en": "Spread butter on bread / Put ham between slices of bread",
+    "ko": "빵에 버터를 바른다 / 빵 사이에 햄을 끼운다",
+    "ar": "ادهن الخبز بالزبدة / ضع شريحة لحم بين شريحتي خبز",
+    "zh": "在面包上涂黄油 / 在两片面包中夹火腿",
+    "cs": "Namazat chléb máslem / Vložit šunku mezi plátky chleba",
+    "nl": "Boter op brood smeren / Ham tussen sneetjes brood leggen",
+    "fi": "Levittää voita leivälle / Laittaa kinkkua leipäviipaleiden väliin",
+    "fr": "Étaler du beurre sur du pain / Mettre du jambon entre deux tranches de pain",
+    "he": "למרוח חמאה על לחם / לשים פרוסת חזיר בין פרוסות לחם",
+    "hi": "ब्रेड पर मक्खन लगाना / ब्रेड के दो टुकड़ों के बीच हैम रखना",
+    "hu": "Vajat kenni a kenyérre / Sonkát tenni két kenyérszelet közé",
+    "id": "Mengoleskan mentega pada roti / Menjepit ham di antara dua iris roti",
+    "it": "Spalmare il burro sul pane / Mettere il prosciutto tra due fette di pane",
+    "ja": "塗る / 挟む",
+    "nb": "Smøre smør på brød / Legge skinke mellom brødskiver",
+    "pl": "Posmarować chleb masłem / Włożyć szynkę między kromki chleba",
+    "pt": "Espalhar manteiga no pão / Colocar fiambre entre fatias de pão",
+    "ro": "A întinde unt pe pâine / A pune șuncă între felii de pâine",
+    "ru": "Намазать хлеб маслом / Положить ветчину между ломтиками хлеба",
+    "sk": "Natrieť chlieb maslom / Vložiť šunku medzi krajce chleba",
+    "es": "Untar mantequilla en pan / Poner jamón entre rebanadas de pan",
+    "th": "ทาเนยบนขนมปัง / ประกบแฮมระหว่างขนมปังสองแผ่น",
+    "tr": "Ekmeğe tereyağı sürmek / Ekmek dilimleri arasına jambon koymak",
+    "uk": "Намастити хліб маслом / Покласти шинку між скибками хліба",
+    "vi": "Phết bơ lên bánh mì / Kẹp giăm bông giữa hai lát bánh mì"
+  },
+  "pictureRefs": [
+    "kitchen/kitchen_09_nuru.webp",
+    "kitchen/kitchen_10_hasamu.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "kitchen/kitchen_09_nuru.webp",
+      "highlight": [
+        "塗る"
+      ]
+    },
+    {
+      "pictureId": "kitchen/kitchen_10_hasamu.webp",
+      "highlight": [
+        "挟む"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Butter is spread on one surface; ham is held between two slices.",
+    "ko": "버터는 한 면에 바르고, 햄은 빵 두 장 사이에 넣는다.",
+    "ar": "تُدهن الزبدة على سطح واحد، وتوضع شريحة اللحم بين قطعتين من الخبز.",
+    "zh": "黄油涂在一个表面；火腿夹在两片面包之间。",
+    "cs": "Máslo se maže na povrch, šunka je mezi dvěma krajíci.",
+    "nl": "Boter wordt op één oppervlak gesmeerd; ham zit tussen twee sneetjes.",
+    "fi": "Voi levitetään yhdelle pinnalle, kinkku jää kahden viipaleen väliin.",
+    "fr": "Le beurre s’étale sur une surface ; le jambon se place entre deux tranches.",
+    "he": "החמאה נמרחת על משטח אחד, והחזיר נמצא בין שתי פרוסות.",
+    "hi": "मक्खन एक सतह पर फैलता है, हैम दो स्लाइस के बीच रहता है।",
+    "hu": "A vaj egy felületre kerül, a sonka két szelet közé.",
+    "id": "Mentega dioleskan pada satu permukaan; ham diapit dua iris roti.",
+    "it": "Il burro si spalma su una superficie; il prosciutto sta tra due fette.",
+    "ja": "バターは表面に塗り、ハムは二枚のパンの間に挟みます。",
+    "nb": "Smøret smøres på en flate, skinken legges mellom to skiver.",
+    "pl": "Masło rozsmarowuje się na powierzchni, szynka trafia między dwie kromki.",
+    "pt": "A manteiga espalha-se numa superfície; o fiambre fica entre duas fatias.",
+    "ro": "Untul se întinde pe o suprafață, șunca se pune între două felii.",
+    "ru": "Масло намазывают на поверхность, ветчину кладут между двумя ломтиками.",
+    "sk": "Maslo sa natiera na povrch, šunka je medzi dvoma krajcami.",
+    "es": "La mantequilla se unta sobre una superficie; el jamón queda entre dos rebanadas.",
+    "th": "เนยถูกทาบนผิวขนมปัง แฮมอยู่ระหว่างขนมปังสองแผ่น",
+    "tr": "Tereyağı bir yüzeye sürülür, jambon iki dilim arasına konur.",
+    "uk": "Масло намащують на поверхню, шинку кладуть між двома скибками.",
+    "vi": "Bơ được phết lên một mặt; giăm bông nằm giữa hai lát bánh mì."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "kitchen-bread-identify",
+    "options": [
+      "kitchen/kitchen_09_nuru.webp",
+      "kitchen/kitchen_10_hasamu.webp"
+    ],
+    "answerId": "kitchen/kitchen_09_nuru.webp"
+  }
+}

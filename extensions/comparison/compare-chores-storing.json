@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-chores-storing",
+  "topicId": "chores",
+  "compare": "storing",
+  "title": {
+    "en": "Put clothes away in a drawer / Hang a coat on the wall",
+    "ko": "옷을 서랍에 넣어 두다 / 외투를 벽에 걸다",
+    "ar": "ضع الملابس في الدرج / علّق المعطف على الحائط",
+    "zh": "把衣服收进抽屉 / 把外套挂在墙上",
+    "cs": "Uložit oblečení do zásuvky / Pověsit kabát na zeď",
+    "nl": "Berg kleding op in een lade / Hang een jas aan de muur",
+    "fi": "Laita vaatteet laatikkoon / Ripusta takki seinälle",
+    "fr": "Ranger les vêtements dans un tiroir / Accrocher un manteau au mur",
+    "he": "לאחסן בגדים במגירה / לתלות מעיל על הקיר",
+    "hi": "कपड़े दराज़ में रखना / कोट दीवार पर टाँगना",
+    "hu": "Ruhákat fiókba tenni / Kabátot a falra akasztani",
+    "id": "Menyimpan pakaian di laci / Menggantung mantel di dinding",
+    "it": "Riporre i vestiti in un cassetto / Appendere il cappotto alla parete",
+    "ja": "しまう / 掛ける",
+    "nb": "Legge klær i en skuff / Henge en kåpe på veggen",
+    "pl": "Schować ubrania do szuflady / Powiesić płaszcz na ścianie",
+    "pt": "Guardar a roupa na gaveta / Pendurar o casaco na parede",
+    "ro": "A pune hainele în sertar / A agăța paltonul pe perete",
+    "ru": "Убирать одежду в ящик / Вешать пальто на стену",
+    "sk": "Odložiť oblečenie do zásuvky / Zavesiť kabát na stenu",
+    "es": "Guardar la ropa en un cajón / Colgar el abrigo en la pared",
+    "th": "เก็บเสื้อผ้าในลิ้นชัก / แขวนเสื้อโค้ตไว้บนผนัง",
+    "tr": "Giysileri çekmeceye kaldırmak / Paltoyu duvara asmak",
+    "uk": "Скласти одяг у шухляду / Повісити пальто на стіну",
+    "vi": "Cất quần áo vào ngăn kéo / Treo áo khoác lên tường"
+  },
+  "pictureRefs": [
+    "chores/chores_03_shimau.webp",
+    "chores/chores_04_kakeru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "chores/chores_03_shimau.webp",
+      "highlight": [
+        "引き出しにしまう"
+      ]
+    },
+    {
+      "pictureId": "chores/chores_04_kakeru.webp",
+      "highlight": [
+        "コートを壁に掛ける"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Clothes go inside the drawer; the coat hangs from a wall hook. コートを掛ける differs from 眼鏡をかける by its object.",
+    "ko": "옷은 서랍에 넣고 외투는 벽걸이 고리에 건다. コートを掛ける와 眼鏡をかける는 목적어로 구분한다.",
+    "ar": "تُوضع الملابس في الدرج ويُعلّق المعطف على خطاف الحائط. يميّز المفعول بين コートを掛ける و眼鏡をかける.",
+    "zh": "衣服收进抽屉，外套挂在墙钩上。コートを掛ける和眼鏡をかける靠宾语区分。",
+    "cs": "Oblečení patří do zásuvky, kabát na háček. コートを掛ける a 眼鏡をかける se rozlišují předmětem.",
+    "nl": "Kleding gaat in de lade, een jas hangt aan een muurhaak. Het voorwerp onderscheidt コートを掛ける van 眼鏡をかける.",
+    "fi": "Vaatteet pannaan laatikkoon, takki ripustetaan koukkuun. Kohde erottaa ilmaukset コートを掛ける ja 眼鏡をかける.",
+    "fr": "Les vêtements entrent dans le tiroir, le manteau est accroché au mur. Le complément distingue コートを掛ける et 眼鏡をかける.",
+    "he": "הבגדים נכנסים למגירה והמעיל תלוי על וו. המושא מבדיל בין コートを掛ける ובין 眼鏡をかける.",
+    "hi": "कपड़े दराज़ में जाते हैं और कोट हुक पर टँगा है। कर्म से コートを掛ける और 眼鏡をかける में अंतर पता चलता है।",
+    "hu": "A ruhák a fiókba kerülnek, a kabát a falikampóra. A tárgy különbözteti meg a コートを掛ける és 眼鏡をかける kifejezést.",
+    "id": "Pakaian masuk ke laci, mantel digantung pada kait dinding. Objek membedakan コートを掛ける dan 眼鏡をかける.",
+    "it": "I vestiti vanno nel cassetto, il cappotto sul gancio. L’oggetto distingue コートを掛ける da 眼鏡をかける.",
+    "ja": "服は引き出しに入れ、コートは壁のフックに掛ける。コートを掛けると眼鏡をかけるは目的語で区別する。",
+    "nb": "Klær legges i skuffen, kåpen henges på en krok. Objektet skiller コートを掛ける fra 眼鏡をかける.",
+    "pl": "Ubrania trafiają do szuflady, płaszcz na haczyk. Dopełnienie odróżnia コートを掛ける od 眼鏡をかける.",
+    "pt": "A roupa vai para a gaveta e o casaco para o gancho. O objeto distingue コートを掛ける de 眼鏡をかける.",
+    "ro": "Hainele intră în sertar, paltonul stă pe cârlig. Complementul diferențiază コートを掛ける de 眼鏡をかける.",
+    "ru": "Одежду кладут в ящик, пальто вешают на крючок. Объект различает コートを掛ける и 眼鏡をかける.",
+    "sk": "Oblečenie ide do zásuvky, kabát na háčik. Predmet odlišuje コートを掛ける od 眼鏡をかける.",
+    "es": "La ropa va al cajón y el abrigo al gancho. El objeto distingue コートを掛ける de 眼鏡をかける.",
+    "th": "เก็บเสื้อไว้ในลิ้นชักและแขวนเสื้อโค้ตที่ตะขอ กรรมช่วยแยก コートを掛ける กับ 眼鏡をかける",
+    "tr": "Giysiler çekmeceye, palto duvar kancasına konur. Nesne, コートを掛ける ile 眼鏡をかける ifadelerini ayırır.",
+    "uk": "Одяг кладуть у шухляду, пальто вішають на гачок. Додаток розрізняє コートを掛ける та 眼鏡をかける.",
+    "vi": "Quần áo vào ngăn kéo, áo khoác treo trên móc tường. Tân ngữ phân biệt コートを掛ける với 眼鏡をかける."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "chores-storing-identify",
+    "options": [
+      "chores/chores_03_shimau.webp",
+      "chores/chores_04_kakeru.webp"
+    ],
+    "answerId": "chores/chores_04_kakeru.webp"
+  }
+}

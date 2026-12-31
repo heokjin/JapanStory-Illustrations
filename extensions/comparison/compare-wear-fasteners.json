@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-wear-fasteners",
+  "topicId": "wear",
+  "compare": "fasteners",
+  "title": {
+    "en": "Fasten a button / Pull up the zipper",
+    "ko": "단추를 채운다 / 지퍼를 올린다",
+    "ar": "أغلق زرّاً / ارفع السحّاب",
+    "zh": "扣上纽扣 / 拉上拉链",
+    "cs": "Zapněte knoflík / Zapněte zip",
+    "nl": "Maak een knoop vast / Trek de rits omhoog",
+    "fi": "Kiinnitä nappi / Vedä vetoketju ylös",
+    "fr": "Boutonner un bouton / Remonter la fermeture éclair",
+    "he": "לרכוס כפתור / להרים את הרוכסן",
+    "hi": "बटन लगाना / ज़िप ऊपर खींचना",
+    "hu": "Gombolj be egy gombot / Húzd fel a cipzárt",
+    "id": "Kancingkan kancing / Tarik ritsleting ke atas",
+    "it": "Allacciare un bottone / Tirare su la cerniera",
+    "ja": "ボタン / ファスナー",
+    "nb": "Knepp en knapp / Trekk opp glidelåsen",
+    "pl": "Zapnij guzik / Zasuń zamek błyskawiczny",
+    "pt": "Apertar um botão / Subir o fecho de correr",
+    "ro": "Încheie un nasture / Trage fermoarul în sus",
+    "ru": "Застегнуть пуговицу / Застегнуть молнию",
+    "sk": "Zapni gombík / Potiahni zips nahor",
+    "es": "Abrochar un botón / Subir la cremallera",
+    "th": "ติดกระดุม / รูดซิปขึ้น",
+    "tr": "Düğmeyi ilikle / Fermuarı yukarı çek",
+    "uk": "Застебнути ґудзик / Підняти застібку-блискавку",
+    "vi": "Cài cúc áo / Kéo khóa lên"
+  },
+  "pictureRefs": [
+    "wear/wear_05_botan.webp",
+    "wear/wear_06_fasunaa.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "wear/wear_05_botan.webp",
+      "highlight": [
+        "ボタン"
+      ]
+    },
+    {
+      "pictureId": "wear/wear_06_fasunaa.webp",
+      "highlight": [
+        "ファスナー"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A button goes through a hole; a zipper slider joins two rows of teeth.",
+    "ko": "단추는 구멍에 끼우고 지퍼는 손잡이로 두 줄의 이빨을 맞물린다.",
+    "ar": "يدخل الزر في العروة، ويجمع منزلق السحاب صفّي الأسنان.",
+    "zh": "纽扣穿过扣眼，拉链滑块使两排齿咬合。",
+    "cs": "Knoflík prochází dírkou, jezdec zipu spojuje dvě řady zoubků.",
+    "nl": "Een knoop gaat door een knoopsgat, een ritsschuiver sluit twee rijen tandjes.",
+    "fi": "Nappi pujotetaan napinläpeen, vetoketjun vedin yhdistää hammasrivit.",
+    "fr": "Le bouton passe dans la boutonnière, le curseur réunit les dents de la fermeture.",
+    "he": "כפתור נכנס ללולאה, וסגר הרוכסן מחבר שתי שורות שיניים.",
+    "hi": "बटन काज में जाता है, ज़िप का स्लाइडर दाँतों की दो कतारें जोड़ता है।",
+    "hu": "A gomb a gomblyukba kerül, a cipzár húzókája két fogsort kapcsol össze.",
+    "id": "Kancing masuk ke lubangnya, kepala ritsleting menyatukan dua baris gigi.",
+    "it": "Il bottone entra nell’asola, il cursore della cerniera unisce due file di denti.",
+    "ja": "ボタンは穴に通し、ファスナーは引き手でかみ合わせる。",
+    "nb": "Knappen går gjennom knapphullet, glideren fører to tannrekker sammen.",
+    "pl": "Guzik przechodzi przez dziurkę, suwak łączy dwa rzędy ząbków.",
+    "pt": "O botão passa pela casa, o cursor do fecho une duas filas de dentes.",
+    "ro": "Nasturele intră în butonieră, cursorul fermoarului unește două șiruri de dinți.",
+    "ru": "Пуговица проходит в петлю, бегунок молнии соединяет два ряда зубцов.",
+    "sk": "Gombík prechádza dierkou, jazdec zipsu spája dva rady zúbkov.",
+    "es": "El botón pasa por el ojal, el cursor de la cremallera une dos filas de dientes.",
+    "th": "กระดุมลอดรังดุม ส่วนตัวรูดซิปทำให้ฟันซิปสองแถวประกบกัน",
+    "tr": "Düğme ilikten geçer, fermuar sürgüsü iki diş sırasını birleştirir.",
+    "uk": "Ґудзик проходить крізь петлю, бігунок блискавки з’єднує два ряди зубців.",
+    "vi": "Cúc được luồn qua khuy, con trượt khóa kéo nối hai hàng răng."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "wear-fasteners-identify",
+    "options": [
+      "wear/wear_05_botan.webp",
+      "wear/wear_06_fasunaa.webp"
+    ],
+    "answerId": "wear/wear_05_botan.webp"
+  }
+}

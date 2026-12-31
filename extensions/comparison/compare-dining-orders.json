@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-dining-orders",
+  "title": {
+    "en": "Order curry / Ask for another serving of rice",
+    "ko": "카레를 주문하다 / 밥을 더 달라고 부탁하다",
+    "ar": "يطلب الكاري / يطلب حصة أخرى من الأرز",
+    "zh": "点咖喱饭 / 请再添一份米饭",
+    "cs": "Objednat si kari / Požádat o další porci rýže",
+    "nl": "Curry bestellen / Om nog een portie rijst vragen",
+    "fi": "Tilata currya / Pyytää lisää riisiä",
+    "fr": "Commander un curry / Demander une autre portion de riz",
+    "he": "להזמין קארי / לבקש מנת אורז נוספת",
+    "hi": "करी का ऑर्डर देना / और चावल माँगना",
+    "hu": "Curryt rendelni / Még egy adag rizst kérni",
+    "id": "Memesan kari / Meminta tambahan nasi",
+    "it": "Ordinare del curry / Chiedere un’altra porzione di riso",
+    "ja": "カレーを注文する / ご飯のおかわりを頼む",
+    "nb": "Bestille curry / Be om en porsjon ris til",
+    "pl": "Zamówić curry / Poprosić o dokładkę ryżu",
+    "pt": "Pedir caril / Pedir mais uma porção de arroz",
+    "ro": "A comanda curry / A cere încă o porție de orez",
+    "ru": "Заказать карри / Попросить добавку риса",
+    "sk": "Objednať si karí / Požiadať o ďalšiu porciu ryže",
+    "es": "Pedir curry / Pedir otra ración de arroz",
+    "th": "สั่งแกงกะหรี่ / ขอข้าวเพิ่มอีกหนึ่งที่",
+    "tr": "Köri sipariş etmek / Bir porsiyon daha pilav istemek",
+    "uk": "Замовити карі / Попросити ще порцію рису",
+    "vi": "Gọi món cà ri / Xin thêm một phần cơm"
+  },
+  "topicId": "dining",
+  "compare": "orders",
+  "pictureRefs": [
+    "dining/dining_11_chuumon.webp",
+    "dining/dining_12_okawari.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "dining/dining_11_chuumon.webp",
+      "highlight": [
+        "注文する"
+      ]
+    },
+    {
+      "pictureId": "dining/dining_12_okawari.webp",
+      "highlight": [
+        "おかわり"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The menu and notepad indicate ordering; the nearly empty bowl indicates asking for more.",
+    "ko": "메뉴와 메모장은 주문, 거의 빈 밥그릇은 추가 요청의 단서다.",
+    "ar": "تشير قائمة الطعام والمفكرة إلى الطلب، والوعاء شبه الفارغ إلى طلب المزيد.",
+    "zh": "菜单和记事本表示点餐，几乎空了的饭碗表示请求添饭。",
+    "cs": "Jídelní lístek a zápisník značí objednávku, téměř prázdná miska žádost o přidání.",
+    "nl": "Het menu en notitieblok duiden op bestellen, de bijna lege kom op bijbestellen.",
+    "fi": "Ruokalista ja muistilehtiö viittaavat tilaamiseen, lähes tyhjä kulho lisäannoksen pyytämiseen.",
+    "fr": "Le menu et le carnet indiquent la commande ; le bol presque vide indique la demande de supplément.",
+    "he": "התפריט והפנקס מעידים על הזמנה, והקערה הכמעט ריקה על בקשת תוספת.",
+    "hi": "मेनू और नोटबुक ऑर्डर देने के संकेत हैं, लगभग खाली कटोरी और चावल माँगने का।",
+    "hu": "Az étlap és a jegyzetfüzet rendelést, a majdnem üres tálka újabb adag kérését jelzi.",
+    "id": "Menu dan buku catatan menandakan pemesanan, mangkuk hampir kosong menandakan permintaan tambahan.",
+    "it": "Il menu e il taccuino indicano l’ordinazione; la ciotola quasi vuota indica la richiesta di un’altra porzione.",
+    "ja": "メニューとメモ帳は注文、ほぼ空の茶碗はおかわりを頼む手がかりです。",
+    "nb": "Menyen og notatblokken viser bestilling, den nesten tomme bollen viser ønske om mer.",
+    "pl": "Menu i notes wskazują zamawianie, a prawie pusta miseczka prośbę o dokładkę.",
+    "pt": "O menu e o bloco de notas indicam o pedido inicial, a tigela quase vazia indica o pedido de mais arroz.",
+    "ro": "Meniul și carnetul indică o comandă, bolul aproape gol indică cererea unei porții în plus.",
+    "ru": "Меню и блокнот указывают на заказ, почти пустая пиала — на просьбу о добавке.",
+    "sk": "Jedálny lístok a zápisník naznačujú objednávku, takmer prázdna miska žiadosť o ďalšiu porciu.",
+    "es": "El menú y la libreta indican un pedido; el cuenco casi vacío indica que se pide más arroz.",
+    "th": "เมนูกับสมุดจดเป็นเบาะแสของการสั่งอาหาร ส่วนชามเกือบว่างเป็นเบาะแสของการขอเพิ่ม",
+    "tr": "Menü ve not defteri siparişi, neredeyse boş kâse ek porsiyon isteğini gösterir.",
+    "uk": "Меню та записник вказують на замовлення, майже порожня миска — на прохання добавки.",
+    "vi": "Thực đơn và sổ ghi là dấu hiệu gọi món, bát gần trống là dấu hiệu xin thêm cơm."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "dining-orders-identify",
+    "options": [
+      "dining/dining_11_chuumon.webp",
+      "dining/dining_12_okawari.webp"
+    ],
+    "answerId": "dining/dining_12_okawari.webp"
+  }
+}

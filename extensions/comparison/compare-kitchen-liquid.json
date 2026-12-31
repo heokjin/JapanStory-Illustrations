@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-kitchen-liquid",
+  "topicId": "kitchen",
+  "compare": "liquid",
+  "title": {
+    "en": "Pour water into a glass / Squeeze a lemon",
+    "ko": "컵에 물을 붓는다 / 레몬을 짠다",
+    "ar": "صب الماء في كوب / اعصر ليمونة",
+    "zh": "往杯子里倒水 / 挤柠檬汁",
+    "cs": "Nalít vodu do sklenice / Vymačkat citron",
+    "nl": "Water in een glas schenken / Een citroen uitpersen",
+    "fi": "Kaataa vettä lasiin / Puristaa sitruunaa",
+    "fr": "Verser de l’eau dans un verre / Presser un citron",
+    "he": "למזוג מים לכוס / לסחוט לימון",
+    "hi": "गिलास में पानी डालना / नींबू निचोड़ना",
+    "hu": "Vizet önteni egy pohárba / Kifacsarni egy citromot",
+    "id": "Menuangkan air ke gelas / Memeras lemon",
+    "it": "Versare acqua in un bicchiere / Spremere un limone",
+    "ja": "注ぐ / 絞る",
+    "nb": "Helle vann i et glass / Presse en sitron",
+    "pl": "Nalać wodę do szklanki / Wycisnąć cytrynę",
+    "pt": "Verter água num copo / Espremer um limão",
+    "ro": "A turna apă într-un pahar / A stoarce o lămâie",
+    "ru": "Налить воду в стакан / Выжать лимон",
+    "sk": "Naliať vodu do pohára / Vytlačiť citrón",
+    "es": "Verter agua en un vaso / Exprimir un limón",
+    "th": "เทน้ำลงในแก้ว / บีบเลมอน",
+    "tr": "Bardağa su dökmek / Limon sıkmak",
+    "uk": "Налити воду в склянку / Вичавити лимон",
+    "vi": "Rót nước vào cốc / Vắt chanh vàng"
+  },
+  "pictureRefs": [
+    "kitchen/kitchen_01_sosogu.webp",
+    "kitchen/kitchen_02_shiboru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "kitchen/kitchen_01_sosogu.webp",
+      "highlight": [
+        "注ぐ"
+      ]
+    },
+    {
+      "pictureId": "kitchen/kitchen_02_shiboru.webp",
+      "highlight": [
+        "絞る"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Water flows from a jug; lemon juice comes out when the fruit is squeezed.",
+    "ko": "물병에서 물줄기가 흐르고, 레몬은 눌러 즙을 낸다.",
+    "ar": "يتدفق الماء من الإبريق، ويخرج عصير الليمون عند عصره.",
+    "zh": "水从水壶流出；柠檬受挤压后流出汁液。",
+    "cs": "Voda teče ze džbánu, citron pustí šťávu při stlačení.",
+    "nl": "Water stroomt uit de kan; citroensap komt vrij door de vrucht te persen.",
+    "fi": "Vesi virtaa kannusta, sitruunasta irtoaa mehua puristettaessa.",
+    "fr": "L’eau coule du pichet ; le citron libère son jus quand on le presse.",
+    "he": "המים זורמים מהקנקן, ומיץ הלימון יוצא כשסוחטים את הפרי.",
+    "hi": "जग से पानी बहता है, नींबू दबाने पर उसका रस निकलता है।",
+    "hu": "A víz a kancsóból folyik, a citrom préselésre levet enged.",
+    "id": "Air mengalir dari teko; sari lemon keluar saat buah diperas.",
+    "it": "L’acqua scorre dalla brocca; il succo esce quando il limone viene spremuto.",
+    "ja": "水は水差しから流れ、レモンは押すと汁が出ます。",
+    "nb": "Vannet renner fra muggen; sitronsaften kommer ut når frukten presses.",
+    "pl": "Woda płynie z dzbanka, a sok z cytryny wypływa przy ściskaniu.",
+    "pt": "A água sai do jarro; o sumo sai quando se espreme o limão.",
+    "ro": "Apa curge din carafă, iar sucul iese când lămâia este stoarsă.",
+    "ru": "Вода течёт из кувшина, а сок выделяется при сжатии лимона.",
+    "sk": "Voda tečie z džbána, citrón pri stlačení púšťa šťavu.",
+    "es": "El agua sale de la jarra; el zumo sale al apretar el limón.",
+    "th": "น้ำไหลจากเหยือก น้ำมะนาวออกมาเมื่อบีบผล",
+    "tr": "Su sürahiden akar, limon sıkılınca suyu çıkar.",
+    "uk": "Вода тече з глечика, а сік виділяється, коли лимон стискають.",
+    "vi": "Nước chảy từ bình; nước chanh chảy ra khi quả được vắt."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "kitchen-liquid-identify",
+    "options": [
+      "kitchen/kitchen_01_sosogu.webp",
+      "kitchen/kitchen_02_shiboru.webp"
+    ],
+    "answerId": "kitchen/kitchen_01_sosogu.webp"
+  }
+}

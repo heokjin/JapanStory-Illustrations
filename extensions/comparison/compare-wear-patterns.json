@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-wear-patterns",
+  "topicId": "wear",
+  "compare": "patterns",
+  "title": {
+    "en": "Choose a plain blue shirt / Choose a striped blue shirt",
+    "ko": "무늬 없는 파란 셔츠를 고른다 / 파란 줄무늬 셔츠를 고른다",
+    "ar": "اختر قميصاً أزرق سادة / اختر قميصاً أزرق مخططاً",
+    "zh": "挑选一件纯色蓝衬衫 / 挑选一件蓝色条纹衬衫",
+    "cs": "Vyberte jednobarevnou modrou košili / Vyberte modrou pruhovanou košili",
+    "nl": "Kies een effen blauw overhemd / Kies een gestreept blauw overhemd",
+    "fi": "Valitse yksivärinen sininen paita / Valitse raidallinen sininen paita",
+    "fr": "Choisir une chemise bleue unie / Choisir une chemise bleue rayée",
+    "he": "לבחור חולצה כחולה חלקה / לבחור חולצה כחולה מפוספסת",
+    "hi": "सादी नीली शर्ट चुनना / धारीदार नीली शर्ट चुनना",
+    "hu": "Válassz egyszínű kék inget / Válassz csíkos kék inget",
+    "id": "Pilih kemeja biru polos / Pilih kemeja biru bergaris",
+    "it": "Scegliere una camicia blu a tinta unita / Scegliere una camicia blu a righe",
+    "ja": "無地 / しま模様",
+    "nb": "Velg en ensfarget blå skjorte / Velg en stripete blå skjorte",
+    "pl": "Wybierz gładką niebieską koszulę / Wybierz niebieską koszulę w paski",
+    "pt": "Escolher uma camisa azul lisa / Escolher uma camisa azul listrada",
+    "ro": "Alege o cămașă albastră simplă / Alege o cămașă albastră cu dungi",
+    "ru": "Выбрать однотонную синюю рубашку / Выбрать синюю рубашку в полоску",
+    "sk": "Vyber jednofarebnú modrú košeľu / Vyber modrú pásikavú košeľu",
+    "es": "Elegir una camisa azul lisa / Elegir una camisa azul de rayas",
+    "th": "เลือกเสื้อเชิ้ตสีน้ำเงินแบบเรียบ / เลือกเสื้อเชิ้ตสีน้ำเงินลายทาง",
+    "tr": "Düz mavi bir gömlek seç / Çizgili mavi bir gömlek seç",
+    "uk": "Вибрати однотонну синю сорочку / Вибрати синю сорочку в смужку",
+    "vi": "Chọn áo sơ mi xanh trơn / Chọn áo sơ mi xanh sọc"
+  },
+  "pictureRefs": [
+    "wear/wear_09_muji.webp",
+    "wear/wear_10_shimamoyou.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "wear/wear_09_muji.webp",
+      "highlight": [
+        "無地"
+      ]
+    },
+    {
+      "pictureId": "wear/wear_10_shimamoyou.webp",
+      "highlight": [
+        "しま模様"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The shirt on the hanger has either no pattern or repeated stripes.",
+    "ko": "옷걸이의 셔츠에는 무늬가 없거나 줄무늬가 반복된다.",
+    "ar": "القميص المعلق إما سادة وإما ذو خطوط متكررة.",
+    "zh": "衣架上的衬衫要么没有图案，要么有重复的条纹。",
+    "cs": "Košile na ramínku je buď hladká, nebo pruhovaná.",
+    "nl": "Het overhemd aan de hanger is effen of heeft herhaalde strepen.",
+    "fi": "Henkarissa oleva paita on joko yksivärinen tai raidallinen.",
+    "fr": "La chemise sur cintre est unie ou présente des rayures répétées.",
+    "he": "החולצה שעל הקולב חלקה או בעלת פסים חוזרים.",
+    "hi": "हैंगर पर शर्ट सादी या बार-बार आने वाली धारियों वाली है।",
+    "hu": "A vállfán lévő ing egyszínű vagy ismétlődő csíkos mintájú.",
+    "id": "Kemeja pada gantungan polos atau memiliki garis berulang.",
+    "it": "La camicia sulla gruccia è a tinta unita o presenta righe ripetute.",
+    "ja": "ハンガーのシャツは柄がない無地か、線が繰り返すしま模様だ。",
+    "nb": "Skjorten på hengeren er ensfarget eller har gjentatte striper.",
+    "pl": "Koszula na wieszaku jest gładka albo ma powtarzające się paski.",
+    "pt": "A camisa no cabide é lisa ou tem listras repetidas.",
+    "ro": "Cămașa de pe umeraș este uni sau are dungi repetate.",
+    "ru": "Рубашка на вешалке однотонная или с повторяющимися полосами.",
+    "sk": "Košeľa na vešiaku je jednofarebná alebo má opakujúce sa pásiky.",
+    "es": "La camisa de la percha es lisa o tiene rayas repetidas.",
+    "th": "เสื้อเชิ้ตบนไม้แขวนไม่มีลายหรือมีลายทางซ้ำกัน",
+    "tr": "Askıdaki gömlek düz renklidir veya tekrarlanan çizgileri vardır.",
+    "uk": "Сорочка на вішаку однотонна або має повторювані смужки.",
+    "vi": "Áo trên móc có màu trơn hoặc họa tiết sọc lặp lại."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "wear-patterns-identify",
+    "options": [
+      "wear/wear_09_muji.webp",
+      "wear/wear_10_shimamoyou.webp"
+    ],
+    "answerId": "wear/wear_09_muji.webp"
+  }
+}

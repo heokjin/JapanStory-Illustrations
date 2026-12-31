@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-weather-umbrella-use",
+  "topicId": "weather",
+  "compare": "umbrella-use",
+  "title": {
+    "en": "I put up an umbrella / I close the umbrella",
+    "ko": "우산을 쓴다 / 우산을 접는다",
+    "ar": "أرفع المظلة فوق رأسي / أغلق المظلة",
+    "zh": "我撑起雨伞 / 我收起雨伞",
+    "cs": "Rozevřu nad sebou deštník / Složím deštník",
+    "nl": "Ik steek een paraplu op / Ik klap de paraplu dicht",
+    "fi": "Nostan sateenvarjon pääni päälle / Suljen sateenvarjon",
+    "fr": "Je déploie un parapluie au-dessus de ma tête / Je referme le parapluie",
+    "he": "אני פותחת מטרייה מעל ראשי / אני סוגרת את המטרייה",
+    "hi": "मैं सिर के ऊपर छाता खोलती हूँ / मैं छाता बंद करती हूँ",
+    "hu": "A fejem fölé nyitok egy esernyőt / Összecsukom az esernyőt",
+    "id": "Saya membuka payung di atas kepala / Saya menutup payung",
+    "it": "Apro un ombrello sopra la testa / Chiudo l'ombrello",
+    "ja": "傘を差す / 傘を閉じる",
+    "nb": "Jeg slår opp en paraply / Jeg slår sammen paraplyen",
+    "pl": "Rozkładam parasol nad głową / Składam parasol",
+    "pt": "Abro um guarda-chuva sobre a cabeça / Fecho o guarda-chuva",
+    "ro": "Deschid o umbrelă deasupra capului / Închid umbrela",
+    "ru": "Я раскрываю зонт над головой / Я складываю зонт",
+    "sk": "Roztvorím nad sebou dáždnik / Zložím dáždnik",
+    "es": "Abro un paraguas sobre mi cabeza / Cierro el paraguas",
+    "th": "ฉันกางร่มเหนือศีรษะ / ฉันหุบร่ม",
+    "tr": "Başımın üzerinde şemsiye açıyorum / Şemsiyeyi kapatıyorum",
+    "uk": "Я розкриваю парасольку над головою / Я складаю парасольку",
+    "vi": "Tôi giương ô trên đầu / Tôi gập ô lại"
+  },
+  "pictureRefs": [
+    "weather/weather_11_sasu.webp",
+    "weather/weather_12_tojiru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "weather/weather_11_sasu.webp",
+      "highlight": [
+        "差す"
+      ]
+    },
+    {
+      "pictureId": "weather/weather_12_tojiru.webp",
+      "highlight": [
+        "閉じる"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Holding the open umbrella overhead is 傘を差す; bringing the ribs together is 傘を閉じる.",
+    "ko": "펼친 우산을 머리 위에 드는 것은 傘を差す, 우산살을 모으는 것은 傘を閉じる다.",
+    "ar": "رفع المظلة المفتوحة فوق الرأس هو «傘を差す»، وضم أضلاعها هو «傘を閉じる».",
+    "zh": "把张开的伞撑在头顶是傘を差す，将伞骨合拢是傘を閉じる。",
+    "cs": "Držení otevřeného deštníku nad hlavou je 傘を差す; skládání žeber je 傘を閉じる.",
+    "nl": "De open paraplu boven het hoofd houden is 傘を差す; de baleinen bijeenbrengen is 傘を閉じる.",
+    "fi": "Avatun sateenvarjon pitäminen pään päällä on 傘を差す; ruoteiden kokoaminen yhteen on 傘を閉じる.",
+    "fr": "Tenir le parapluie ouvert au-dessus de la tête, c'est 傘を差す; réunir les baleines, c'est 傘を閉じる.",
+    "he": "החזקת מטרייה פתוחה מעל הראש היא 傘を差す, וקיפול הצלעות שלה הוא 傘を閉じる.",
+    "hi": "खुला छाता सिर पर रखना 傘を差す है; उसकी तीलियाँ समेटना 傘を閉じる है।",
+    "hu": "A nyitott esernyő fej fölé tartása 傘を差す, a küllők összecsukása 傘を閉じる.",
+    "id": "Memegang payung terbuka di atas kepala adalah 傘を差す; merapatkan jari-jari payung adalah 傘を閉じる.",
+    "it": "Tenere l'ombrello aperto sopra la testa è 傘を差す; riunirne le stecche è 傘を閉じる.",
+    "ja": "開いた傘を頭の上に持つのは傘を差す、傘の骨をまとめるのは傘を閉じるです。",
+    "nb": "Å holde en åpen paraply over hodet er 傘を差す; å samle spilene er 傘を閉じる.",
+    "pl": "Trzymanie otwartego parasola nad głową to 傘を差す; składanie jego prętów to 傘を閉じる.",
+    "pt": "Segurar o guarda-chuva aberto acima da cabeça é 傘を差す; juntar as varetas é 傘を閉じる.",
+    "ro": "Ținerea umbrelei deschise deasupra capului este 傘を差す; adunarea spițelor este 傘を閉じる.",
+    "ru": "Держать раскрытый зонт над головой — 傘を差す, складывать спицы — 傘を閉じる.",
+    "sk": "Držanie otvoreného dáždnika nad hlavou je 傘を差す; skladanie prútov je 傘を閉じる.",
+    "es": "Sostener el paraguas abierto sobre la cabeza es 傘を差す; juntar sus varillas es 傘を閉じる.",
+    "th": "การถือร่มที่กางแล้วเหนือศีรษะคือ 傘を差す ส่วนการรวบซี่ร่มเข้าหากันคือ 傘を閉じる",
+    "tr": "Açık şemsiyeyi başın üzerinde tutmak 傘を差す, tellerini bir araya getirmek 傘を閉じる demektir.",
+    "uk": "Тримати розкриту парасольку над головою — 傘を差す, складати її спиці — 傘を閉じる.",
+    "vi": "Cầm ô đã giương trên đầu là 傘を差す; thu các nan ô lại là 傘を閉じる."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "weather-umbrella-use-identify",
+    "options": [
+      "weather/weather_11_sasu.webp",
+      "weather/weather_12_tojiru.webp"
+    ],
+    "answerId": "weather/weather_12_tojiru.webp"
+  }
+}

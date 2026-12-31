@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-shopping-buyer-seller",
+  "topicId": "shopping",
+  "compare": "buyer-seller",
+  "title": {
+    "en": "I buy apples / The shop assistant sells apples",
+    "ko": "나는 사과를 산다 / 점원이 사과를 판다",
+    "ar": "أشتري التفاح / يبيع الموظف التفاح",
+    "zh": "我买苹果 / 店员卖苹果",
+    "cs": "Kupuji jablka / Prodavač prodává jablka",
+    "nl": "Ik koop appels / De verkoper verkoopt appels",
+    "fi": "Ostan omenoita / Myyjä myy omenoita",
+    "fr": "J'achète des pommes / Le vendeur vend des pommes",
+    "he": "אני קונה תפוחים / המוכר מוכר תפוחים",
+    "hi": "मैं सेब खरीदती हूँ / दुकानदार सेब बेचता है",
+    "hu": "Almát veszek / Az eladó almát árul",
+    "id": "Saya membeli apel / Pegawai toko menjual apel",
+    "it": "Compro delle mele / Il commesso vende mele",
+    "ja": "私はりんごを買う / 店員がりんごを売る",
+    "nb": "Jeg kjøper epler / Butikkmedarbeideren selger epler",
+    "pl": "Kupuję jabłka / Sprzedawca sprzedaje jabłka",
+    "pt": "Eu compro maçãs / O vendedor vende maçãs",
+    "ro": "Cumpăr mere / Vânzătorul vinde mere",
+    "ru": "Я покупаю яблоки / Продавец продаёт яблоки",
+    "sk": "Kupujem jablká / Predavač predáva jablká",
+    "es": "Compro manzanas / El dependiente vende manzanas",
+    "th": "ฉันซื้อแอปเปิล / พนักงานร้านขายแอปเปิล",
+    "tr": "Elma alıyorum / Mağaza görevlisi elma satıyor",
+    "uk": "Я купую яблука / Продавець продає яблука",
+    "vi": "Tôi mua táo / Nhân viên cửa hàng bán táo"
+  },
+  "pictureRefs": [
+    "shopping/shopping_03_kau.webp",
+    "shopping/shopping_04_uru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "shopping/shopping_03_kau.webp",
+      "highlight": [
+        "買う"
+      ]
+    },
+    {
+      "pictureId": "shopping/shopping_04_uru.webp",
+      "highlight": [
+        "売る"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "In both scenes apples change hands. 買う takes the buyer as its subject, while 売る takes the seller.",
+    "ko": "두 장면 모두 사과를 건넨다. 買う의 주어는 구매자이고 売る의 주어는 판매자이다.",
+    "ar": "ينتقل التفاح في المشهدين من يد إلى أخرى. فاعل 買う هو المشتري وفاعل 売る هو البائع.",
+    "zh": "两幅图中苹果都在交接。買う的主语是买家，売る的主语是卖家。",
+    "cs": "V obou scénách mění jablka majitele. Podmětem 買う je kupující, podmětem 売る prodávající.",
+    "nl": "In beide scènes worden appels overgedragen. Bij 買う is de koper het onderwerp, bij 売る de verkoper.",
+    "fi": "Molemmissa kuvissa omenat vaihtavat omistajaa. Verbin 買う subjektina on ostaja, verbin 売る myyjä.",
+    "fr": "Dans les deux scènes, les pommes changent de mains. 買う a pour sujet l'acheteur, et 売る le vendeur.",
+    "he": "בשתי התמונות מועברים תפוחים. נושא הפועל 買う הוא הקונה, ונושא הפועל 売る הוא המוכר.",
+    "hi": "दोनों चित्रों में सेब एक हाथ से दूसरे हाथ में जाते हैं। 買う का कर्ता खरीदार है, जबकि 売る का कर्ता विक्रेता है।",
+    "hu": "Mindkét jelenetben almát adnak át. A 買う alanya a vevő, a 売る alanya az eladó.",
+    "id": "Apel berpindah tangan dalam kedua adegan. Subjek 買う adalah pembeli, sedangkan subjek 売る adalah penjual.",
+    "it": "In entrambe le scene le mele passano di mano. 買う ha come soggetto chi compra, 売る chi vende.",
+    "ja": "どちらもりんごの受け渡しの場面。買うの主語は客、売るの主語は店員。",
+    "nb": "I begge scenene skifter epler hender. Subjektet for 買う er kjøperen, og for 売る er selgeren.",
+    "pl": "W obu scenach jabłka przechodzą z rąk do rąk. Podmiotem 買う jest kupujący, a 売る sprzedający.",
+    "pt": "Nas duas cenas as maçãs mudam de mãos. O sujeito de 買う é o comprador e o de 売る é o vendedor.",
+    "ro": "În ambele scene, merele trec dintr-o mână în alta. Subiectul lui 買う este cumpărătorul, iar al lui 売る este vânzătorul.",
+    "ru": "В обеих сценах яблоки переходят из рук в руки. Подлежащее 買う — покупатель, а 売る — продавец.",
+    "sk": "V oboch scénach si ľudia odovzdávajú jablká. Podmetom 買う je kupujúci a podmetom 売る predávajúci.",
+    "es": "En ambas escenas las manzanas cambian de manos. El sujeto de 買う es el comprador y el de 売る es el vendedor.",
+    "th": "ทั้งสองภาพมีการส่งแอปเปิลให้กัน ประธานของ 買う คือผู้ซื้อ ส่วนประธานของ 売る คือผู้ขาย",
+    "tr": "Her iki sahnede elmalar el değiştirir. 買う fiilinin öznesi alıcı, 売る fiilinin öznesi satıcıdır.",
+    "uk": "На обох малюнках яблука переходять з рук у руки. Підметом 買う є покупець, а 売る — продавець.",
+    "vi": "Trong cả hai cảnh, táo được trao tay. Chủ thể của 買う là người mua, còn chủ thể của 売る là người bán."
+  },
+  "mode": "explain"
+}

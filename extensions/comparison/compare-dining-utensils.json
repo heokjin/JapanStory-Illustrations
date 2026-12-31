@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-dining-utensils",
+  "title": {
+    "en": "Pick up a bean with chopsticks / Scoop up soup with a spoon",
+    "ko": "젓가락으로 콩을 집다 / 숟가락으로 수프를 뜨다",
+    "ar": "يلتقط حبة فاصولياء بعصوي الطعام / يغرف الحساء بملعقة",
+    "zh": "用筷子夹起一颗豆子 / 用勺子舀汤",
+    "cs": "Uchopit fazoli hůlkami / Nabrat polévku lžící",
+    "nl": "Een boon oppakken met eetstokjes / Soep opscheppen met een lepel",
+    "fi": "Poimia papu syömäpuikoilla / Kauhaista keittoa lusikalla",
+    "fr": "Saisir un haricot avec des baguettes / Prélever de la soupe avec une cuillère",
+    "he": "להרים שעועית אחת במקלות אכילה / לגרוף מרק בכף",
+    "hi": "चॉपस्टिक से सेम का एक दाना उठाना / चम्मच से सूप निकालना",
+    "hu": "Evőpálcikával felcsippenteni egy babszemet / Kanállal levest merni",
+    "id": "Menjepit sebutir kacang dengan sumpit / Menyendok sup dengan sendok",
+    "it": "Prendere un fagiolo con le bacchette / Raccogliere la zuppa con un cucchiaio",
+    "ja": "箸で豆をつまむ / スプーンでスープをすくう",
+    "nb": "Plukke opp en bønne med spisepinner / Øse opp suppe med en skje",
+    "pl": "Chwycić fasolę pałeczkami / Nabrać zupy łyżką",
+    "pt": "Pegar um feijão com os pauzinhos / Apanhar sopa com uma colher",
+    "ro": "A lua un bob de fasole cu bețișoarele / A lua supă cu lingura",
+    "ru": "Подхватить фасолину палочками / Зачерпнуть суп ложкой",
+    "sk": "Uchopiť fazuľu paličkami / Nabrať polievku lyžicou",
+    "es": "Coger un frijol con los palillos / Recoger sopa con una cuchara",
+    "th": "คีบถั่วหนึ่งเม็ดด้วยตะเกียบ / ตักซุปด้วยช้อน",
+    "tr": "Yemek çubuklarıyla bir fasulye tanesi almak / Kaşıkla çorba almak",
+    "uk": "Підхопити квасолину паличками / Зачерпнути суп ложкою",
+    "vi": "Gắp một hạt đậu bằng đũa / Múc súp bằng thìa"
+  },
+  "topicId": "dining",
+  "compare": "utensils",
+  "pictureRefs": [
+    "dining/dining_03_hashi.webp",
+    "dining/dining_04_supuun.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "dining/dining_03_hashi.webp",
+      "highlight": [
+        "箸"
+      ]
+    },
+    {
+      "pictureId": "dining/dining_04_supuun.webp",
+      "highlight": [
+        "スプーン"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Two sticks grip a bean; the hollow spoon holds soup.",
+    "ko": "두 젓가락으로 콩을 집고, 숟가락의 오목한 부분에는 수프가 담긴다.",
+    "ar": "تمسك العيدان بحبة فاصولياء، ويحمل الجزء المقعر من الملعقة الحساء.",
+    "zh": "两根筷子夹起豆子，勺子的凹槽盛着汤。",
+    "cs": "Dvě hůlky svírají fazoli, prohlubeň lžíce drží polévku.",
+    "nl": "Twee stokjes klemmen een boon vast, de holle lepel bevat soep.",
+    "fi": "Kaksi puikkoa puristaa papua, lusikan kuopassa on keittoa.",
+    "fr": "Deux baguettes pincent le haricot ; le creux de la cuillère contient la soupe.",
+    "he": "שני מקלות אוחזים בשעועית, ובשקע של הכף יש מרק.",
+    "hi": "दो चॉपस्टिक दाने को पकड़ती हैं और चम्मच के खोखले भाग में सूप है।",
+    "hu": "Két pálcika fogja a babszemet, a kanál mélyedésében leves van.",
+    "id": "Dua batang sumpit menjepit kacang, bagian cekung sendok menampung sup.",
+    "it": "Due bacchette stringono il fagiolo; l’incavo del cucchiaio contiene la zuppa.",
+    "ja": "二本の箸で豆を挟み、スプーンのくぼみにはスープが入っています。",
+    "nb": "To pinner klemmer en bønne; den hule skjeen holder suppe.",
+    "pl": "Dwie pałeczki chwytają fasolę, a zagłębienie łyżki mieści zupę.",
+    "pt": "Dois pauzinhos seguram um feijão, e a concavidade da colher contém sopa.",
+    "ro": "Două bețișoare prind bobul, iar partea adâncită a lingurii conține supă.",
+    "ru": "Две палочки зажимают фасолину, в углублении ложки находится суп.",
+    "sk": "Dve paličky držia fazuľu, priehlbina lyžice obsahuje polievku.",
+    "es": "Dos palillos sujetan un frijol; la parte cóncava de la cuchara contiene sopa.",
+    "th": "ตะเกียบสองข้างหนีบเม็ดถั่ว ส่วนแอ่งของช้อนมีซุปอยู่",
+    "tr": "İki çubuk fasulye tanesini tutar, kaşığın çukurunda çorba vardır.",
+    "uk": "Дві палички затискають квасолину, у заглибині ложки є суп.",
+    "vi": "Hai chiếc đũa kẹp hạt đậu, lòng thìa chứa súp."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "dining-utensils-identify",
+    "options": [
+      "dining/dining_03_hashi.webp",
+      "dining/dining_04_supuun.webp"
+    ],
+    "answerId": "dining/dining_04_supuun.webp"
+  }
+}

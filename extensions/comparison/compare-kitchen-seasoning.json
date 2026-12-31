@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-kitchen-seasoning",
+  "topicId": "kitchen",
+  "compare": "seasoning",
+  "title": {
+    "en": "Sprinkle salt on a fish / Dip sashimi in soy sauce",
+    "ko": "생선에 소금을 뿌린다 / 생선회를 간장에 찍는다",
+    "ar": "رش الملح على سمكة / اغمس الساشيمي في صلصة الصويا",
+    "zh": "往鱼上撒盐 / 生鱼片蘸酱油",
+    "cs": "Posypat rybu solí / Namočit sašimi do sójové omáčky",
+    "nl": "Zout over een vis strooien / Sashimi in sojasaus dippen",
+    "fi": "Ripotella suolaa kalan päälle / Kastaa sashimia soijakastikkeeseen",
+    "fr": "Saupoudrer du sel sur un poisson / Tremper du sashimi dans la sauce soja",
+    "he": "לפזר מלח על דג / לטבול סשימי ברוטב סויה",
+    "hi": "मछली पर नमक छिड़कना / साशिमी को सोया सॉस में डुबाना",
+    "hu": "Sót szórni egy halra / Szójaszószba mártani a szasimit",
+    "id": "Menaburkan garam pada ikan / Mencelupkan sashimi ke kecap asin",
+    "it": "Spargere sale su un pesce / Intingere il sashimi nella salsa di soia",
+    "ja": "振る / つける",
+    "nb": "Strø salt på en fisk / Dyppe sashimi i soyasaus",
+    "pl": "Posypać rybę solą / Zanurzyć sashimi w sosie sojowym",
+    "pt": "Polvilhar sal sobre um peixe / Mergulhar sashimi em molho de soja",
+    "ro": "A presăra sare pe un pește / A înmuia sashimi în sos de soia",
+    "ru": "Посыпать рыбу солью / Обмакнуть сашими в соевый соус",
+    "sk": "Posypať rybu soľou / Namočiť sašimi do sójovej omáčky",
+    "es": "Espolvorear sal sobre un pescado / Mojar sashimi en salsa de soja",
+    "th": "โรยเกลือบนปลา / จิ้มซาชิมิในซีอิ๊ว",
+    "tr": "Balığın üzerine tuz serpmek / Saşimiyi soya sosuna batırmak",
+    "uk": "Посипати рибу сіллю / Умочити сашимі в соєвий соус",
+    "vi": "Rắc muối lên cá / Chấm sashimi vào nước tương"
+  },
+  "pictureRefs": [
+    "kitchen/kitchen_07_furu.webp",
+    "kitchen/kitchen_08_tsukeru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "kitchen/kitchen_07_furu.webp",
+      "highlight": [
+        "塩を振る"
+      ]
+    },
+    {
+      "pictureId": "kitchen/kitchen_08_tsukeru.webp",
+      "highlight": [
+        "しょうゆをつける"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Salt falls as grains; the sashimi touches liquid soy sauce.",
+    "ko": "소금은 알갱이로 떨어지고, 회는 액체 간장에 닿는다.",
+    "ar": "تتساقط حبات الملح، ويلامس الساشيمي صلصة الصويا السائلة.",
+    "zh": "盐粒落下；生鱼片接触液态酱油。",
+    "cs": "Zrnka soli padají, sašimi se dotýká tekuté sójové omáčky.",
+    "nl": "Zout valt als korrels; de sashimi raakt vloeibare sojasaus.",
+    "fi": "Suola putoaa kiteinä, sashimi koskettaa nestemäistä soijakastiketta.",
+    "fr": "Les grains de sel tombent ; le sashimi touche la sauce soja liquide.",
+    "he": "גרגירי המלח נופלים, והסשימי נוגע ברוטב הסויה הנוזלי.",
+    "hi": "नमक के दाने गिरते हैं, साशिमी तरल सोया सॉस को छूती है।",
+    "hu": "A só szemcséi lehullanak, a szasimi folyékony szójaszószba ér.",
+    "id": "Butir garam berjatuhan; sashimi menyentuh kecap asin cair.",
+    "it": "Cadono granelli di sale; il sashimi tocca la salsa di soia liquida.",
+    "ja": "塩の粒を振りかけ、刺身は液体のしょうゆにつけます。",
+    "nb": "Salt faller som korn; sashimien berører flytende soyasaus.",
+    "pl": "Ziarenka soli spadają, a sashimi dotyka płynnego sosu sojowego.",
+    "pt": "Caem grãos de sal; o sashimi toca no molho de soja líquido.",
+    "ro": "Cad grăunțe de sare, iar sashimi atinge sosul de soia lichid.",
+    "ru": "Крупинки соли падают, сашими касается жидкого соевого соуса.",
+    "sk": "Zrnká soli padajú, sašimi sa dotýka tekutej sójovej omáčky.",
+    "es": "Caen granos de sal; el sashimi toca la salsa de soja líquida.",
+    "th": "เม็ดเกลือร่วงลงมา ซาชิมิสัมผัสซีอิ๊วที่เป็นของเหลว",
+    "tr": "Tuz taneleri düşer, saşimi sıvı soya sosuna değdirilir.",
+    "uk": "Падають крупинки солі, сашимі торкається рідкого соєвого соусу.",
+    "vi": "Hạt muối rơi xuống; sashimi chạm vào nước tương lỏng."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "kitchen-seasoning-identify",
+    "options": [
+      "kitchen/kitchen_07_furu.webp",
+      "kitchen/kitchen_08_tsukeru.webp"
+    ],
+    "answerId": "kitchen/kitchen_08_tsukeru.webp"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "compare-transit-tickets",
+  "topicId": "transit",
+  "compare": "tickets",
+  "title": {
+    "en": "Hold a ticket in your hand / Tap a transport IC card",
+    "ko": "승차권을 손에 들다 / 교통 IC 카드를 찍다",
+    "ar": "إمساك تذكرة باليد / تمرير بطاقة النقل اللاتلامسية على القارئ",
+    "zh": "手里拿着车票 / 刷交通IC卡",
+    "cs": "Držet jízdenku v ruce / Přiložit bezkontaktní dopravní kartu",
+    "nl": "Een kaartje in de hand houden / Een contactloze OV-kaart tegen de lezer houden",
+    "fi": "Pitää lippua kädessä / Näyttää lähiluettava matkakortti lukijalle",
+    "fr": "Tenir un billet à la main / Passer une carte de transport sans contact sur le lecteur",
+    "he": "להחזיק כרטיס ביד / להצמיד כרטיס תחבורה ללא מגע לקורא",
+    "hi": "हाथ में टिकट पकड़ना / परिवहन आईसी कार्ड टैप करना",
+    "hu": "Jegyet tartani a kézben / Érintésmentes közlekedési kártyát a leolvasóhoz érinteni",
+    "id": "Memegang tiket di tangan / Menempelkan kartu transportasi nirsentuh pada pembaca",
+    "it": "Tenere un biglietto in mano / Avvicinare una tessera di trasporto contactless al lettore",
+    "ja": "切符を手に持つ / 交通系ICカードをタッチする",
+    "nb": "Holde en billett i hånden / Holde et kontaktløst reisekort mot leseren",
+    "pl": "Trzymać bilet w dłoni / Przyłożyć zbliżeniową kartę transportową do czytnika",
+    "pt": "Segurar uma passagem na mão / Encostar um cartão de transporte sem contato no leitor",
+    "ro": "A ține un bilet în mână / A apropia un card de transport contactless de cititor",
+    "ru": "Держать билет в руке / Приложить бесконтактную транспортную карту к считывателю",
+    "sk": "Držať lístok v ruke / Priložiť bezkontaktnú dopravnú kartu k čítačke",
+    "es": "Sostener un billete en la mano / Acercar una tarjeta de transporte sin contacto al lector",
+    "th": "ถือตั๋วไว้ในมือ / แตะบัตรโดยสารแบบไร้สัมผัสกับเครื่องอ่าน",
+    "tr": "Bileti elinde tutmak / Temassız ulaşım kartını okuyucuya dokundurmak",
+    "uk": "Тримати квиток у руці / Прикласти безконтактну транспортну картку до зчитувача",
+    "vi": "Cầm vé trong tay / Chạm thẻ giao thông không tiếp xúc vào đầu đọc"
+  },
+  "pictureRefs": [
+    "transit/transit_05_kippu.webp",
+    "transit/transit_06_iccard.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "transit/transit_05_kippu.webp",
+      "highlight": [
+        "切符"
+      ]
+    },
+    {
+      "pictureId": "transit/transit_06_iccard.webp",
+      "highlight": [
+        "交通系ICカード"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A small paper ticket is held in the hand; a transport IC card is tapped on a reader. Its validity period cannot be seen.",
+    "ko": "작은 종이 승차권은 손에 들고, 교통 IC 카드는 판독기에 찍는다. 유효 기간은 그림으로 알 수 없다.",
+    "ar": "تُمسك التذكرة الورقية الصغيرة باليد، وتُمرر بطاقة النقل على القارئ. لا تظهر مدة صلاحيتها.",
+    "zh": "小纸票拿在手中，交通IC卡在读卡器上刷卡。图中看不出有效期。",
+    "cs": "Papírovou jízdenku držíme v ruce, dopravní kartu přikládáme ke čtečce. Platnost není vidět.",
+    "nl": "Het papieren kaartje wordt vastgehouden, de OV-kaart wordt tegen een lezer gehouden. De geldigheidsduur is onzichtbaar.",
+    "fi": "Paperilippua pidetään kädessä, matkakortti käytetään lukijalla. Voimassaoloaika ei näy.",
+    "fr": "On tient le billet en papier à la main et on présente la carte au lecteur. Sa durée de validité reste invisible.",
+    "he": "את כרטיס הנייר מחזיקים ביד ואת כרטיס התחבורה מצמידים לקורא. תקופת התוקף אינה נראית.",
+    "hi": "कागज़ का छोटा टिकट हाथ में है, परिवहन कार्ड रीडर पर टैप होता है। उसकी वैधता चित्र से नहीं पता चलती।",
+    "hu": "A papírjegyet kézben tartják, a kártyát a leolvasóhoz érintik. Érvényessége nem látszik.",
+    "id": "Tiket kertas kecil dipegang, kartu perjalanan ditempelkan ke pembaca. Masa berlakunya tidak terlihat.",
+    "it": "Il biglietto di carta è tenuto in mano, la tessera viene avvicinata al lettore. La validità non è visibile.",
+    "ja": "小さな紙の切符は手に持ち、交通系ICカードは読み取り機にタッチする。有効期間は絵から分からない。",
+    "nb": "Papirbilletten holdes i hånden, reisekortet legges mot leseren. Gyldighetsperioden kan ikke ses.",
+    "pl": "Papierowy bilet trzymamy w dłoni, kartę przykładamy do czytnika. Nie widać terminu ważności.",
+    "pt": "A passagem de papel é segurada na mão; o cartão é encostado no leitor. A validade não aparece.",
+    "ro": "Biletul de hârtie este ținut în mână, cardul este apropiat de cititor. Perioada de valabilitate nu se vede.",
+    "ru": "Бумажный билет держат в руке, а карту прикладывают к считывателю. Срок действия не виден.",
+    "sk": "Papierový lístok držíme v ruke, kartu prikladáme k čítačke. Platnosť nie je viditeľná.",
+    "es": "El billete de papel se sostiene en la mano y la tarjeta se acerca al lector. No se ve su vigencia.",
+    "th": "ตั๋วกระดาษถือไว้ในมือ ส่วนบัตรโดยสารแตะกับเครื่องอ่าน ระยะเวลาใช้งานดูจากภาพไม่ได้",
+    "tr": "Kâğıt bilet elde tutulur, ulaşım kartı okuyucuya dokundurulur. Geçerlilik süresi görünmez.",
+    "uk": "Паперовий квиток тримають у руці, картку прикладають до зчитувача. Терміну дії не видно.",
+    "vi": "Vé giấy nhỏ được cầm trên tay, thẻ giao thông được chạm vào đầu đọc. Không thể thấy thời hạn hiệu lực."
+  },
+  "mode": "explain"
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-counting-cats",
+  "topicId": "counting",
+  "compare": "cats",
+  "title": {
+    "en": "One cat / Three cats",
+    "ko": "고양이 한 마리와 세 마리",
+    "ar": "قطة واحدة وثلاث قطط",
+    "zh": "一只猫和三只猫",
+    "cs": "Jedna a tři kočky",
+    "nl": "Eén en drie katten",
+    "fi": "Yksi ja kolme kissaa",
+    "fr": "Un et trois chats",
+    "he": "חתול אחד ושלושה חתולים",
+    "hi": "एक और तीन बिल्लियाँ",
+    "hu": "Egy és három macska",
+    "id": "Satu dan tiga kucing",
+    "it": "Un gatto e tre gatti",
+    "ja": "猫の数（一匹・三匹）",
+    "nb": "Én og tre katter",
+    "pl": "Jeden i trzy koty",
+    "pt": "Um e três gatos",
+    "ro": "O pisică și trei pisici",
+    "ru": "Одна и три кошки",
+    "sk": "Jedna a tri mačky",
+    "es": "Un gato y tres gatos",
+    "th": "แมวหนึ่งตัวและสามตัว",
+    "tr": "Bir ve üç kedi",
+    "uk": "Один і три коти",
+    "vi": "Một và ba con mèo"
+  },
+  "pictureRefs": [
+    "counting/counting_09_ippiki.webp",
+    "counting/counting_10_sanbiki.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "counting/counting_09_ippiki.webp",
+      "highlight": [
+        "一匹"
+      ]
+    },
+    {
+      "pictureId": "counting/counting_10_sanbiki.webp",
+      "highlight": [
+        "三匹"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Small animals use 匹. 一匹 is read いっぴき and 三匹 is read さんびき; use いる for animals.",
+    "ko": "작은 동물은 匹으로 셉니다. 一匹은 いっぴき, 三匹은 さんびき로 읽으며 동물의 존재에는 いる를 씁니다.",
+    "ar": "تُعدّ الحيوانات الصغيرة باستخدام 匹. تُقرأ 一匹 هكذا いっぴき وتُقرأ 三匹 هكذا さんびき، ويُستخدم いる لوجود الحيوانات.",
+    "zh": "小动物用匹来计数。一匹读作いっぴき，三匹读作さんびき；表示动物的存在用いる。",
+    "cs": "Malá zvířata se počítají pomocí 匹. 一匹 se čte いっぴき a 三匹 さんびき; pro přítomnost zvířat se používá いる.",
+    "nl": "Kleine dieren tel je met 匹. 一匹 spreek je uit als いっぴき en 三匹 als さんびき; gebruik いる voor dieren.",
+    "fi": "Pienet eläimet lasketaan käyttäen sanaa 匹. 一匹 luetaan いっぴき ja 三匹 さんびき; eläinten läsnäolosta käytetään verbiä いる.",
+    "fr": "Les petits animaux se comptent avec 匹. 一匹 se lit いっぴき et 三匹 se lit さんびき ; いる exprime leur présence.",
+    "he": "חיות קטנות סופרים בעזרת 匹. את 一匹 קוראים いっぴき ואת 三匹 קוראים さんびき; לנוכחות חיות משתמשים ב־いる.",
+    "hi": "छोटे जानवरों के लिए 匹 का प्रयोग होता है। 一匹 को いっぴき और 三匹 को さんびき पढ़ते हैं; जानवरों की मौजूदगी के लिए いる का प्रयोग होता है।",
+    "hu": "Kis állatokhoz 匹 használatos. 一匹 olvasata いっぴき, 三匹 olvasata さんびき; az állatok jelenlétére az いる igét használjuk.",
+    "id": "Binatang kecil dihitung dengan 匹. 一匹 dibaca いっぴき dan 三匹 dibaca さんびき; gunakan いる untuk keberadaan binatang.",
+    "it": "I piccoli animali si contano con 匹. 一匹 si legge いっぴき e 三匹 si legge さんびき; usa いる per la presenza di animali.",
+    "ja": "小さな動物は「匹」で数えます。一匹は「いっぴき」、三匹は「さんびき」と読み、動物の存在には「いる」を使います。",
+    "nb": "Små dyr telles med 匹. 一匹 leses いっぴき og 三匹 leses さんびき; bruk いる om dyr.",
+    "pl": "Małe zwierzęta liczy się za pomocą 匹. 一匹 czyta się いっぴき, a 三匹 さんびき; obecność zwierząt wyraża się przez いる.",
+    "pt": "Animais pequenos contam-se com 匹. 一匹 lê-se いっぴき e 三匹 lê-se さんびき; usa-se いる para a presença de animais.",
+    "ro": "Animalele mici se numără cu 匹. 一匹 se citește いっぴき, iar 三匹 さんびき; pentru prezența animalelor se folosește いる.",
+    "ru": "Мелких животных считают с 匹. 一匹 читается いっぴき, а 三匹 — さんびき; для присутствия животных используется いる.",
+    "sk": "Malé zvieratá sa počítajú pomocou 匹. 一匹 sa číta いっぴき a 三匹 さんびき; na vyjadrenie prítomnosti zvierat sa používa いる.",
+    "es": "Los animales pequeños se cuentan con 匹. 一匹 se lee いっぴき y 三匹 se lee さんびき; se usa いる para la presencia de animales.",
+    "th": "สัตว์ตัวเล็กใช้ 匹 ในการนับ 一匹 อ่านว่า いっぴき และ 三匹 อ่านว่า さんびき และใช้ いる กับการมีอยู่ของสัตว์",
+    "tr": "Küçük hayvanlar 匹 ile sayılır. 一匹, いっぴき; 三匹, さんびき diye okunur; hayvanların varlığı için いる kullanılır.",
+    "uk": "Малих тварин лічать за допомогою 匹. 一匹 читається いっぴき, а 三匹 — さんびき; для присутності тварин уживають いる.",
+    "vi": "Động vật nhỏ được đếm bằng 匹. 一匹 đọc là いっぴき, 三匹 đọc là さんびき; dùng いる để nói về sự hiện diện của động vật."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "counting-cats-identify",
+    "options": [
+      "counting/counting_09_ippiki.webp",
+      "counting/counting_10_sanbiki.webp"
+    ],
+    "answerId": "counting/counting_09_ippiki.webp"
+  }
+}

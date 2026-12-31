@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-shopping-basket-cart",
+  "topicId": "shopping",
+  "compare": "basket-cart",
+  "title": {
+    "en": "Put bread in a basket / Push a shopping cart",
+    "ko": "바구니에 빵을 넣다 / 쇼핑 카트를 밀다",
+    "ar": "وضع الخبز في السلة / دفع عربة التسوق",
+    "zh": "把面包放进篮子里 / 推购物车",
+    "cs": "Dát chléb do košíku / Tlačit nákupní vozík",
+    "nl": "Brood in een mandje doen / Een winkelwagen duwen",
+    "fi": "Laittaa leipää koriin / Työntää ostoskärryä",
+    "fr": "Mettre du pain dans un panier / Pousser un chariot",
+    "he": "להכניס לחם לסל / לדחוף עגלת קניות",
+    "hi": "टोकरी में ब्रेड रखना / खरीदारी की गाड़ी धकेलना",
+    "hu": "Kenyeret tenni a kosárba / Bevásárlókocsit tolni",
+    "id": "Memasukkan roti ke keranjang / Mendorong troli belanja",
+    "it": "Mettere il pane nel cestino / Spingere un carrello",
+    "ja": "かごにパンを入れる / 買い物カートを押す",
+    "nb": "Legge brød i en kurv / Skyve en handlevogn",
+    "pl": "Włożyć chleb do koszyka / Pchać wózek sklepowy",
+    "pt": "Colocar pão no cesto / Empurrar um carrinho de compras",
+    "ro": "A pune pâine în coș / A împinge un cărucior de cumpărături",
+    "ru": "Класть хлеб в корзину / Толкать магазинную тележку",
+    "sk": "Vložiť chlieb do košíka / Tlačiť nákupný vozík",
+    "es": "Poner pan en una cesta / Empujar un carrito de la compra",
+    "th": "ใส่ขนมปังลงในตะกร้า / เข็นรถเข็นซื้อของ",
+    "tr": "Sepete ekmek koymak / Alışveriş arabasını itmek",
+    "uk": "Класти хліб у кошик / Штовхати візок для покупок",
+    "vi": "Cho bánh mì vào giỏ / Đẩy xe mua hàng"
+  },
+  "pictureRefs": [
+    "shopping/shopping_05_kago.webp",
+    "shopping/shopping_06_kaato.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "shopping/shopping_05_kago.webp",
+      "highlight": [
+        "かご"
+      ]
+    },
+    {
+      "pictureId": "shopping/shopping_06_kaato.webp",
+      "highlight": [
+        "カート"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A hand basket carries bread; a wheeled cart is pushed by its handle. かご and カート name different containers.",
+    "ko": "손바구니에는 빵을 넣고 바퀴가 달린 카트는 손잡이를 밀어 움직인다.",
+    "ar": "تحمل السلة الخبز، بينما تُدفع العربة من مقبضها. الكلمتان تدلان على وعاءين مختلفين.",
+    "zh": "手提篮装面包，带轮购物车靠推手柄移动。",
+    "cs": "V košíku se nosí chléb, vozík na kolečkách se tlačí za madlo.",
+    "nl": "In een mandje draag je brood; een wagen met wielen duw je aan het handvat.",
+    "fi": "Käsikorissa kannetaan leipää, pyörällistä kärryä työnnetään kahvasta.",
+    "fr": "Le panier contient du pain ; le chariot à roues se pousse par la poignée.",
+    "he": "בסל היד שמים לחם, ובעגלה בעלת הגלגלים דוחפים באמצעות הידית.",
+    "hi": "हाथ की टोकरी में ब्रेड रखी जाती है; पहियों वाली गाड़ी हैंडल से धकेली जाती है।",
+    "hu": "A kézikosárba kenyér kerül, a kerekes kocsit a fogantyújánál tolják.",
+    "id": "Keranjang tangan memuat roti; troli beroda didorong dengan pegangannya.",
+    "it": "Il cestino contiene pane, il carrello con ruote si spinge dalla maniglia.",
+    "ja": "手提げのかごにパンを入れ、車輪のあるカートは取っ手を押す。",
+    "nb": "Brød bæres i håndkurven; vognen med hjul skyves med håndtaket.",
+    "pl": "W koszyku ręcznym nosi się chleb; wózek z kołami pcha się za uchwyt.",
+    "pt": "O cesto de mão leva pão; o carrinho com rodas é empurrado pela pega.",
+    "ro": "Coșul de mână conține pâine; căruciorul cu roți este împins de mâner.",
+    "ru": "В ручной корзине несут хлеб, а тележку на колёсах толкают за ручку.",
+    "sk": "V ručnom košíku sa nesie chlieb, vozík s kolieskami sa tlačí za rukoväť.",
+    "es": "La cesta de mano contiene pan; el carrito con ruedas se empuja por el asa.",
+    "th": "ตะกร้าใช้ใส่ขนมปัง ส่วนรถเข็นมีล้อและใช้มือจับเข็น",
+    "tr": "El sepetine ekmek konur; tekerlekli araba sapından itilir.",
+    "uk": "У ручному кошику несуть хліб, а візок на колесах штовхають за ручку.",
+    "vi": "Giỏ xách đựng bánh mì; xe đẩy có bánh xe được đẩy bằng tay cầm."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "shopping-basket-cart-identify",
+    "options": [
+      "shopping/shopping_05_kago.webp",
+      "shopping/shopping_06_kaato.webp"
+    ],
+    "answerId": "shopping/shopping_05_kago.webp"
+  }
+}

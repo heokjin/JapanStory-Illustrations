@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "compare-studyroom-question-answer",
+  "topicId": "studyroom",
+  "compare": "question-answer",
+  "title": {
+    "en": "The student asks a question / The teacher answers the question",
+    "ko": "학생이 질문한다 / 선생님이 질문에 답한다",
+    "ar": "يطرح الطالب سؤالًا / يجيب المعلم عن السؤال",
+    "zh": "学生提问 / 老师回答问题",
+    "cs": "Student položí otázku / Učitel odpoví na otázku",
+    "nl": "De student stelt een vraag / De docent beantwoordt de vraag",
+    "fi": "Opiskelija esittää kysymyksen / Opettaja vastaa kysymykseen",
+    "fr": "L'élève pose une question / Le professeur répond à la question",
+    "he": "התלמיד שואל שאלה / המורה עונה לשאלה",
+    "hi": "विद्यार्थी सवाल पूछता है / शिक्षक सवाल का जवाब देते हैं",
+    "hu": "A diák kérdést tesz fel / A tanár válaszol a kérdésre",
+    "id": "Murid mengajukan pertanyaan / Guru menjawab pertanyaan",
+    "it": "Lo studente fa una domanda / L'insegnante risponde alla domanda",
+    "ja": "質問する / 答える",
+    "nb": "Eleven stiller et spørsmål / Læreren svarer på spørsmålet",
+    "pl": "Uczeń zadaje pytanie / Nauczyciel odpowiada na pytanie",
+    "pt": "O aluno faz uma pergunta / O professor responde à pergunta",
+    "ro": "Elevul pune o întrebare / Profesorul răspunde la întrebare",
+    "ru": "Ученик задаёт вопрос / Учитель отвечает на вопрос",
+    "sk": "Študent položí otázku / Učiteľ odpovedá na otázku",
+    "es": "El estudiante hace una pregunta / El profesor responde a la pregunta",
+    "th": "นักเรียนถามคำถาม / ครูตอบคำถาม",
+    "tr": "Öğrenci soru sorar / Öğretmen soruyu cevaplar",
+    "uk": "Учень ставить запитання / Учитель відповідає на запитання",
+    "vi": "Học viên đặt câu hỏi / Giáo viên trả lời câu hỏi"
+  },
+  "pictureRefs": [
+    "studyroom/studyroom_07_shitsumon.webp",
+    "studyroom/studyroom_08_kotaeru.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "studyroom/studyroom_07_shitsumon.webp",
+      "highlight": [
+        "学生が",
+        "質問する"
+      ]
+    },
+    {
+      "pictureId": "studyroom/studyroom_08_kotaeru.webp",
+      "highlight": [
+        "先生が",
+        "答える"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The raised hand signals a student's question; the teacher facing the student and explaining suggests an answer. The sentences identify the speaker's role.",
+    "ko": "학생이 든 손은 질문, 학생을 향한 교사의 설명은 답변의 단서다. 예문은 발화자의 역할을 알려 준다.",
+    "ar": "رفع يد الطالب يدل على سؤال، وشرح المعلم وهو يواجه الطالب يدل على إجابة. توضح الجمل دور المتحدث.",
+    "zh": "学生举手提示提问，老师面向学生讲解提示回答。例句说明说话人的角色。",
+    "cs": "Zvednutá ruka žáka naznačuje otázku, učitel obrácený k žákovi vysvětluje odpověď. Věty určují role.",
+    "nl": "De opgestoken hand wijst op een vraag; de uitleg van de docent aan de leerling op een antwoord. De zinnen verduidelijken de rollen.",
+    "fi": "Oppilaan nostettu käsi viittaa kysymykseen, opettajan selitys oppilaalle vastaukseen. Lauseet kertovat roolit.",
+    "fr": "La main levée de l'élève suggère une question ; l'explication du professeur face à lui suggère une réponse. Les phrases précisent les rôles.",
+    "he": "ידו המורמת של התלמיד מרמזת על שאלה, והסבר המורה לתלמיד מרמז על תשובה. המשפטים מבהירים את התפקידים.",
+    "hi": "विद्यार्थी का उठा हाथ सवाल का संकेत है और उसकी ओर शिक्षक का समझाना जवाब का। वाक्य भूमिकाएँ बताते हैं।",
+    "hu": "A felemelt kéz kérdést, a tanuló felé forduló tanár magyarázata választ jelez. A mondatok megadják a szerepeket.",
+    "id": "Tangan terangkat menandakan pertanyaan murid; penjelasan guru yang menghadap murid menandakan jawaban. Kalimat menunjukkan perannya.",
+    "it": "La mano alzata dello studente suggerisce una domanda; la spiegazione del docente rivolto allo studente suggerisce una risposta. Le frasi indicano i ruoli.",
+    "ja": "学生の挙手は質問、学生に向けた先生の説明は答えの手がかりだ。例文で話し手の役割を確かめよう。",
+    "nb": "Elevens hevede hånd tyder på et spørsmål; lærerens forklaring til eleven tyder på et svar. Setningene angir rollene.",
+    "pl": "Podniesiona ręka ucznia wskazuje na pytanie, wyjaśnienie nauczyciela zwróconego do ucznia na odpowiedź. Zdania określają role.",
+    "pt": "A mão levantada do aluno indica uma pergunta; a explicação do professor voltado para ele sugere uma resposta. As frases definem os papéis.",
+    "ro": "Mâna ridicată a elevului sugerează o întrebare, explicația profesorului către elev un răspuns. Propozițiile precizează rolurile.",
+    "ru": "Поднятая рука ученика указывает на вопрос, объяснение повернувшегося к нему учителя — на ответ. Роли уточняют предложения.",
+    "sk": "Zdvihnutá ruka žiaka naznačuje otázku, vysvetľovanie učiteľa obráteného k žiakovi odpoveď. Vety určujú úlohy.",
+    "es": "La mano levantada del alumno sugiere una pregunta; la explicación del profesor hacia el alumno sugiere una respuesta. Las frases precisan los roles.",
+    "th": "มือที่ยกของนักเรียนบ่งบอกคำถาม การอธิบายของครูที่หันมาหานักเรียนบ่งบอกคำตอบ ประโยคระบุบทบาท",
+    "tr": "Öğrencinin kaldırdığı el soruya, öğretmenin öğrenciye dönüp açıklaması cevaba işaret eder. Cümleler rolleri açıklar.",
+    "uk": "Піднята рука учня вказує на запитання, пояснення повернутого до учня вчителя — на відповідь. Речення уточнюють ролі.",
+    "vi": "Tay học viên giơ lên gợi ý câu hỏi; giáo viên hướng về học viên giải thích gợi ý câu trả lời. Câu ví dụ xác định vai trò."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "studyroom-question-answer-identify",
+    "options": [
+      "studyroom/studyroom_07_shitsumon.webp",
+      "studyroom/studyroom_08_kotaeru.webp"
+    ],
+    "answerId": "studyroom/studyroom_08_kotaeru.webp"
+  }
+}

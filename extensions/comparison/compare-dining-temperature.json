@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-dining-temperature",
+  "title": {
+    "en": "The tea is hot / The water is cold",
+    "ko": "차가 뜨겁다 / 물이 차갑다",
+    "ar": "الشاي ساخن / الماء بارد",
+    "zh": "茶很热 / 水很凉",
+    "cs": "Čaj je horký / Voda je studená",
+    "nl": "De thee is heet / Het water is koud",
+    "fi": "Tee on kuumaa / Vesi on kylmää",
+    "fr": "Le thé est chaud / L’eau est froide",
+    "he": "התה חם / המים קרים",
+    "hi": "चाय गरम है / पानी ठंडा है",
+    "hu": "A tea forró / A víz hideg",
+    "id": "Tehnya panas / Airnya dingin",
+    "it": "Il tè è caldo / L’acqua è fredda",
+    "ja": "お茶は熱い / 水は冷たい",
+    "nb": "Teen er varm / Vannet er kaldt",
+    "pl": "Herbata jest gorąca / Woda jest zimna",
+    "pt": "O chá está quente / A água está fria",
+    "ro": "Ceaiul este fierbinte / Apa este rece",
+    "ru": "Чай горячий / Вода холодная",
+    "sk": "Čaj je horúci / Voda je studená",
+    "es": "El té está caliente / El agua está fría",
+    "th": "ชาร้อน / น้ำเย็น",
+    "tr": "Çay sıcak / Su soğuk",
+    "uk": "Чай гарячий / Вода холодна",
+    "vi": "Trà nóng / Nước lạnh"
+  },
+  "topicId": "dining",
+  "compare": "temperature",
+  "pictureRefs": [
+    "dining/dining_07_atsui.webp",
+    "dining/dining_08_tsumetai.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "dining/dining_07_atsui.webp",
+      "highlight": [
+        "熱い"
+      ]
+    },
+    {
+      "pictureId": "dining/dining_08_tsumetai.webp",
+      "highlight": [
+        "冷たい"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Steam indicates hot tea (熱い); ice and droplets indicate cold water (冷たい). 厚い describes thickness, 暑い hot weather.",
+    "ko": "김은 뜨거운 차(熱い), 얼음과 물방울은 차가운 물(冷たい)의 단서다. 厚い는 두께, 暑い는 더운 날씨를 뜻한다.",
+    "ar": "البخار يدل على الشاي الساخن (熱い)، والثلج والقطرات على الماء البارد (冷たい). 厚い للسماكة، و暑い للطقس الحار.",
+    "zh": "热气表示热茶（熱い），冰块和水珠表示凉水（冷たい）。厚い表示厚度，暑い表示天气炎热。",
+    "cs": "Pára značí horký čaj (熱い), led a kapky studenou vodu (冷たい). 厚い označuje tloušťku, 暑い horké počasí.",
+    "nl": "Stoom wijst op hete thee (熱い), ijs en druppels op koud water (冷たい). 厚い duidt dikte aan, 暑い heet weer.",
+    "fi": "Höyry kertoo kuumasta teestä (熱い), jää ja pisarat kylmästä vedestä (冷たい). 厚い ilmaisee paksuutta, 暑い kuumaa säätä.",
+    "fr": "La vapeur indique le thé chaud (熱い), la glace et les gouttes l’eau froide (冷たい). 厚い décrit l’épaisseur, 暑い la chaleur du temps.",
+    "he": "האדים מעידים על תה חם (熱い), והקרח והטיפות על מים קרים (冷たい). 厚い מתאר עובי, 暑い מזג אוויר חם.",
+    "hi": "भाप गरम चाय (熱い) का संकेत है, बर्फ और बूँदें ठंडे पानी (冷たい) का। 厚い मोटाई और 暑い गरम मौसम बताता है।",
+    "hu": "A gőz forró teát (熱い), a jég és a vízcseppek hideg vizet (冷たい) jeleznek. 厚い vastagságot, 暑い forró időjárást jelöl.",
+    "id": "Uap menandakan teh panas (熱い), es dan tetesan air menandakan air dingin (冷たい). 厚い menyatakan ketebalan, 暑い cuaca panas.",
+    "it": "Il vapore indica tè caldo (熱い), il ghiaccio e le gocce acqua fredda (冷たい). 厚い indica spessore, 暑い il caldo atmosferico.",
+    "ja": "湯気は熱いお茶、氷と水滴は冷たい水の手がかりです。厚いは厚み、暑いは気候の暑さを表します。",
+    "nb": "Damp viser varm te (熱い), is og dråper kaldt vann (冷たい). 厚い beskriver tykkelse, 暑い varmt vær.",
+    "pl": "Para wskazuje gorącą herbatę (熱い), lód i krople zimną wodę (冷たい). 厚い opisuje grubość, 暑い upalną pogodę.",
+    "pt": "O vapor indica chá quente (熱い), o gelo e as gotas indicam água fria (冷たい). 厚い descreve espessura, 暑い tempo quente.",
+    "ro": "Aburul indică ceai fierbinte (熱い), gheața și picăturile apă rece (冷たい). 厚い descrie grosimea, 暑い vremea caldă.",
+    "ru": "Пар указывает на горячий чай (熱い), лёд и капли — на холодную воду (冷たい). 厚い означает толщину, 暑い жаркую погоду.",
+    "sk": "Para naznačuje horúci čaj (熱い), ľad a kvapky studenú vodu (冷たい). 厚い vyjadruje hrúbku, 暑い horúce počasie.",
+    "es": "El vapor indica té caliente (熱い), el hielo y las gotas agua fría (冷たい). 厚い indica grosor, 暑い calor ambiental.",
+    "th": "ไอน้ำบอกว่าชาร้อน (熱い) น้ำแข็งและหยดน้ำบอกว่าน้ำเย็น (冷たい) 厚い หมายถึงความหนา 暑い หมายถึงอากาศร้อน",
+    "tr": "Buhar sıcak çayı (熱い), buz ve damlalar soğuk suyu (冷たい) gösterir. 厚い kalınlığı, 暑い sıcak havayı anlatır.",
+    "uk": "Пара вказує на гарячий чай (熱い), лід і краплі — на холодну воду (冷たい). 厚い позначає товщину, 暑い спекотну погоду.",
+    "vi": "Hơi nước cho thấy trà nóng (熱い), đá và giọt nước cho thấy nước lạnh (冷たい). 厚い chỉ độ dày, 暑い chỉ thời tiết nóng."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "dining-temperature-identify",
+    "options": [
+      "dining/dining_07_atsui.webp",
+      "dining/dining_08_tsumetai.webp"
+    ],
+    "answerId": "dining/dining_08_tsumetai.webp"
+  }
+}

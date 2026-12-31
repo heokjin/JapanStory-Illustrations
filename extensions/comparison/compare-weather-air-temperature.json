@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-weather-air-temperature",
+  "topicId": "weather",
+  "compare": "air-temperature",
+  "title": {
+    "en": "It's hot today / It's cold today",
+    "ko": "오늘은 덥다 / 오늘은 춥다",
+    "ar": "الجو حار اليوم / الجو بارد اليوم",
+    "zh": "今天很热 / 今天很冷",
+    "cs": "Dnes je horko / Dnes je zima",
+    "nl": "Vandaag is het warm / Vandaag is het koud",
+    "fi": "Tänään on kuuma / Tänään on kylmä",
+    "fr": "Il fait chaud aujourd'hui / Il fait froid aujourd'hui",
+    "he": "היום חם / היום קר",
+    "hi": "आज गर्मी है / आज ठंड है",
+    "hu": "Ma meleg van / Ma hideg van",
+    "id": "Hari ini panas / Hari ini dingin",
+    "it": "Oggi fa caldo / Oggi fa freddo",
+    "ja": "今日は暑い / 今日は寒い",
+    "nb": "Det er varmt i dag / Det er kaldt i dag",
+    "pl": "Dzisiaj jest gorąco / Dzisiaj jest zimno",
+    "pt": "Hoje está calor / Hoje está frio",
+    "ro": "Astăzi e cald / Astăzi e frig",
+    "ru": "Сегодня жарко / Сегодня холодно",
+    "sk": "Dnes je horúco / Dnes je chladno",
+    "es": "Hoy hace calor / Hoy hace frío",
+    "th": "วันนี้อากาศร้อน / วันนี้อากาศหนาว",
+    "tr": "Bugün hava sıcak / Bugün hava soğuk",
+    "uk": "Сьогодні спекотно / Сьогодні холодно",
+    "vi": "Hôm nay trời nóng / Hôm nay trời lạnh"
+  },
+  "pictureRefs": [
+    "weather/weather_05_atsui.webp",
+    "weather/weather_06_samui.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "weather/weather_05_atsui.webp",
+      "highlight": [
+        "暑い"
+      ]
+    },
+    {
+      "pictureId": "weather/weather_06_samui.webp",
+      "highlight": [
+        "寒い"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Sweat and a fan suggest 暑い; a scarf and visible breath suggest 寒い. Both describe air temperature.",
+    "ko": "땀과 부채는 暑い, 목도리와 입김은 寒い를 나타낸다. 둘 다 기온을 표현한다.",
+    "ar": "العرق والمروحة اليدوية يدلان على «暑い»، والوشاح وبخار النفس يدلان على «寒い». كلاهما يصف حرارة الجو.",
+    "zh": "汗水和扇子提示暑い，围巾和呼出的白气提示寒い。两者都描述气温。",
+    "cs": "Pot a vějíř naznačují 暑い; šála a viditelný dech naznačují 寒い. Obě slova popisují teplotu vzduchu.",
+    "nl": "Zweet en een waaier wijzen op 暑い; een sjaal en zichtbare adem op 寒い. Beide beschrijven de luchttemperatuur.",
+    "fi": "Hiki ja viuhka viittaavat sanaan 暑い; huivi ja näkyvä hengityshöyry sanaan 寒い. Molemmat kuvaavat ilman lämpötilaa.",
+    "fr": "La sueur et l'éventail suggèrent 暑い; l'écharpe et le souffle visible suggèrent 寒い. Ces deux mots décrivent la température de l'air.",
+    "he": "זיעה ומניפה מעידים על 暑い, וצעיף ואדי נשימה מעידים על 寒い. שתי המילים מתארות את טמפרטורת האוויר.",
+    "hi": "पसीना और पंखा 暑い का संकेत हैं; मफ़लर और दिखाई देती साँस 寒い का संकेत हैं। दोनों हवा के तापमान को बताते हैं।",
+    "hu": "Az izzadság és a legyező 暑い, a sál és a látható lehelet 寒い állapotára utal. Mindkettő a levegő hőmérsékletét írja le.",
+    "id": "Keringat dan kipas menunjukkan 暑い; syal dan uap napas menunjukkan 寒い. Keduanya menyatakan suhu udara.",
+    "it": "Sudore e ventaglio suggeriscono 暑い; sciarpa e fiato visibile suggeriscono 寒い. Entrambi descrivono la temperatura dell'aria.",
+    "ja": "汗とうちわは暑い、マフラーと白い息は寒いことを示します。どちらも気温を表します。",
+    "nb": "Svette og vifte tyder på 暑い; skjerf og synlig pust tyder på 寒い. Begge beskriver lufttemperaturen.",
+    "pl": "Pot i wachlarz wskazują na 暑い; szalik i widoczny oddech na 寒い. Oba słowa opisują temperaturę powietrza.",
+    "pt": "Suor e leque sugerem 暑い; cachecol e respiração visível sugerem 寒い. Ambas as palavras descrevem a temperatura do ar.",
+    "ro": "Transpirația și evantaiul sugerează 暑い; fularul și aburul respirației sugerează 寒い. Ambele descriu temperatura aerului.",
+    "ru": "Пот и веер подсказывают 暑い, шарф и видимый пар от дыхания — 寒い. Оба слова описывают температуру воздуха.",
+    "sk": "Pot a vejár naznačujú 暑い; šál a viditeľný dych naznačujú 寒い. Obe slová opisujú teplotu vzduchu.",
+    "es": "El sudor y el abanico sugieren 暑い; la bufanda y el vaho al respirar sugieren 寒い. Ambas palabras describen la temperatura del aire.",
+    "th": "เหงื่อและพัดบ่งบอกถึง 暑い ส่วนผ้าพันคอและไอจากลมหายใจบ่งบอกถึง 寒い ทั้งสองคำอธิบายอุณหภูมิอากาศ",
+    "tr": "Ter ve yelpaze 暑い, atkı ve görünen nefes 寒い durumunu gösterir. İkisi de hava sıcaklığını anlatır.",
+    "uk": "Піт і віяло вказують на 暑い, шарф і видима пара від дихання — на 寒い. Обидва слова описують температуру повітря.",
+    "vi": "Mồ hôi và quạt gợi ý 暑い; khăn quàng và hơi thở trắng gợi ý 寒い. Cả hai đều mô tả nhiệt độ không khí."
+  },
+  "mode": "sentence",
+  "question": {
+    "id": "weather-air-temperature-identify",
+    "options": [
+      "weather/weather_05_atsui.webp",
+      "weather/weather_06_samui.webp"
+    ],
+    "answerId": "weather/weather_05_atsui.webp"
+  }
+}

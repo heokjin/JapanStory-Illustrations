@@ -36,7 +36,8 @@
 ## 콘텐츠 관리 기반 (reader 1)
 
 기존 공개 앱은 Git 트리에서 최상위 `<topic>/lessons.json`만 찾아 읽습니다.
-기존 5개 원격 주제는 계속 그 경로의 schema 1 파일을 단일 원본으로 사용합니다.
+초기 5개 원격 주제와 신규 dining, shopping, transit, stay, weather, wear, body, kitchen, chores, studyroom, feelings 및 counting 주제는 그 경로의 schema 1 파일을 단일 원본으로 사용합니다.
+현재 내장 2개 및 원격 17개 주제에 그림 256장(무료 73장)이 있습니다. 초기 7개 주제의 112장(무료 49장)은 그대로 유지합니다.
 `move`, `daily`의 32개 WebP는 앱에 내장되어 있습니다.
 
 신형 앱도 같은 주제 탐색 규칙을 사용하며, 선택적으로 루트의 `manifest.json`을 읽습니다.
@@ -49,7 +50,7 @@ Git에는 이 두 주제의 WebP를 추가하지 않습니다.
 - `contentId`: 고정값 `japan-story-pictures`.
 - `minReader`: 필요한 콘텐츠 리더 버전(현재 1, 앱 버전 코드와 별개).
 - `bundled`: 두 내장 주제 ID와 고정 JSON 경로의 매핑.
-- `extensions`: 확장 파일 목록. 빈 배열도 유효하며 현재 복습 힌트 2개, 비교 그룹 48개, 그림 문법 주제 7개를 선언합니다.
+- `extensions`: 확장 파일 목록. 빈 배열도 유효하며 현재 복습 힌트 2개, 비교 그룹 120개, 그림 문법 주제 19개를 선언합니다.
 
 확장 디렉터리는 `extensions/review/`, `extensions/comparison/`,
 `extensions/grammar/`입니다. 현재 복습 힌트, 비교 그룹, 그림 문법을 등록하며,
@@ -113,7 +114,7 @@ python3 tools/validate.py --app ../StudioJa --sync-bundled
 
 ### 비교 학습 확장 (reader 1)
 
-현재 48개 비교 그룹을 `extensions/comparison/`에 등록합니다. 그룹의 식별자는
+현재 114개 비교 그룹을 `extensions/comparison/`에 등록합니다. 그룹의 식별자는
 `topicId`와 `compare`의 조합이며, 다른 주제의 같은 compare 값은 독립적입니다.
 각 그룹 파일은 다음 필드를 추가합니다.
 
@@ -135,7 +136,7 @@ python3 tools/validate.py --app ../StudioJa --sync-bundled
 문맥이 있는 문장 문제 또는 설명형을 선택합니다.
 
 한 그룹의 그림 모두를 실제로 내려받을 수 있고 이용 권한이 있는 경우에만 비교
-학습을 개방합니다. 현재는 48그룹 중 17그룹(채점형 12개)이 무료로 완결 가능합니다.
+학습을 개방합니다. 현재는 114그룹 중 28그룹(채점형 23개)이 무료로 완결 가능합니다.
 기존 두 내장 주제의 9그룹은 `--sync-bundled`로 앱의
 `illustrations/comparisons.json`에 동기화합니다. 이 사본은 네트워크에 연결되지
 않거나 운영 콘텐츠에 아직 비교 확장이 없을 때 사용합니다.
@@ -145,7 +146,7 @@ python3 tools/validate.py --app ../StudioJa --sync-bundled
 
 ### 그림 문법 확장 (reader 1)
 
-`extensions/grammar/grammar-<topic>.json`의 7개 payload에 초기 112문제를 등록한다.
+`extensions/grammar/grammar-<topic>.json`의 18개 payload에 244문제를 등록한다. 초기 7개 주제에는 112문제가 있다.
 기존 lessons.json과 그림 키는 그대로 사용한다. 공통 필드 이외에 다음 필드를 둔다.
 
 - `rules`: 영구 문법 항목 ID별 객체. `instruction`, `explanation`은 각각 25개 언어 객체다.
@@ -171,3 +172,33 @@ python3 tools/validate.py --app ../StudioJa --sync-bundled
 일본어 의미·자연스러움과 현지 언어 표현은 별도의 언어 검수 대상이다.
 
 확장 파일과 manifest를 같은 커밋에 공개합니다. 복구할 때는 직전 정상 커밋의 선언과 파일을 함께 복원하고 일반 검증을 다시 실행합니다.
+
+### 주제별 확장 검사
+
+신규 주제는 한 번에 하나씩 등록하며 각 주제의 그림 12장, 무료 2장(완결된 비교 1쌍),
+비교 6쌍, 문법 12문항을 준비합니다. 원래 7주제의 그림 ID, 무료 여부, 비교 소속,
+비교 및 문법의 영구 문제 ID와 비교 형식은 `tools/baseline-ids.json`에 고정되어 있습니다.
+일반 검사는 모든 그림 ID를 원본 lessons.json 및 bundled JSON에서 집계하여 문법 대상의
+일대일 대응, 비교 그룹 전체 등록, 무료 완결성, 이미지 누락·고아 파일, 등록 경로 및 순서 중복을
+검증합니다. 기존 원본과 내장 사본 변경은 별도로 검토합니다.
+
+매 주제 등록 후 콘텐츠 루트에서 실행합니다.
+
+```sh
+python3 tools/validate.py --app ../StudioJa
+git diff --check
+```
+
+`--baseline`은 초기 7주제(112장, 무료 49장, 비교 48그룹 중 무료 17그룹,
+문법 112문항) 전체가 그대로 있을 때만 실행하는 초기 전용 검사입니다.
+확장 후에는 일반 검사와 아래 앱 통합 검사를 실행합니다.
+
+```sh
+cd ../StudioJa
+./gradlew :app:testDebugUnitTest --tests '*wordstudy.Picture*Test' --tests '*WordStudyPremiumUiTest' :app:assembleDebug :app:assembleDebugAndroidTest
+git diff --check
+```
+
+로컬 통합 시험에는 인접 콘텐츠 저장소가 필요하며, 없으면 실패합니다.
+계측 APK 빌드와 실제 기기 실행은 별개입니다. 실제 실행은 명시적 승인 후 연결된 실기기로만 합니다.
+새 주제와 등록 파일은 관리자가 검수한 후 공개하며, 운영 main에 반영하는 작업은 별도 단계입니다.

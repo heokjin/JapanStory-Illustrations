@@ -104,6 +104,10 @@ def main():
               if re.fullmatch(r"[a-z][a-z0-9_-]{0,47}", p.parent.name)
               and p.parent.name not in ("move", "daily")}
     counts, free_counts, ids = {}, {}, set()
+    orders = set()
+    grammar_targets = []
+    grammar_ids = {}
+    comparison_ids = {}
     pictures = {}
     comparison_groups = set()
     question_ids = set()
@@ -117,6 +121,10 @@ def main():
         built = topic in ("move", "daily")
         data = load(path)
         check(data.get("schema") == 1 and type(data.get("order")) is int, path, "invalid schema/order")
+        order = data.get("order")
+        if type(order) is int:
+            check(order > 0 and order not in orders, path, "invalid or duplicate order")
+            orders.add(order)
         translations(data.get("title"), f"{path}/title")
         rows = data.get("items")
         if not check(isinstance(rows, list) and 1 <= len(rows) <= 1000, path, "invalid items"):
@@ -154,7 +162,11 @@ def main():
                       loc, "invalid vocabulary reference")
             if "free" in row:
                 check(type(row["free"]) is bool, loc, "free must be boolean")
+            if "compare" in row:
+                check(text(row["compare"]), loc, "invalid compare group")
             free_counts[topic] += int(built or row.get("free") is True)
+        if not built:
+            check(filenames == {p.name for p in path.parent.glob("*.webp")}, path, "missing or orphan image")
         if built:
             copy = illustrations / f"{topic}.json"
             check(filenames == {p.name for p in (illustrations / topic).glob("*.webp")},
@@ -234,6 +246,7 @@ def main():
                               and answer in options, path, "duplicate/missing option or answer")
                         check(len({pictures[key]["sentence"] for key in members}) == len(members),
                               path, "duplicate option sentence")
+                comparison_ids[identifier] = {"mode": mode, "questionId": payload.get("question", {}).get("id") if isinstance(payload.get("question", {}), dict) else None}
                 free = all(key.split("/")[0] in {"move", "daily"} or pictures[key].get("free") is True for key in members)
                 comparison_counts[(mode, free)] = comparison_counts.get((mode, free), 0) + 1
             if kind == "grammar":
@@ -261,6 +274,8 @@ def main():
                     check(ref in ids, path, "unknown grammar picture")
                     actual_refs.add(ref)
                     grammar_refs.add(ref)
+                    grammar_targets.append(ref)
+                    grammar_ids[ref] = qid
                     check(isinstance(qid, str) and bool(re.fullmatch(r"[a-z][a-z0-9_-]{0,95}", qid))
                           and qid != "base" and qid not in question_ids, path, "invalid grammar ID")
                     question_ids.add(qid)
@@ -294,10 +309,45 @@ def main():
                 check(actual_refs == set(refs), path, "grammar reference mismatch")
                 if actual_refs and all(r.split("/")[0] in ("move", "daily") for r in actual_refs):
                     bundled_grammars[identifier] = {"type": kind, "path": path, "payload": payload}
+    expected_groups = {(key.split("/")[0], str(row["compare"])) for key, row in pictures.items() if row.get("compare")}
+    check(grammar_refs == ids and len(grammar_targets) == len(ids), "coverage",
+          "grammar must target each picture exactly once")
+    check(comparison_groups == expected_groups, "coverage", "comparison registration differs from lessons")
+    for topic in counts.keys() - BASE.keys():
+        groups = {group for owner, group in expected_groups if owner == topic}
+        check(counts[topic] == 12 and free_counts[topic] == 2 and len(groups) == 6,
+              topic, "expanded topic requires 12 pictures, 2 free and 6 comparison groups")
+    for topic, group in expected_groups:
+        members = [key for key, row in pictures.items()
+                   if key.split("/")[0] == topic and row.get("compare") == group]
+        free = [key for key in members if topic in ("move", "daily") or pictures[key].get("free") is True]
+        if topic not in BASE:
+            check(len(members) == 2, f"{topic}/{group}", "expanded comparison must be a pair")
+        check(not free or len(free) == len(members), f"{topic}/{group}", "incomplete free comparison group")
+    registered_paths = {entry.get("path") for entry in extensions if isinstance(entry, dict)} if isinstance(extensions, list) else set()
+    actual_paths = {p.relative_to(ROOT).as_posix() for p in (ROOT / "extensions").rglob("*.json")}
+    check(registered_paths == actual_paths, "coverage", "missing or unregistered extension files")
+    remote_images = {p.relative_to(ROOT).as_posix()
+                     for folder in ROOT.iterdir() if folder.is_dir() and folder.name != ".git"
+                     for p in folder.rglob("*") if p.is_file() and p.suffix.lower() == ".webp"}
+    remote_images.update(p.name for p in ROOT.iterdir() if p.is_file() and p.suffix.lower() == ".webp")
+    check(remote_images == {key for key in ids if key.split("/")[0] not in ("move", "daily")},
+          "coverage", "missing or orphan remote images")
+    original = load(ROOT / "tools/baseline-ids.json")
+    for key, expected in original.get("pictures", {}).items():
+        row = pictures.get(key)
+        check(row is not None and {
+            "free": key.split("/")[0] in ("move", "daily") or row.get("free") is True,
+            "compare": row.get("compare")
+        } == expected, key, "original picture ID/free/compare changed")
+    for key, identifier in original.get("grammar", {}).items():
+        check(grammar_ids.get(key) == identifier, key, "original grammar ID changed")
+    for identifier, expected in original.get("comparisons", {}).items():
+        check(comparison_ids.get(identifier) == expected, identifier, "original comparison ID/mode/question changed")
     if args.baseline:
-        check(grammar_refs == ids, "baseline", "grammar coverage differs")
-        expected_groups = {(key.split("/")[0], str(row["compare"])) for key, row in pictures.items() if row.get("compare")}
-        check(comparison_groups == expected_groups and len(comparison_groups) == 48, "baseline", "comparison coverage differs")
+        check(len(comparison_groups) == 48, "baseline", "comparison count differs")
+        check(sum(value for (mode, free), value in comparison_counts.items() if free) == 17,
+              "baseline", "free comparison count differs")
         check(counts == BASE and sum(free_counts.values()) == 49, "baseline", f"{counts}, free={free_counts}")
     bundled_comparison_copy = illustrations / "comparisons.json"
     expected_copy = json.dumps(bundled_comparisons, ensure_ascii=False, indent=2) + "\n"

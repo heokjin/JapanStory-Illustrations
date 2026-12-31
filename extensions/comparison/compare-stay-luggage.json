@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-stay-luggage",
+  "topicId": "stay",
+  "compare": "luggage",
+  "title": {
+    "en": "Pull a suitcase / Wear a backpack",
+    "ko": "여행용 캐리어를 끌다 / 배낭을 메다",
+    "ar": "أجرّ حقيبة سفر / أحمل حقيبة ظهر على ظهري",
+    "zh": "拉行李箱 / 背双肩包",
+    "cs": "Táhnout kufr / Nést batoh na zádech",
+    "nl": "Een rolkoffer trekken / Een rugzak dragen",
+    "fi": "Vetää matkalaukkua / Kantaa reppua selässä",
+    "fr": "Tirer une valise / Porter un sac à dos",
+    "he": "למשוך מזוודה / לשאת תרמיל על הגב",
+    "hi": "सूटकेस खींचना / पीठ पर बैग पहनना",
+    "hu": "Bőröndöt húzni / Hátizsákot viselni",
+    "id": "Menarik koper / Mengenakan ransel",
+    "it": "Trascinare una valigia / Portare uno zaino",
+    "ja": "スーツケースを引く / リュックを背負う",
+    "nb": "Trille en koffert / Bære en ryggsekk",
+    "pl": "Ciągnąć walizkę / Nosić plecak na plecach",
+    "pt": "Puxar uma mala de viagem / Levar uma mochila às costas",
+    "ro": "A trage o valiză / A purta un rucsac",
+    "ru": "Катить чемодан / Носить рюкзак за спиной",
+    "sk": "Ťahať kufor / Nosiť ruksak na chrbte",
+    "es": "Tirar de una maleta / Llevar una mochila a la espalda",
+    "th": "ลากกระเป๋าเดินทาง / สะพายเป้",
+    "tr": "Valiz çekmek / Sırt çantası takmak",
+    "uk": "Котити валізу / Носити рюкзак за спиною",
+    "vi": "Kéo va li / Đeo ba lô"
+  },
+  "pictureRefs": [
+    "stay/stay_01_suutsukeesu.webp",
+    "stay/stay_02_ryukku.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "stay/stay_01_suutsukeesu.webp",
+      "highlight": [
+        "スーツケース"
+      ]
+    },
+    {
+      "pictureId": "stay/stay_02_ryukku.webp",
+      "highlight": [
+        "リュック"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The suitcase rolls on wheels; the backpack is carried with shoulder straps.",
+    "ko": "캐리어는 바퀴로 끌고, 배낭은 어깨끈으로 멘다.",
+    "ar": "تُجرّ حقيبة السفر على عجلاتها بينما تُحمل حقيبة الظهر بحمالات الكتف.",
+    "zh": "行李箱靠轮子拖行，双肩包靠肩带背着。",
+    "cs": "Kufr jede na kolečkách, batoh se nosí pomocí ramenních popruhů.",
+    "nl": "De rolkoffer rijdt op wielen, de rugzak wordt met schouderbanden gedragen.",
+    "fi": "Matkalaukku kulkee pyörillä, reppua kannetaan olkahihnoilla.",
+    "fr": "La valise roule sur ses roues, le sac à dos se porte avec ses bretelles.",
+    "he": "המזוודה נגררת על גלגלים והתרמיל נישא ברצועות כתף.",
+    "hi": "सूटकेस पहियों पर खींचा जाता है और बैग कंधे की पट्टियों से पहना जाता है।",
+    "hu": "A bőrönd kerekeken gurul, a hátizsákot vállpánttal viselik.",
+    "id": "Koper ditarik dengan roda, ransel dibawa dengan tali bahu.",
+    "it": "La valigia scorre sulle ruote, lo zaino si porta con gli spallacci.",
+    "ja": "スーツケースは車輪で引き、リュックは肩ひもで背負う。",
+    "nb": "Kofferten trilles på hjul, ryggsekken bæres med skulderstropper.",
+    "pl": "Walizkę ciągnie się na kółkach, plecak nosi się na szelkach.",
+    "pt": "A mala é puxada sobre rodas, a mochila é levada pelas alças.",
+    "ro": "Valiza este trasă pe roți, rucsacul este purtat cu bretele.",
+    "ru": "Чемодан катят на колёсах, рюкзак носят на плечевых лямках.",
+    "sk": "Kufor sa ťahá na kolieskach, ruksak sa nosí na ramenných popruhoch.",
+    "es": "La maleta rueda sobre ruedas y la mochila se lleva con correas.",
+    "th": "กระเป๋าเดินทางลากด้วยล้อ ส่วนเป้สะพายด้วยสายสะพายไหล่",
+    "tr": "Valiz tekerlekleriyle çekilir, sırt çantası omuz askılarıyla taşınır.",
+    "uk": "Валізу котять на колесах, рюкзак носять на плечових лямках.",
+    "vi": "Va li được kéo bằng bánh xe, ba lô được đeo bằng quai vai."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "stay-luggage-identify",
+    "options": [
+      "stay/stay_01_suutsukeesu.webp",
+      "stay/stay_02_ryukku.webp"
+    ],
+    "answerId": "stay/stay_01_suutsukeesu.webp"
+  }
+}

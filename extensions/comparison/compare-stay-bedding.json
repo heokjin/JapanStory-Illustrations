@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-stay-bedding",
+  "topicId": "stay",
+  "compare": "bedding",
+  "title": {
+    "en": "Sleep in a bed / Lay out a futon",
+    "ko": "침대에서 자다 / 이불을 깔다",
+    "ar": "أنام على سرير / أفرش فراش فوتون",
+    "zh": "在床上睡觉 / 铺日式被褥",
+    "cs": "Spát v posteli / Rozložit futon",
+    "nl": "In een bed slapen / Een futon uitspreiden",
+    "fi": "Nukkua sängyssä / Levittää futonpatja",
+    "fr": "Dormir dans un lit / Étendre un futon",
+    "he": "לישון במיטה / לפרוס פוטון",
+    "hi": "बिस्तर पर सोना / जापानी गद्दा बिछाना",
+    "hu": "Ágyban aludni / Futont leteríteni",
+    "id": "Tidur di ranjang / Menghamparkan futon",
+    "it": "Dormire in un letto / Stendere un futon",
+    "ja": "ベッドで寝る / 布団を敷く",
+    "nb": "Sove i en seng / Legge ut en futon",
+    "pl": "Spać w łóżku / Rozłożyć futon",
+    "pt": "Dormir numa cama / Estender um futon",
+    "ro": "A dormi într-un pat / A întinde un futon",
+    "ru": "Спать в кровати / Расстелить футон",
+    "sk": "Spať v posteli / Rozložiť futon",
+    "es": "Dormir en una cama / Extender un futón",
+    "th": "นอนบนเตียง / ปูฟูกแบบญี่ปุ่น",
+    "tr": "Yatakta uyumak / Futon sermek",
+    "uk": "Спати в ліжку / Розстелити футон",
+    "vi": "Ngủ trên giường / Trải đệm futon"
+  },
+  "pictureRefs": [
+    "stay/stay_07_beddo.webp",
+    "stay/stay_08_futon.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "stay/stay_07_beddo.webp",
+      "highlight": [
+        "ベッド"
+      ]
+    },
+    {
+      "pictureId": "stay/stay_08_futon.webp",
+      "highlight": [
+        "布団"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The bed has legs and a raised mattress; the futon lies directly on tatami.",
+    "ko": "침대는 다리와 높은 매트리스가 있고, 이불은 다다미에 직접 깐다.",
+    "ar": "للسرير أرجل ومرتبة مرتفعة، أما الفوتون فيوضع مباشرة على حصير التاتامي.",
+    "zh": "床有床腿和抬高的床垫，被褥直接铺在榻榻米上。",
+    "cs": "Postel má nohy a vyvýšenou matraci, futon leží přímo na tatami.",
+    "nl": "Het bed heeft poten en een verhoogd matras, de futon ligt op tatami.",
+    "fi": "Sängyssä on jalat ja korotettu patja, futon on suoraan tatamilla.",
+    "fr": "Le lit a des pieds et un matelas surélevé, le futon repose directement sur le tatami.",
+    "he": "למיטה יש רגליים ומזרן מוגבה, הפוטון מונח ישירות על הטאטאמי.",
+    "hi": "बिस्तर के पाये और ऊँचा गद्दा हैं, फूटोन सीधे तातामी पर बिछता है।",
+    "hu": "Az ágynak lábai és megemelt matraca van, a futon közvetlenül a tatamin fekszik.",
+    "id": "Ranjang berkaki dengan kasur tinggi, futon langsung di atas tatami.",
+    "it": "Il letto ha gambe e materasso rialzato, il futon poggia direttamente sul tatami.",
+    "ja": "ベッドには脚と高いマットレスがあり、布団は畳に直接敷く。",
+    "nb": "Sengen har bein og en hevet madrass, futonen ligger rett på tatamien.",
+    "pl": "Łóżko ma nogi i uniesiony materac, futon leży bezpośrednio na tatami.",
+    "pt": "A cama tem pernas e colchão elevado, o futon fica diretamente no tatami.",
+    "ro": "Patul are picioare și saltea ridicată, futonul se află direct pe tatami.",
+    "ru": "У кровати есть ножки и высокий матрас, футон лежит прямо на татами.",
+    "sk": "Posteľ má nohy a vyvýšený matrac, futon leží priamo na tatami.",
+    "es": "La cama tiene patas y un colchón elevado, el futón se extiende directamente sobre el tatami.",
+    "th": "เตียงมีขาและที่นอนยกสูง ส่วนฟูกวางบนเสื่อทาทามิโดยตรง",
+    "tr": "Yatağın ayakları ve yükseltilmiş şiltesi vardır, futon doğrudan tataminin üstündedir.",
+    "uk": "Ліжко має ніжки й піднятий матрац, футон лежить прямо на татамі.",
+    "vi": "Giường có chân và đệm cao, futon được trải trực tiếp trên chiếu tatami."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "stay-bedding-identify",
+    "options": [
+      "stay/stay_07_beddo.webp",
+      "stay/stay_08_futon.webp"
+    ],
+    "answerId": "stay/stay_08_futon.webp"
+  }
+}

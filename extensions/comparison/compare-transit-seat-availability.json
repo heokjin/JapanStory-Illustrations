@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "compare-transit-seat-availability",
+  "topicId": "transit",
+  "compare": "seat-availability",
+  "title": {
+    "en": "Find an empty seat / All seats in the train are occupied",
+    "ko": "빈자리를 찾다 / 차 안의 자리가 모두 차 있다",
+    "ar": "العثور على مقعد شاغر / جميع مقاعد القطار مشغولة",
+    "zh": "找到空座位 / 车厢内座无虚席",
+    "cs": "Najít volné sedadlo / Všechna sedadla ve vlaku jsou obsazená",
+    "nl": "Een lege zitplaats vinden / Alle zitplaatsen in de trein zijn bezet",
+    "fi": "Löytää vapaa istumapaikka / Junan kaikki istumapaikat ovat varattuja",
+    "fr": "Trouver une place libre / Toutes les places du train sont occupées",
+    "he": "למצוא מקום ישיבה פנוי / כל המושבים ברכבת תפוסים",
+    "hi": "खाली सीट ढूँढना / ट्रेन की सभी सीटें भरी हैं",
+    "hu": "Szabad ülőhelyet találni / A vonaton minden ülőhely foglalt",
+    "id": "Menemukan tempat duduk kosong / Semua tempat duduk di kereta terisi",
+    "it": "Trovare un posto libero / Tutti i posti a sedere sul treno sono occupati",
+    "ja": "空席を見つける / 車内は満席だ",
+    "nb": "Finne et ledig sete / Alle setene i toget er opptatt",
+    "pl": "Znaleźć wolne miejsce siedzące / Wszystkie siedzenia w pociągu są zajęte",
+    "pt": "Encontrar um assento livre / Todos os assentos do trem estão ocupados",
+    "ro": "A găsi un loc liber / Toate locurile din tren sunt ocupate",
+    "ru": "Найти свободное место / Все сидячие места в поезде заняты",
+    "sk": "Nájsť voľné sedadlo / Všetky sedadlá vo vlaku sú obsadené",
+    "es": "Encontrar un asiento libre / Todos los asientos del tren están ocupados",
+    "th": "หาที่นั่งว่างเจอ / ที่นั่งบนรถไฟเต็มหมดแล้ว",
+    "tr": "Boş bir koltuk bulmak / Trendeki bütün koltuklar dolu",
+    "uk": "Знайти вільне місце / Усі сидіння в потязі зайняті",
+    "vi": "Tìm thấy chỗ ngồi trống / Tất cả các ghế trên tàu đều có người ngồi"
+  },
+  "pictureRefs": [
+    "transit/transit_09_kuuseki.webp",
+    "transit/transit_10_manseki.webp"
+  ],
+  "scenes": [
+    {
+      "pictureId": "transit/transit_09_kuuseki.webp",
+      "highlight": [
+        "空席"
+      ]
+    },
+    {
+      "pictureId": "transit/transit_10_manseki.webp",
+      "highlight": [
+        "満席"
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "An empty seat is visible between passengers; in the other picture all three seats are occupied.",
+    "ko": "승객 사이에 빈자리가 보이는 장면과 세 좌석이 다 찬 장면을 비교한다.",
+    "ar": "يظهر مقعد شاغر بين الركاب، وفي الصورة الأخرى تشغل المقاعد الثلاثة كلها.",
+    "zh": "一幅图中乘客之间有空座，另一幅图三个座位全部有人。",
+    "cs": "Mezi cestujícími je volné sedadlo, na druhém obrázku jsou všechna tři obsazená.",
+    "nl": "Tussen de reizigers is één vrije plaats; op de andere afbeelding zijn drie plaatsen bezet.",
+    "fi": "Matkustajien välissä näkyy vapaa paikka, toisessa kuvassa kaikki kolme ovat varattuja.",
+    "fr": "Une place est libre entre les voyageurs; dans l’autre image les trois places sont occupées.",
+    "he": "בין הנוסעים נראה מושב פנוי, ובתמונה השנייה כל שלושת המושבים תפוסים.",
+    "hi": "यात्रियों के बीच एक खाली सीट है, दूसरी तस्वीर में तीनों सीटें भरी हैं।",
+    "hu": "Az utasok között üres hely van, a másik képen mindhárom ülés foglalt.",
+    "id": "Ada kursi kosong di antara penumpang; pada gambar lain ketiga kursi terisi.",
+    "it": "Tra i viaggiatori c’è un posto libero; nell’altra immagine tutti e tre sono occupati.",
+    "ja": "乗客の間に空席がある絵と、三席すべて埋まっている絵を比べる。",
+    "nb": "Mellom passasjerene er det et ledig sete; på det andre bildet er alle tre opptatt.",
+    "pl": "Między pasażerami jest wolne siedzenie, na drugim obrazie wszystkie trzy są zajęte.",
+    "pt": "Há um assento livre entre os passageiros; na outra imagem, os três estão ocupados.",
+    "ro": "Între pasageri există un loc liber; în cealaltă imagine toate trei sunt ocupate.",
+    "ru": "Между пассажирами свободное место, на другом рисунке все три места заняты.",
+    "sk": "Medzi cestujúcimi je voľné sedadlo; na druhom obrázku sú všetky tri obsadené.",
+    "es": "Hay un asiento libre entre los pasajeros; en la otra imagen los tres están ocupados.",
+    "th": "ระหว่างผู้โดยสารมีที่นั่งว่าง ภาพอีกภาพมีคนนั่งครบสามที่",
+    "tr": "Yolcular arasında boş bir koltuk vardır; diğer resimde üçü de doludur.",
+    "uk": "Між пасажирами є вільне місце; на іншому малюнку всі три місця зайняті.",
+    "vi": "Có một ghế trống giữa hành khách; ở hình kia cả ba ghế đều có người."
+  },
+  "mode": "listen",
+  "question": {
+    "id": "transit-seat-availability-identify",
+    "options": [
+      "transit/transit_09_kuuseki.webp",
+      "transit/transit_10_manseki.webp"
+    ],
+    "answerId": "transit/transit_09_kuuseki.webp"
+  }
+}
